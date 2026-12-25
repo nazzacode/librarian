@@ -22,6 +22,6 @@ done
 ssh "$host" "set -e
   [ -d ~/library/.git ] || git clone -q https://github.com/nazzacode/librarian.git ~/library
   cd ~/library && git fetch -q --tags origin && git checkout -q 'v$v'
-  [ ! -f data/library.json ] || python3 app/build_data.py | tail -c 0
+  [ ! -f data/library.json ] || python3 app/build_data.py > /dev/null
   sudo systemctl restart library 2>/dev/null || echo 'no library service yet (nix-config modules/library.nix)'
   for i in 1 2 3 4 5 6 7 8 9 10; do curl -fs localhost:8823/api/health && exit 0; sleep 1; done; echo 'not answering' >&2; exit 1"

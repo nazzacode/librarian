@@ -1,0 +1,342 @@
+{
+"demo-pride-and-prejudice-jane-austen": {
+"year": 1813,
+"born": 1775
+},
+"demo-emma-jane-austen": {
+"year": 1815,
+"born": 1775
+},
+"demo-persuasion-jane-austen": {
+"year": 1817,
+"born": 1775
+},
+"demo-middlemarch-george-eliot": {
+"year": 1871,
+"born": 1819
+},
+"demo-silas-marner-george-eliot": {
+"year": 1861,
+"born": 1819
+},
+"demo-bleak-house-charles-dickens": {
+"year": 1853,
+"born": 1812
+},
+"demo-great-expectations-charles-dickens": {
+"year": 1861,
+"born": 1812
+},
+"demo-hard-times-charles-dickens": {
+"year": 1854,
+"born": 1812
+},
+"demo-jane-eyre-charlotte-bronte": {
+"year": 1847,
+"born": 1816
+},
+"demo-wuthering-heights-emily-bronte": {
+"year": 1847,
+"born": 1818
+},
+"demo-frankenstein-mary-shelley": {
+"year": 1818,
+"born": 1797
+},
+"demo-dracula-bram-stoker": {
+"year": 1897,
+"born": 1847
+},
+"demo-the-picture-of-dorian-gray-oscar-wilde": {
+"year": 1890,
+"born": 1854
+},
+"demo-nostromo-joseph-conrad": {
+"year": 1904,
+"born": 1857
+},
+"demo-the-secret-agent-joseph-conrad": {
+"year": 1907,
+"born": 1857
+},
+"demo-moby-dick-herman-melville": {
+"year": 1851,
+"born": 1819
+},
+"demo-the-scarlet-letter-nathaniel-hawthorne": {
+"year": 1850,
+"born": 1804
+},
+"demo-walden-henry-david-thoreau": {
+"year": 1854,
+"born": 1817
+},
+"demo-the-adventures-of-huckleberry-finn-mark-twain": {
+"year": 1884,
+"born": 1835
+},
+"demo-the-age-of-innocence-edith-wharton": {
+"year": 1920,
+"born": 1862
+},
+"demo-the-great-gatsby-f-scott-fitzgerald": {
+"year": 1925,
+"born": 1896
+},
+"demo-crime-and-punishment-fyodor-dostoevsky": {
+"year": 1866,
+"born": 1821
+},
+"demo-the-brothers-karamazov-fyodor-dostoevsky": {
+"year": 1880,
+"born": 1821
+},
+"demo-notes-from-underground-fyodor-dostoevsky": {
+"year": 1864,
+"born": 1821
+},
+"demo-war-and-peace-leo-tolstoy": {
+"year": 1869,
+"born": 1828
+},
+"demo-anna-karenina-leo-tolstoy": {
+"year": 1878,
+"born": 1828
+},
+"demo-fathers-and-children-ivan-turgenev": {
+"year": 1862,
+"born": 1818
+},
+"demo-the-count-of-monte-cristo-alexandre-dumas": {
+"year": 1844,
+"born": 1802
+},
+"demo-eugenie-grandet-honore-de-balzac": {
+"year": 1833,
+"born": 1799
+},
+"demo-madame-bovary-gustave-flaubert": {
+"year": 1857,
+"born": 1821
+},
+"demo-the-charterhouse-of-parma-stendhal": {
+"year": 1839,
+"born": 1783
+},
+"demo-candide-voltaire": {
+"year": 1759,
+"born": 1694
+},
+"demo-don-quixote-miguel-de-cervantes-saavedra": {
+"year": 1605,
+"born": 1547
+},
+"demo-gullivers-travels-jonathan-swift": {
+"year": 1726,
+"born": 1667
+},
+"demo-three-men-in-a-boat-jerome-k-jerome": {
+"year": 1889,
+"born": 1859
+},
+"demo-the-time-machine-h-g-wells": {
+"year": 1895,
+"born": 1866
+},
+"demo-the-war-of-the-worlds-h-g-wells": {
+"year": 1898,
+"born": 1866
+},
+"demo-the-castle-franz-kafka": {
+"year": 1926,
+"born": 1883
+},
+"demo-leaves-of-grass-walt-whitman": {
+"year": 1855,
+"born": 1819
+},
+"demo-paradise-lost-john-milton": {
+"year": 1667,
+"born": 1608
+},
+"demo-the-prophet-kahlil-gibran": {
+"year": 1923,
+"born": 1883
+},
+"demo-meditations-marcus-aurelius": {
+"year": 180,
+"born": 121
+},
+"demo-beyond-good-and-evil-friedrich-nietzsche": {
+"year": 1886,
+"born": 1844
+},
+"demo-thus-spake-zarathustra-friedrich-nietzsche": {
+"year": 1883,
+"born": 1844
+},
+"demo-dialogues-plato": {
+"year": -399,
+"born": -428
+},
+"demo-the-nicomachean-ethics-aristotle": {
+"year": -340,
+"born": -384
+},
+"demo-leviathan-thomas-hobbes": {
+"year": 1651,
+"born": 1588
+},
+"demo-on-liberty-john-stuart-mill": {
+"year": 1859,
+"born": 1806
+},
+"demo-the-prince-niccolo-machiavelli": {
+"year": 1532,
+"born": 1469
+},
+"demo-the-social-contract-jean-jacques-rousseau": {
+"year": 1762,
+"born": 1712
+},
+"demo-the-rights-of-man-thomas-paine": {
+"year": 1791,
+"born": 1737
+},
+"demo-the-federalist-papers-alexander-hamilton": {
+"year": 1788,
+"born": 1755
+},
+"demo-a-vindication-of-the-rights-of-woman-mary-wollst": {
+"year": 1792,
+"born": 1759
+},
+"demo-the-communist-manifesto-karl-marx": {
+"year": 1848,
+"born": 1818
+},
+"demo-the-wealth-of-nations-adam-smith": {
+"year": 1776,
+"born": 1723
+},
+"demo-progress-and-poverty-henry-george": {
+"year": 1879,
+"born": 1839
+},
+"demo-the-theory-of-the-leisure-class-thorstein-veblen": {
+"year": 1899,
+"born": 1857
+},
+"demo-the-history-of-the-decline-and-fall-of-the-roman": {
+"year": 1776,
+"born": 1737
+},
+"demo-history-of-the-peloponnesian-war-thucydides": {
+"year": -411,
+"born": -460
+},
+"demo-histories-herodotus": {
+"year": -430,
+"born": -484
+},
+"demo-sartor-resartus-thomas-carlyle": {
+"year": 1836,
+"born": 1795
+},
+"demo-eminent-victorians-lytton-strachey": {
+"year": 1918,
+"born": 1880
+},
+"demo-the-autobiography-of-benjamin-franklin-benjamin": {
+"year": 1791,
+"born": 1706
+},
+"demo-narrative-of-the-life-of-frederick-douglass-fred": {
+"year": 1845,
+"born": 1818
+},
+"demo-the-education-of-henry-adams-henry-adams": {
+"year": 1918,
+"born": 1838
+},
+"demo-the-origin-of-species-charles-darwin": {
+"year": 1859,
+"born": 1809
+},
+"demo-flatland-edwin-a-abbott": {
+"year": 1884,
+"born": 1838
+},
+"demo-essays-ralph-waldo-emerson": {
+"year": 1841,
+"born": 1803
+},
+"demo-the-art-of-war-sun-tzu": {
+"year": -500,
+"born": -544
+},
+"demo-the-souls-of-black-folk-w-e-b-du-bois": {
+"year": 1903,
+"born": 1868
+},
+"demo-ulysses-james-joyce": {
+"year": 1922,
+"born": 1882
+},
+"demo-mrs-dalloway-virginia-woolf": {
+"year": 1925,
+"born": 1882
+},
+"demo-to-the-lighthouse-virginia-woolf": {
+"year": 1927,
+"born": 1882
+},
+"demo-self-reliance": {
+"year": 1841,
+"born": 1803
+},
+"demo-civil-disobedience": {
+"year": 1849,
+"born": 1817
+},
+"demo-a-modest-proposal": {
+"year": 1729,
+"born": 1667
+},
+"demo-the-philosophy-of-composition": {
+"year": 1846,
+"born": 1809
+},
+"demo-tradition-and-the-individual-talent": {
+"year": 1919,
+"born": 1888
+},
+"demo-the-tragedy-of-the-machine-shop": {
+"year": 2026,
+"born": null
+},
+"demo-how-a-street-learns-to-be-crossed": {
+"year": 2026,
+"born": null
+},
+"demo-notes-on-shelving": {
+"year": 2025,
+"born": null
+},
+"demo-on-the-electrodynamics-of-moving-bodies": {
+"year": 1905,
+"born": 1879
+},
+"demo-on-the-tendency-of-species-to-form-varieties": {
+"year": 1858,
+"born": 1809
+},
+"demo-somebody-returned-a-book-today-that-was-due-in-1": {
+"year": 2026,
+"born": null
+},
+"demo-a-shelf-is-a-promise-you-make-to-a-later-self": {
+"year": 2026,
+"born": null
+}
+}

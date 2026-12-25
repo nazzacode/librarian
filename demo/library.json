@@ -1,0 +1,3397 @@
+[
+{
+"id": "demo-pride-and-prejudice-jane-austen",
+"title": "Pride and Prejudice",
+"author": "Jane Austen",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"british": {
+"name": "british"
+}
+},
+"reading_progress": 1.0,
+"saved_at": "2026-07-21T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-07-24T20:00:00Z",
+"summary": "Five sisters, a small income and two proud people who misjudge each other at a ball.",
+"notes": "",
+"published_date": null,
+"word_count": 87000,
+"image_url": "demo:pride-and-prejudice-jane-austen",
+"url": "https://standardebooks.org/ebooks?query=Pride+and+Prejudice",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-pride-and-prejudice-jane-austen-h0",
+"parent_id": "demo-pride-and-prejudice-jane-austen",
+"category": "highlight",
+"content": "It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-pride-and-prejudice-jane-austen-h1",
+"parent_id": "demo-pride-and-prejudice-jane-austen",
+"category": "highlight",
+"content": "I could easily forgive his pride, if he had not mortified mine.",
+"highlight_offset": 1,
+"tags": {}
+},
+{
+"id": "demo-pride-and-prejudice-jane-austen-h2",
+"parent_id": "demo-pride-and-prejudice-jane-austen",
+"category": "highlight",
+"content": "Vanity and pride are different things, though the words are often used synonymously. A person may be proud without being vain. Pride relates more to our opinion of ourselves, vanity to what we would have others think of us.",
+"highlight_offset": 2,
+"tags": {}
+},
+{
+"id": "demo-pride-and-prejudice-jane-austen-h3",
+"parent_id": "demo-pride-and-prejudice-jane-austen",
+"category": "highlight",
+"content": "For what do we live, but to make sport for our neighbours, and laugh at them in our turn?",
+"highlight_offset": 3,
+"tags": {}
+},
+{
+"id": "demo-emma-jane-austen",
+"title": "Emma",
+"author": "Jane Austen",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"british": {
+"name": "british"
+},
+"5-star": {
+"name": "5-star"
+},
+"fave": {
+"name": "fave"
+}
+},
+"reading_progress": 0.34,
+"saved_at": "2026-02-18T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-10-23T20:00:00Z",
+"summary": "A clever young woman arranges other people's marriages and is wrong about every one.",
+"notes": "",
+"published_date": null,
+"word_count": 139000,
+"image_url": "demo:emma-jane-austen",
+"url": "https://standardebooks.org/ebooks?query=Emma",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-emma-jane-austen-h0",
+"parent_id": "demo-emma-jane-austen",
+"category": "highlight",
+"content": "Seldom, very seldom, does complete truth belong to any human disclosure; seldom can it happen that something is not a little disguised, or a little mistaken",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-emma-jane-austen-h1",
+"parent_id": "demo-emma-jane-austen",
+"category": "highlight",
+"content": "One half of the world cannot understand the pleasures of the other.",
+"highlight_offset": 1,
+"tags": {}
+},
+{
+"id": "demo-persuasion-jane-austen",
+"title": "Persuasion",
+"author": "Jane Austen",
+"category": "epub",
+"parent_id": null,
+"location": "shortlist",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"british": {
+"name": "british"
+}
+},
+"reading_progress": 0.0,
+"saved_at": "2025-07-01T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": null,
+"summary": "Eight years after refusing him on good advice, Anne Elliot meets Captain Wentworth again.",
+"notes": "",
+"published_date": null,
+"word_count": 119000,
+"image_url": "demo:persuasion-jane-austen",
+"url": "https://standardebooks.org/ebooks?query=Persuasion",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-middlemarch-george-eliot",
+"title": "Middlemarch",
+"author": "George Eliot",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"british": {
+"name": "british"
+},
+"5-star": {
+"name": "5-star"
+},
+"fave": {
+"name": "fave"
+}
+},
+"reading_progress": 0.62,
+"saved_at": "2025-09-23T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2025-11-22T20:00:00Z",
+"summary": "A provincial town, two bad marriages and the slow cost of ordinary compromise.",
+"notes": "",
+"published_date": null,
+"word_count": 318000,
+"image_url": "demo:middlemarch-george-eliot",
+"url": "https://standardebooks.org/ebooks?query=Middlemarch",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-middlemarch-george-eliot-h0",
+"parent_id": "demo-middlemarch-george-eliot",
+"category": "highlight",
+"content": "If we had a keen vision and feeling of all ordinary human life, it would be like hearing the grass grow and the squirrel’s heart beat, and we should die of that roar which lies on the other side of silence.",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-middlemarch-george-eliot-h1",
+"parent_id": "demo-middlemarch-george-eliot",
+"category": "highlight",
+"content": "What do we live for, if it is not to make life less difficult to each other?",
+"highlight_offset": 1,
+"tags": {}
+},
+{
+"id": "demo-middlemarch-george-eliot-h2",
+"parent_id": "demo-middlemarch-george-eliot",
+"category": "highlight",
+"content": "It is a narrow mind which cannot look at a subject from various points of view.",
+"highlight_offset": 2,
+"tags": {}
+},
+{
+"id": "demo-silas-marner-george-eliot",
+"title": "Silas Marner",
+"author": "George Eliot",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"british": {
+"name": "british"
+}
+},
+"reading_progress": 0.0,
+"saved_at": "2026-11-09T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": null,
+"summary": "A weaver robbed of his gold finds a child on his hearth instead.",
+"notes": "",
+"published_date": null,
+"word_count": 72000,
+"image_url": "demo:silas-marner-george-eliot",
+"url": "https://standardebooks.org/ebooks?query=Silas+Marner",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-bleak-house-charles-dickens",
+"title": "Bleak House",
+"author": "Charles Dickens",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"british": {
+"name": "british"
+}
+},
+"reading_progress": 0.0,
+"saved_at": "2025-11-27T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": null,
+"summary": "A lawsuit so old that nobody alive knows what it means, and everyone it ruins.",
+"notes": "",
+"published_date": null,
+"word_count": 355000,
+"image_url": "demo:bleak-house-charles-dickens",
+"url": "https://standardebooks.org/ebooks?query=Bleak+House",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-great-expectations-charles-dickens",
+"title": "Great Expectations",
+"author": "Charles Dickens",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"british": {
+"name": "british"
+}
+},
+"reading_progress": 1.0,
+"saved_at": "2025-12-17T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-06-17T20:00:00Z",
+"summary": "A blacksmith's boy comes into money and is mistaken about where it came from.",
+"notes": "",
+"published_date": null,
+"word_count": 89000,
+"image_url": "demo:great-expectations-charles-dickens",
+"url": "https://standardebooks.org/ebooks?query=Great+Expectations",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-great-expectations-charles-dickens-h0",
+"parent_id": "demo-great-expectations-charles-dickens",
+"category": "highlight",
+"content": "Take nothing on its looks; take everything on evidence. There’s no better rule.",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-great-expectations-charles-dickens-h1",
+"parent_id": "demo-great-expectations-charles-dickens",
+"category": "highlight",
+"content": "Heaven knows we need never be ashamed of our tears, for they are rain upon the blinding dust of earth, overlying our hard hearts.",
+"highlight_offset": 1,
+"tags": {}
+},
+{
+"id": "demo-hard-times-charles-dickens",
+"title": "Hard Times",
+"author": "Charles Dickens",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"british": {
+"name": "british"
+}
+},
+"reading_progress": 0.18,
+"saved_at": "2025-07-05T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2025-08-22T20:00:00Z",
+"summary": "A schoolmaster of facts raises his children on them, in a town made of brick and smoke.",
+"notes": "",
+"published_date": null,
+"word_count": 104000,
+"image_url": "demo:hard-times-charles-dickens",
+"url": "https://standardebooks.org/ebooks?query=Hard+Times",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-jane-eyre-charlotte-bronte",
+"title": "Jane Eyre",
+"author": "Charlotte Brontë",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"british": {
+"name": "british"
+}
+},
+"reading_progress": 1.0,
+"saved_at": "2026-03-10T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-07-11T20:00:00Z",
+"summary": "A governess with no money and no patience for being told she has no soul.",
+"notes": "",
+"published_date": null,
+"word_count": 150000,
+"image_url": "demo:jane-eyre-charlotte-bronte",
+"url": "https://standardebooks.org/ebooks?query=Jane+Eyre",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-jane-eyre-charlotte-bronte-h0",
+"parent_id": "demo-jane-eyre-charlotte-bronte",
+"category": "highlight",
+"content": "I am no bird; and no net ensnares me: I am a free human being with an independent will",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-jane-eyre-charlotte-bronte-h1",
+"parent_id": "demo-jane-eyre-charlotte-bronte",
+"category": "highlight",
+"content": "Laws and principles are not for the times when there is no temptation",
+"highlight_offset": 1,
+"tags": {}
+},
+{
+"id": "demo-jane-eyre-charlotte-bronte-h2",
+"parent_id": "demo-jane-eyre-charlotte-bronte",
+"category": "highlight",
+"content": "Do you think, because I am poor, obscure, plain, and little, I am soulless and heartless?",
+"highlight_offset": 2,
+"tags": {}
+},
+{
+"id": "demo-jane-eyre-charlotte-bronte-h3",
+"parent_id": "demo-jane-eyre-charlotte-bronte",
+"category": "highlight",
+"content": "Conventionality is not morality. Self-righteousness is not religion.",
+"highlight_offset": 3,
+"tags": {}
+},
+{
+"id": "demo-wuthering-heights-emily-bronte",
+"title": "Wuthering Heights",
+"author": "Emily Brontë",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"british": {
+"name": "british"
+}
+},
+"reading_progress": 0.0,
+"saved_at": "2026-09-02T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": null,
+"summary": "Two houses on a moor and an attachment that outlasts everyone in them.",
+"notes": "",
+"published_date": null,
+"word_count": 101000,
+"image_url": "demo:wuthering-heights-emily-bronte",
+"url": "https://standardebooks.org/ebooks?query=Wuthering+Heights",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-frankenstein-mary-shelley",
+"title": "Frankenstein",
+"author": "Mary Shelley",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"science-fiction": {
+"name": "science-fiction"
+},
+"british": {
+"name": "british"
+}
+},
+"reading_progress": 1.0,
+"saved_at": "2026-02-14T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-11-19T20:00:00Z",
+"summary": "A student makes a man, is horrified, and runs away from the consequences.",
+"notes": "",
+"published_date": null,
+"word_count": 75000,
+"image_url": "demo:frankenstein-mary-shelley",
+"url": "https://standardebooks.org/ebooks?query=Frankenstein",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-frankenstein-mary-shelley-h0",
+"parent_id": "demo-frankenstein-mary-shelley",
+"category": "highlight",
+"content": "Nothing is so painful to the human mind as a great and sudden change.",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-frankenstein-mary-shelley-h1",
+"parent_id": "demo-frankenstein-mary-shelley",
+"category": "highlight",
+"content": "Learn from me, if not by my precepts, at least by my example, how dangerous is the acquirement of knowledge",
+"highlight_offset": 1,
+"tags": {}
+},
+{
+"id": "demo-frankenstein-mary-shelley-h2",
+"parent_id": "demo-frankenstein-mary-shelley",
+"category": "highlight",
+"content": "Life and death appeared to me ideal bounds, which I should first break through, and pour a torrent of light into our dark world.",
+"highlight_offset": 2,
+"tags": {}
+},
+{
+"id": "demo-dracula-bram-stoker",
+"title": "Dracula",
+"author": "Bram Stoker",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"3-star": {
+"name": "3-star"
+}
+},
+"reading_progress": 0.45,
+"saved_at": "2025-09-15T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-10-20T20:00:00Z",
+"summary": "Letters, diaries and telegrams assemble themselves into a hunt.",
+"notes": "",
+"published_date": null,
+"word_count": 161000,
+"image_url": "demo:dracula-bram-stoker",
+"url": "https://standardebooks.org/ebooks?query=Dracula",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-dracula-bram-stoker-h0",
+"parent_id": "demo-dracula-bram-stoker",
+"category": "highlight",
+"content": "Listen to them—the children of the night. What music they make!",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-dracula-bram-stoker-h1",
+"parent_id": "demo-dracula-bram-stoker",
+"category": "highlight",
+"content": "We learn from failure, not from success!",
+"highlight_offset": 1,
+"tags": {}
+},
+{
+"id": "demo-the-picture-of-dorian-gray-oscar-wilde",
+"title": "The Picture of Dorian Gray",
+"author": "Oscar Wilde",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"aesthetics": {
+"name": "aesthetics"
+},
+"british": {
+"name": "british"
+}
+},
+"reading_progress": 0.88,
+"saved_at": "2025-07-03T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2025-09-07T20:00:00Z",
+"summary": "A young man stays beautiful while his portrait keeps the account.",
+"notes": "",
+"published_date": null,
+"word_count": 187000,
+"image_url": "demo:the-picture-of-dorian-gray-oscar-wilde",
+"url": "https://standardebooks.org/ebooks?query=The+Picture+of+Dorian+Gray",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-the-picture-of-dorian-gray-oscar-wilde-h0",
+"parent_id": "demo-the-picture-of-dorian-gray-oscar-wilde",
+"category": "highlight",
+"content": "There is only one thing in the world worse than being talked about, and that is not being talked about.",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-the-picture-of-dorian-gray-oscar-wilde-h1",
+"parent_id": "demo-the-picture-of-dorian-gray-oscar-wilde",
+"category": "highlight",
+"content": "The only way to get rid of a temptation is to yield to it.",
+"highlight_offset": 1,
+"tags": {}
+},
+{
+"id": "demo-the-picture-of-dorian-gray-oscar-wilde-h2",
+"parent_id": "demo-the-picture-of-dorian-gray-oscar-wilde",
+"category": "highlight",
+"content": "Nowadays people know the price of everything and the value of nothing.",
+"highlight_offset": 2,
+"tags": {}
+},
+{
+"id": "demo-the-picture-of-dorian-gray-oscar-wilde-h3",
+"parent_id": "demo-the-picture-of-dorian-gray-oscar-wilde",
+"category": "highlight",
+"content": "The books that the world calls immoral are books that show the world its own shame.",
+"highlight_offset": 3,
+"tags": {}
+},
+{
+"id": "demo-nostromo-joseph-conrad",
+"title": "Nostromo",
+"author": "Joseph Conrad",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"british": {
+"name": "british"
+},
+"politics": {
+"name": "politics"
+}
+},
+"reading_progress": 0.0,
+"saved_at": "2026-10-21T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": null,
+"summary": "A silver mine, a revolution, and the one man everybody trusts with the cargo.",
+"notes": "",
+"published_date": null,
+"word_count": 133000,
+"image_url": "demo:nostromo-joseph-conrad",
+"url": "https://standardebooks.org/ebooks?query=Nostromo",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-the-secret-agent-joseph-conrad",
+"title": "The Secret Agent",
+"author": "Joseph Conrad",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"british": {
+"name": "british"
+},
+"politics": {
+"name": "politics"
+}
+},
+"reading_progress": 0.0,
+"saved_at": "2026-05-14T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": null,
+"summary": "A lazy spy in Soho is told to blow up the first meridian.",
+"notes": "",
+"published_date": null,
+"word_count": 159000,
+"image_url": "demo:the-secret-agent-joseph-conrad",
+"url": "https://standardebooks.org/ebooks?query=The+Secret+Agent",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-moby-dick-herman-melville",
+"title": "Moby Dick",
+"author": "Herman Melville",
+"category": "epub",
+"parent_id": null,
+"location": "shortlist",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"american": {
+"name": "american"
+},
+"5-star": {
+"name": "5-star"
+},
+"fave": {
+"name": "fave"
+}
+},
+"reading_progress": 0.27,
+"saved_at": "2026-04-11T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-11-26T20:00:00Z",
+"summary": "A captain, a whale, and everything that can be said about whales.",
+"notes": "",
+"published_date": null,
+"word_count": 210000,
+"image_url": "demo:moby-dick-herman-melville",
+"url": "https://standardebooks.org/ebooks?query=Moby+Dick",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-moby-dick-herman-melville-h0",
+"parent_id": "demo-moby-dick-herman-melville",
+"category": "highlight",
+"content": "It is not down in any map; true places never are.",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-moby-dick-herman-melville-h1",
+"parent_id": "demo-moby-dick-herman-melville",
+"category": "highlight",
+"content": "Better sleep with a sober cannibal than a drunken Christian.",
+"highlight_offset": 1,
+"tags": {}
+},
+{
+"id": "demo-moby-dick-herman-melville-h2",
+"parent_id": "demo-moby-dick-herman-melville",
+"category": "highlight",
+"content": "whenever it is a damp, drizzly November in my soul",
+"highlight_offset": 2,
+"tags": {}
+},
+{
+"id": "demo-moby-dick-herman-melville-h3",
+"parent_id": "demo-moby-dick-herman-melville",
+"category": "highlight",
+"content": "I know not all that may be coming, but be it what it will, I’ll go to it laughing.",
+"highlight_offset": 3,
+"tags": {}
+},
+{
+"id": "demo-moby-dick-herman-melville-h4",
+"parent_id": "demo-moby-dick-herman-melville",
+"category": "highlight",
+"content": "Methinks we have hugely mistaken this matter of Life and Death.",
+"highlight_offset": 4,
+"tags": {}
+},
+{
+"id": "demo-the-scarlet-letter-nathaniel-hawthorne",
+"title": "The Scarlet Letter",
+"author": "Nathaniel Hawthorne",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"american": {
+"name": "american"
+}
+},
+"reading_progress": 0.0,
+"saved_at": "2026-08-25T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": null,
+"summary": "A letter worn in public and a sin kept in private, in Puritan Boston.",
+"notes": "",
+"published_date": null,
+"word_count": 102000,
+"image_url": "demo:the-scarlet-letter-nathaniel-hawthorne",
+"url": "https://standardebooks.org/ebooks?query=The+Scarlet+Letter",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-walden-henry-david-thoreau",
+"title": "Walden",
+"author": "Henry David Thoreau",
+"category": "epub",
+"parent_id": null,
+"location": "shortlist",
+"tags": {
+"essays": {
+"name": "essays"
+},
+"classics": {
+"name": "classics"
+},
+"american": {
+"name": "american"
+},
+"philosophy": {
+"name": "philosophy"
+},
+"memoir": {
+"name": "memoir"
+},
+"4-star": {
+"name": "4-star"
+}
+},
+"reading_progress": 0.71,
+"saved_at": "2026-09-06T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-10-23T20:00:00Z",
+"summary": "Two years in a hut by a pond, with the accounts itemised.",
+"notes": "",
+"published_date": null,
+"word_count": 115000,
+"image_url": "demo:walden-henry-david-thoreau",
+"url": "https://standardebooks.org/ebooks?query=Walden",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-walden-henry-david-thoreau-h0",
+"parent_id": "demo-walden-henry-david-thoreau",
+"category": "highlight",
+"content": "The mass of men lead lives of quiet desperation.",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-walden-henry-david-thoreau-h1",
+"parent_id": "demo-walden-henry-david-thoreau",
+"category": "highlight",
+"content": "Our life is frittered away by detail.",
+"highlight_offset": 1,
+"tags": {}
+},
+{
+"id": "demo-walden-henry-david-thoreau-h2",
+"parent_id": "demo-walden-henry-david-thoreau",
+"category": "highlight",
+"content": "I went to the woods because I wished to live deliberately, to front only the essential facts of life, and see if I could not learn what it had to teach, and not, when I came to die, discover that I had not lived.",
+"highlight_offset": 2,
+"tags": {}
+},
+{
+"id": "demo-walden-henry-david-thoreau-h3",
+"parent_id": "demo-walden-henry-david-thoreau",
+"category": "highlight",
+"content": "beware of all enterprises that require new clothes, and not rather a new wearer of clothes.",
+"highlight_offset": 3,
+"tags": {}
+},
+{
+"id": "demo-walden-henry-david-thoreau-h4",
+"parent_id": "demo-walden-henry-david-thoreau",
+"category": "highlight",
+"content": "How many a man has dated a new era in his life from the reading of a book.",
+"highlight_offset": 4,
+"tags": {}
+},
+{
+"id": "demo-the-adventures-of-huckleberry-finn-mark-twain",
+"title": "The Adventures of Huckleberry Finn",
+"author": "Mark Twain",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"american": {
+"name": "american"
+},
+"satire": {
+"name": "satire"
+}
+},
+"reading_progress": 0.0,
+"saved_at": "2026-07-30T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": null,
+"summary": "A boy and a runaway slave drift south on a raft, away from being civilised.",
+"notes": "",
+"published_date": null,
+"word_count": 118000,
+"image_url": "demo:the-adventures-of-huckleberry-finn-mark-twain",
+"url": "https://standardebooks.org/ebooks?query=The+Adventures+of+Huckleberry+Finn",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-the-age-of-innocence-edith-wharton",
+"title": "The Age of Innocence",
+"author": "Edith Wharton",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"american": {
+"name": "american"
+}
+},
+"reading_progress": 0.12,
+"saved_at": "2026-05-12T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-11-21T20:00:00Z",
+"summary": "Old New York closes ranks, politely, around a man who nearly leaves it.",
+"notes": "",
+"published_date": null,
+"word_count": 81000,
+"image_url": "demo:the-age-of-innocence-edith-wharton",
+"url": "https://standardebooks.org/ebooks?query=The+Age+of+Innocence",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-the-great-gatsby-f-scott-fitzgerald",
+"title": "The Great Gatsby",
+"author": "F. Scott Fitzgerald",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"american": {
+"name": "american"
+}
+},
+"reading_progress": 1.0,
+"saved_at": "2026-04-18T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-05-31T20:00:00Z",
+"summary": "A neighbour watches a rich man try to buy back one summer.",
+"notes": "",
+"published_date": null,
+"word_count": 48000,
+"image_url": "demo:the-great-gatsby-f-scott-fitzgerald",
+"url": "https://standardebooks.org/ebooks?query=The+Great+Gatsby",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-the-great-gatsby-f-scott-fitzgerald-h0",
+"parent_id": "demo-the-great-gatsby-f-scott-fitzgerald",
+"category": "highlight",
+"content": "So we beat on, boats against the current, borne back ceaselessly into the past.",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-the-great-gatsby-f-scott-fitzgerald-h1",
+"parent_id": "demo-the-great-gatsby-f-scott-fitzgerald",
+"category": "highlight",
+"content": "They were careless people, Tom and Daisy—they smashed up things and creatures and then retreated back into their money or their vast carelessness",
+"highlight_offset": 1,
+"tags": {}
+},
+{
+"id": "demo-the-great-gatsby-f-scott-fitzgerald-h2",
+"parent_id": "demo-the-great-gatsby-f-scott-fitzgerald",
+"category": "highlight",
+"content": "Reserving judgements is a matter of infinite hope.",
+"highlight_offset": 2,
+"tags": {}
+},
+{
+"id": "demo-crime-and-punishment-fyodor-dostoevsky",
+"title": "Crime and Punishment",
+"author": "Fyodor Dostoevsky",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"russian": {
+"name": "russian"
+},
+"philosophy": {
+"name": "philosophy"
+}
+},
+"reading_progress": 0.53,
+"saved_at": "2026-01-28T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-10-17T20:00:00Z",
+"summary": "A student commits a murder to prove a theory and is argued out of it by his own nerves.",
+"notes": "",
+"published_date": null,
+"word_count": 174000,
+"image_url": "demo:crime-and-punishment-fyodor-dostoevsky",
+"url": "https://standardebooks.org/ebooks?query=Crime+and+Punishment",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-crime-and-punishment-fyodor-dostoevsky-h0",
+"parent_id": "demo-crime-and-punishment-fyodor-dostoevsky",
+"category": "highlight",
+"content": "Man grows used to everything, the scoundrel!",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-crime-and-punishment-fyodor-dostoevsky-h1",
+"parent_id": "demo-crime-and-punishment-fyodor-dostoevsky",
+"category": "highlight",
+"content": "Taking a new step, uttering a new word is what they fear most.",
+"highlight_offset": 1,
+"tags": {}
+},
+{
+"id": "demo-the-brothers-karamazov-fyodor-dostoevsky",
+"title": "The Brothers Karamazov",
+"author": "Fyodor Dostoevsky",
+"category": "epub",
+"parent_id": null,
+"location": "shortlist",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"russian": {
+"name": "russian"
+},
+"philosophy": {
+"name": "philosophy"
+},
+"religion": {
+"name": "religion"
+}
+},
+"reading_progress": 0.0,
+"saved_at": "2026-06-05T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": null,
+"summary": "Three brothers, one appalling father, and the question of who wanted him dead.",
+"notes": "",
+"published_date": null,
+"word_count": 350000,
+"image_url": "demo:the-brothers-karamazov-fyodor-dostoevsky",
+"url": "https://standardebooks.org/ebooks?query=The+Brothers+Karamazov",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-notes-from-underground-fyodor-dostoevsky",
+"title": "Notes from Underground",
+"author": "Fyodor Dostoevsky",
+"category": "epub",
+"parent_id": null,
+"location": "archive",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"russian": {
+"name": "russian"
+},
+"philosophy": {
+"name": "philosophy"
+}
+},
+"reading_progress": 1.0,
+"saved_at": "2025-11-15T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-08-16T20:00:00Z",
+"summary": "A retired clerk argues with an audience he has invented.",
+"notes": "",
+"published_date": null,
+"word_count": 44000,
+"image_url": "demo:notes-from-underground-fyodor-dostoevsky",
+"url": "https://standardebooks.org/ebooks?query=Notes+from+Underground",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-notes-from-underground-fyodor-dostoevsky-h0",
+"parent_id": "demo-notes-from-underground-fyodor-dostoevsky",
+"category": "highlight",
+"content": "I am a sick man. … I am a spiteful man.",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-notes-from-underground-fyodor-dostoevsky-h1",
+"parent_id": "demo-notes-from-underground-fyodor-dostoevsky",
+"category": "highlight",
+"content": "to be too conscious is an illness—a real thoroughgoing illness.",
+"highlight_offset": 1,
+"tags": {}
+},
+{
+"id": "demo-notes-from-underground-fyodor-dostoevsky-h2",
+"parent_id": "demo-notes-from-underground-fyodor-dostoevsky",
+"category": "highlight",
+"content": "twice two makes four is an excellent thing, but if we are to give everything its due, twice two makes five is sometimes a very charming thing too.",
+"highlight_offset": 2,
+"tags": {}
+},
+{
+"id": "demo-war-and-peace-leo-tolstoy",
+"title": "War and Peace",
+"author": "Leo Tolstoy",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"russian": {
+"name": "russian"
+},
+"war": {
+"name": "war"
+},
+"history": {
+"name": "history"
+}
+},
+"reading_progress": 0.41,
+"saved_at": "2025-06-15T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2025-07-25T20:00:00Z",
+"summary": "Five families and the French army, and the small causes of large events.",
+"notes": "",
+"published_date": null,
+"word_count": 565000,
+"image_url": "demo:war-and-peace-leo-tolstoy",
+"url": "https://standardebooks.org/ebooks?query=War+and+Peace",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-war-and-peace-leo-tolstoy-h0",
+"parent_id": "demo-war-and-peace-leo-tolstoy",
+"category": "highlight",
+"content": "Everything comes in time to him who knows how to wait.",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-anna-karenina-leo-tolstoy",
+"title": "Anna Karenina",
+"author": "Leo Tolstoy",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"russian": {
+"name": "russian"
+}
+},
+"reading_progress": 0.0,
+"saved_at": "2025-10-02T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": null,
+"summary": "One marriage ends in public while another begins in a field.",
+"notes": "",
+"published_date": null,
+"word_count": 350000,
+"image_url": "demo:anna-karenina-leo-tolstoy",
+"url": "https://standardebooks.org/ebooks?query=Anna+Karenina",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-fathers-and-children-ivan-turgenev",
+"title": "Fathers and Children",
+"author": "Ivan Turgenev",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"russian": {
+"name": "russian"
+}
+},
+"reading_progress": 0.0,
+"saved_at": "2025-09-03T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": null,
+"summary": "A young nihilist comes to stay in the country and falls in love against his principles.",
+"notes": "",
+"published_date": null,
+"word_count": 176000,
+"image_url": "demo:fathers-and-children-ivan-turgenev",
+"url": "https://standardebooks.org/ebooks?query=Fathers+and+Children",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-the-count-of-monte-cristo-alexandre-dumas",
+"title": "The Count of Monte Cristo",
+"author": "Alexandre Dumas",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"french": {
+"name": "french"
+}
+},
+"reading_progress": 0.09,
+"saved_at": "2026-01-11T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-06-09T20:00:00Z",
+"summary": "Fourteen years in a dungeon, a fortune, and a very long list.",
+"notes": "",
+"published_date": null,
+"word_count": 460000,
+"image_url": "demo:the-count-of-monte-cristo-alexandre-dumas",
+"url": "https://standardebooks.org/ebooks?query=The+Count+of+Monte+Cristo",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-eugenie-grandet-honore-de-balzac",
+"title": "Eugénie Grandet",
+"author": "Honoré de Balzac",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"french": {
+"name": "french"
+}
+},
+"reading_progress": 0.0,
+"saved_at": "2025-10-18T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": null,
+"summary": "A miser, his daughter and a cousin from Paris with nothing but good clothes.",
+"notes": "",
+"published_date": null,
+"word_count": 147000,
+"image_url": "demo:eugenie-grandet-honore-de-balzac",
+"url": "https://standardebooks.org/ebooks?query=Eugénie+Grandet",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-madame-bovary-gustave-flaubert",
+"title": "Madame Bovary",
+"author": "Gustave Flaubert",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"french": {
+"name": "french"
+}
+},
+"reading_progress": 1.0,
+"saved_at": "2026-08-04T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-12-11T20:00:00Z",
+"summary": "A doctor's wife has read too many novels.",
+"notes": "",
+"published_date": null,
+"word_count": 103000,
+"image_url": "demo:madame-bovary-gustave-flaubert",
+"url": "https://standardebooks.org/ebooks?query=Madame+Bovary",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-madame-bovary-gustave-flaubert-h0",
+"parent_id": "demo-madame-bovary-gustave-flaubert",
+"category": "highlight",
+"content": "Human speech is like a cracked tin kettle, on which we hammer out tunes to make bears dance when we long to move the stars.",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-the-charterhouse-of-parma-stendhal",
+"title": "The Charterhouse of Parma",
+"author": "Stendhal",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"french": {
+"name": "french"
+},
+"italian": {
+"name": "italian"
+}
+},
+"reading_progress": 0.22,
+"saved_at": "2026-01-07T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-06-30T20:00:00Z",
+"summary": "A young man wanders through Waterloo without being sure it was a battle.",
+"notes": "",
+"published_date": null,
+"word_count": 175000,
+"image_url": "demo:the-charterhouse-of-parma-stendhal",
+"url": "https://standardebooks.org/ebooks?query=The+Charterhouse+of+Parma",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-candide-voltaire",
+"title": "Candide",
+"author": "Voltaire",
+"category": "epub",
+"parent_id": null,
+"location": "archive",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"french": {
+"name": "french"
+},
+"satire": {
+"name": "satire"
+},
+"philosophy": {
+"name": "philosophy"
+},
+"4-star": {
+"name": "4-star"
+}
+},
+"reading_progress": 1.0,
+"saved_at": "2026-09-03T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-09-22T20:00:00Z",
+"summary": "An optimist is taken round the world and shown it.",
+"notes": "",
+"published_date": null,
+"word_count": 36000,
+"image_url": "demo:candide-voltaire",
+"url": "https://standardebooks.org/ebooks?query=Candide",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-candide-voltaire-h0",
+"parent_id": "demo-candide-voltaire",
+"category": "highlight",
+"content": "let us cultivate our garden.",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-candide-voltaire-h1",
+"parent_id": "demo-candide-voltaire",
+"category": "highlight",
+"content": "If this is the best of possible worlds, what then are the others?",
+"highlight_offset": 1,
+"tags": {}
+},
+{
+"id": "demo-don-quixote-miguel-de-cervantes-saavedra",
+"title": "Don Quixote",
+"author": "Miguel de Cervantes Saavedra",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"satire": {
+"name": "satire"
+}
+},
+"reading_progress": 0.16,
+"saved_at": "2026-06-26T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-07-14T20:00:00Z",
+"summary": "A gentleman of La Mancha believes his library.",
+"notes": "",
+"published_date": null,
+"word_count": 400000,
+"image_url": "demo:don-quixote-miguel-de-cervantes-saavedra",
+"url": "https://standardebooks.org/ebooks?query=Don+Quixote",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-gullivers-travels-jonathan-swift",
+"title": "Gulliver’s Travels",
+"author": "Jonathan Swift",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"satire": {
+"name": "satire"
+}
+},
+"reading_progress": 0.0,
+"saved_at": "2025-08-07T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": null,
+"summary": "A ship's surgeon is too large, then too small, then ashamed of the species.",
+"notes": "",
+"published_date": null,
+"word_count": 169000,
+"image_url": "demo:gullivers-travels-jonathan-swift",
+"url": "https://standardebooks.org/ebooks?query=Gulliver’s+Travels",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-three-men-in-a-boat-jerome-k-jerome",
+"title": "Three Men in a Boat",
+"author": "Jerome K. Jerome",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"satire": {
+"name": "satire"
+},
+"british": {
+"name": "british"
+}
+},
+"reading_progress": 1.0,
+"saved_at": "2026-04-02T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-09-27T20:00:00Z",
+"summary": "Three idle men and a dog go up the Thames for their health.",
+"notes": "",
+"published_date": null,
+"word_count": 67000,
+"image_url": "demo:three-men-in-a-boat-jerome-k-jerome",
+"url": "https://standardebooks.org/ebooks?query=Three+Men+in+a+Boat",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-three-men-in-a-boat-jerome-k-jerome-h0",
+"parent_id": "demo-three-men-in-a-boat-jerome-k-jerome",
+"category": "highlight",
+"content": "I like work: it fascinates me. I can sit and look at it for hours.",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-three-men-in-a-boat-jerome-k-jerome-h1",
+"parent_id": "demo-three-men-in-a-boat-jerome-k-jerome",
+"category": "highlight",
+"content": "I can’t sit still and see another man slaving and working. I want to get up and superintend",
+"highlight_offset": 1,
+"tags": {}
+},
+{
+"id": "demo-the-time-machine-h-g-wells",
+"title": "The Time Machine",
+"author": "H. G. Wells",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"science-fiction": {
+"name": "science-fiction"
+},
+"british": {
+"name": "british"
+}
+},
+"reading_progress": 1.0,
+"saved_at": "2025-09-16T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-09-16T20:00:00Z",
+"summary": "A Victorian goes forward far enough to see where the classes were heading.",
+"notes": "",
+"published_date": null,
+"word_count": 32000,
+"image_url": "demo:the-time-machine-h-g-wells",
+"url": "https://standardebooks.org/ebooks?query=The+Time+Machine",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-the-time-machine-h-g-wells-h0",
+"parent_id": "demo-the-time-machine-h-g-wells",
+"category": "highlight",
+"content": "It is a law of nature we overlook, that intellectual versatility is the compensation for change, danger, and trouble.",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-the-time-machine-h-g-wells-h1",
+"parent_id": "demo-the-time-machine-h-g-wells",
+"category": "highlight",
+"content": "There is no intelligence where there is no change and no need of change.",
+"highlight_offset": 1,
+"tags": {}
+},
+{
+"id": "demo-the-war-of-the-worlds-h-g-wells",
+"title": "The War of the Worlds",
+"author": "H. G. Wells",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"science-fiction": {
+"name": "science-fiction"
+},
+"war": {
+"name": "war"
+},
+"british": {
+"name": "british"
+}
+},
+"reading_progress": 0.0,
+"saved_at": "2026-11-27T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": null,
+"summary": "Something lands on Horsell Common and is not interested in talking.",
+"notes": "",
+"published_date": null,
+"word_count": 81000,
+"image_url": "demo:the-war-of-the-worlds-h-g-wells",
+"url": "https://standardebooks.org/ebooks?query=The+War+of+the+Worlds",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-the-castle-franz-kafka",
+"title": "The Castle",
+"author": "Franz Kafka",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"german": {
+"name": "german"
+}
+},
+"reading_progress": 0.37,
+"saved_at": "2026-05-24T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-08-13T20:00:00Z",
+"summary": "A land surveyor tries to reach the people who may or may not have sent for him.",
+"notes": "",
+"published_date": null,
+"word_count": 189000,
+"image_url": "demo:the-castle-franz-kafka",
+"url": "https://standardebooks.org/ebooks?query=The+Castle",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-the-castle-franz-kafka-h0",
+"parent_id": "demo-the-castle-franz-kafka",
+"category": "highlight",
+"content": "It was late in the evening when K. arrived.",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-leaves-of-grass-walt-whitman",
+"title": "Leaves of Grass",
+"author": "Walt Whitman",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"poetry": {
+"name": "poetry"
+},
+"classics": {
+"name": "classics"
+},
+"american": {
+"name": "american"
+}
+},
+"reading_progress": 0.29,
+"saved_at": "2025-12-25T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-05-21T20:00:00Z",
+"summary": "One man contains the whole country and lists it.",
+"notes": "",
+"published_date": null,
+"word_count": 125000,
+"image_url": "demo:leaves-of-grass-walt-whitman",
+"url": "https://standardebooks.org/ebooks?query=Leaves+of+Grass",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-leaves-of-grass-walt-whitman-h0",
+"parent_id": "demo-leaves-of-grass-walt-whitman",
+"category": "highlight",
+"content": "Do I contradict myself? Very well then I contradict myself",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-leaves-of-grass-walt-whitman-h1",
+"parent_id": "demo-leaves-of-grass-walt-whitman",
+"category": "highlight",
+"content": "I celebrate myself, and sing myself",
+"highlight_offset": 1,
+"tags": {}
+},
+{
+"id": "demo-paradise-lost-john-milton",
+"title": "Paradise Lost",
+"author": "John Milton",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"poetry": {
+"name": "poetry"
+},
+"classics": {
+"name": "classics"
+},
+"british": {
+"name": "british"
+},
+"religion": {
+"name": "religion"
+}
+},
+"reading_progress": 0.07,
+"saved_at": "2025-12-17T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-10-15T20:00:00Z",
+"summary": "The fall of man, in which the devil has the best speeches.",
+"notes": "",
+"published_date": null,
+"word_count": 80000,
+"image_url": "demo:paradise-lost-john-milton",
+"url": "https://standardebooks.org/ebooks?query=Paradise+Lost",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-paradise-lost-john-milton-h0",
+"parent_id": "demo-paradise-lost-john-milton",
+"category": "highlight",
+"content": "The mind is its own place, and in itself Can make a Heaven of Hell, a Hell of Heaven.",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-the-prophet-kahlil-gibran",
+"title": "The Prophet",
+"author": "Kahlil Gibran",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"poetry": {
+"name": "poetry"
+},
+"religion": {
+"name": "religion"
+},
+"philosophy": {
+"name": "philosophy"
+}
+},
+"reading_progress": 0.0,
+"saved_at": "2025-11-20T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": null,
+"summary": "A man about to take ship is asked, one last time, about everything.",
+"notes": "",
+"published_date": null,
+"word_count": 14000,
+"image_url": "demo:the-prophet-kahlil-gibran",
+"url": "https://standardebooks.org/ebooks?query=The+Prophet",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-meditations-marcus-aurelius",
+"title": "Meditations",
+"author": "Marcus Aurelius",
+"category": "epub",
+"parent_id": null,
+"location": "shortlist",
+"tags": {
+"philosophy": {
+"name": "philosophy"
+},
+"classics": {
+"name": "classics"
+},
+"ancient": {
+"name": "ancient"
+}
+},
+"reading_progress": 0.66,
+"saved_at": "2026-01-16T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-12-04T20:00:00Z",
+"summary": "An emperor's notes to himself on getting up, dying and other people.",
+"notes": "",
+"published_date": null,
+"word_count": 52000,
+"image_url": "demo:meditations-marcus-aurelius",
+"url": "https://standardebooks.org/ebooks?query=Meditations",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-meditations-marcus-aurelius-h0",
+"parent_id": "demo-meditations-marcus-aurelius",
+"category": "highlight",
+"content": "In the morning when thou risest unwillingly, let this thought be present",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-meditations-marcus-aurelius-h1",
+"parent_id": "demo-meditations-marcus-aurelius",
+"category": "highlight",
+"content": "The best way of avenging thyself is not to become like",
+"highlight_offset": 1,
+"tags": {}
+},
+{
+"id": "demo-beyond-good-and-evil-friedrich-nietzsche",
+"title": "Beyond Good and Evil",
+"author": "Friedrich Nietzsche",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"philosophy": {
+"name": "philosophy"
+},
+"classics": {
+"name": "classics"
+},
+"german": {
+"name": "german"
+}
+},
+"reading_progress": 0.58,
+"saved_at": "2025-06-18T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2025-07-27T20:00:00Z",
+"summary": "A quarrel with every philosopher before him about what they were really doing.",
+"notes": "",
+"published_date": null,
+"word_count": 108000,
+"image_url": "demo:beyond-good-and-evil-friedrich-nietzsche",
+"url": "https://standardebooks.org/ebooks?query=Beyond+Good+and+Evil",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-beyond-good-and-evil-friedrich-nietzsche-h0",
+"parent_id": "demo-beyond-good-and-evil-friedrich-nietzsche",
+"category": "highlight",
+"content": "He who fights with monsters should be careful lest he thereby become a monster.",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-beyond-good-and-evil-friedrich-nietzsche-h1",
+"parent_id": "demo-beyond-good-and-evil-friedrich-nietzsche",
+"category": "highlight",
+"content": "It is not the strength, but the duration of great sentiments that makes great men.",
+"highlight_offset": 1,
+"tags": {}
+},
+{
+"id": "demo-thus-spake-zarathustra-friedrich-nietzsche",
+"title": "Thus Spake Zarathustra",
+"author": "Friedrich Nietzsche",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"philosophy": {
+"name": "philosophy"
+},
+"classics": {
+"name": "classics"
+},
+"german": {
+"name": "german"
+}
+},
+"reading_progress": 0.0,
+"saved_at": "2026-06-21T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": null,
+"summary": "A hermit comes down from the mountain and is not understood.",
+"notes": "",
+"published_date": null,
+"word_count": 108000,
+"image_url": "demo:thus-spake-zarathustra-friedrich-nietzsche",
+"url": "https://standardebooks.org/ebooks?query=Thus+Spake+Zarathustra",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-dialogues-plato",
+"title": "Dialogues",
+"author": "Plato",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"philosophy": {
+"name": "philosophy"
+},
+"classics": {
+"name": "classics"
+},
+"ancient": {
+"name": "ancient"
+}
+},
+"reading_progress": 0.0,
+"saved_at": "2025-08-31T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": null,
+"summary": "Socrates asks people what they mean until they have somewhere else to be.",
+"notes": "",
+"published_date": null,
+"word_count": 89000,
+"image_url": "demo:dialogues-plato",
+"url": "https://standardebooks.org/ebooks?query=Dialogues",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-the-nicomachean-ethics-aristotle",
+"title": "The Nicomachean Ethics",
+"author": "Aristotle",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"philosophy": {
+"name": "philosophy"
+},
+"classics": {
+"name": "classics"
+},
+"ancient": {
+"name": "ancient"
+}
+},
+"reading_progress": 0.0,
+"saved_at": "2026-03-29T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": null,
+"summary": "How to live well, treated as a practical subject.",
+"notes": "",
+"published_date": null,
+"word_count": 80000,
+"image_url": "demo:the-nicomachean-ethics-aristotle",
+"url": "https://standardebooks.org/ebooks?query=The+Nicomachean+Ethics",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-leviathan-thomas-hobbes",
+"title": "Leviathan",
+"author": "Thomas Hobbes",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"philosophy": {
+"name": "philosophy"
+},
+"politics": {
+"name": "politics"
+},
+"classics": {
+"name": "classics"
+},
+"political-theory": {
+"name": "political-theory"
+}
+},
+"reading_progress": 0.13,
+"saved_at": "2025-09-19T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-03-22T20:00:00Z",
+"summary": "Why anyone should obey anyone, argued from first principles and fear.",
+"notes": "",
+"published_date": null,
+"word_count": 210000,
+"image_url": "demo:leviathan-thomas-hobbes",
+"url": "https://standardebooks.org/ebooks?query=Leviathan",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-on-liberty-john-stuart-mill",
+"title": "On Liberty",
+"author": "John Stuart Mill",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"philosophy": {
+"name": "philosophy"
+},
+"politics": {
+"name": "politics"
+},
+"classics": {
+"name": "classics"
+},
+"liberalism": {
+"name": "liberalism"
+}
+},
+"reading_progress": 1.0,
+"saved_at": "2026-06-29T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-07-17T20:00:00Z",
+"summary": "When other people may interfere with you, and why the answer is hardly ever.",
+"notes": "",
+"published_date": null,
+"word_count": 48000,
+"image_url": "demo:on-liberty-john-stuart-mill",
+"url": "https://standardebooks.org/ebooks?query=On+Liberty",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-on-liberty-john-stuart-mill-h0",
+"parent_id": "demo-on-liberty-john-stuart-mill",
+"category": "highlight",
+"content": "If all mankind minus one were of one opinion, and only one person were of the contrary opinion, mankind would be no more justified in silencing that one person, than he, if he had the power, would be justified in silencing mankind.",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-on-liberty-john-stuart-mill-h1",
+"parent_id": "demo-on-liberty-john-stuart-mill",
+"category": "highlight",
+"content": "He who knows only his own side of the case, knows little of that.",
+"highlight_offset": 1,
+"tags": {}
+},
+{
+"id": "demo-the-prince-niccolo-machiavelli",
+"title": "The Prince",
+"author": "Niccolò Machiavelli",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"politics": {
+"name": "politics"
+},
+"classics": {
+"name": "classics"
+},
+"italian": {
+"name": "italian"
+},
+"governance": {
+"name": "governance"
+},
+"3-star": {
+"name": "3-star"
+}
+},
+"reading_progress": 1.0,
+"saved_at": "2026-05-24T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-11-27T20:00:00Z",
+"summary": "Advice to a new ruler from an unemployed official.",
+"notes": "",
+"published_date": null,
+"word_count": 40000,
+"image_url": "demo:the-prince-niccolo-machiavelli",
+"url": "https://standardebooks.org/ebooks?query=The+Prince",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-the-prince-niccolo-machiavelli-h0",
+"parent_id": "demo-the-prince-niccolo-machiavelli",
+"category": "highlight",
+"content": "it is much safer to be feared than loved",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-the-prince-niccolo-machiavelli-h1",
+"parent_id": "demo-the-prince-niccolo-machiavelli",
+"category": "highlight",
+"content": "there is nothing more difficult to take in hand, more perilous to conduct, or more uncertain in its success, than to take the lead in the introduction of a new order of things",
+"highlight_offset": 1,
+"tags": {}
+},
+{
+"id": "demo-the-prince-niccolo-machiavelli-h2",
+"parent_id": "demo-the-prince-niccolo-machiavelli",
+"category": "highlight",
+"content": "men ought either to be well treated or crushed, because they can avenge themselves of lighter injuries, of more serious ones they cannot",
+"highlight_offset": 2,
+"tags": {}
+},
+{
+"id": "demo-the-prince-niccolo-machiavelli-h3",
+"parent_id": "demo-the-prince-niccolo-machiavelli",
+"category": "highlight",
+"content": "men more quickly forget the death of their father than the loss of their patrimony",
+"highlight_offset": 3,
+"tags": {}
+},
+{
+"id": "demo-the-social-contract-jean-jacques-rousseau",
+"title": "The Social Contract",
+"author": "Jean-Jacques Rousseau",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"politics": {
+"name": "politics"
+},
+"philosophy": {
+"name": "philosophy"
+},
+"classics": {
+"name": "classics"
+},
+"french": {
+"name": "french"
+},
+"political-theory": {
+"name": "political-theory"
+}
+},
+"reading_progress": 0.0,
+"saved_at": "2026-01-16T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": null,
+"summary": "Man is born free, and here is how he might agree to be governed.",
+"notes": "",
+"published_date": null,
+"word_count": 188000,
+"image_url": "demo:the-social-contract-jean-jacques-rousseau",
+"url": "https://standardebooks.org/ebooks?query=The+Social+Contract",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-the-rights-of-man-thomas-paine",
+"title": "The Rights of Man",
+"author": "Thomas Paine",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"politics": {
+"name": "politics"
+},
+"classics": {
+"name": "classics"
+},
+"america": {
+"name": "america"
+}
+},
+"reading_progress": 1.0,
+"saved_at": "2026-03-08T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-06-11T20:00:00Z",
+"summary": "An answer to Burke, written quickly and read by everyone.",
+"notes": "",
+"published_date": null,
+"word_count": 152000,
+"image_url": "demo:the-rights-of-man-thomas-paine",
+"url": "https://standardebooks.org/ebooks?query=The+Rights+of+Man",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-the-rights-of-man-thomas-paine-h0",
+"parent_id": "demo-the-rights-of-man-thomas-paine",
+"category": "highlight",
+"content": "My country is the world, and my religion is to do good.",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-the-rights-of-man-thomas-paine-h1",
+"parent_id": "demo-the-rights-of-man-thomas-paine",
+"category": "highlight",
+"content": "He pities the plumage, but forgets the dying bird.",
+"highlight_offset": 1,
+"tags": {}
+},
+{
+"id": "demo-the-rights-of-man-thomas-paine-h2",
+"parent_id": "demo-the-rights-of-man-thomas-paine",
+"category": "highlight",
+"content": "The vanity and presumption of governing beyond the grave is the most ridiculous and insolent of all tyrannies.",
+"highlight_offset": 2,
+"tags": {}
+},
+{
+"id": "demo-the-federalist-papers-alexander-hamilton",
+"title": "The Federalist Papers",
+"author": "Alexander Hamilton",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"politics": {
+"name": "politics"
+},
+"america": {
+"name": "america"
+},
+"essays": {
+"name": "essays"
+},
+"governance": {
+"name": "governance"
+},
+"classics": {
+"name": "classics"
+}
+},
+"reading_progress": 0.31,
+"saved_at": "2025-11-03T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-12-10T20:00:00Z",
+"summary": "Eighty-five newspaper articles in defence of a constitution.",
+"notes": "",
+"published_date": null,
+"word_count": 82000,
+"image_url": "demo:the-federalist-papers-alexander-hamilton",
+"url": "https://standardebooks.org/ebooks?query=The+Federalist+Papers",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-the-federalist-papers-alexander-hamilton-h0",
+"parent_id": "demo-the-federalist-papers-alexander-hamilton",
+"category": "highlight",
+"content": "If men were angels, no government would be necessary.",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-the-federalist-papers-alexander-hamilton-h1",
+"parent_id": "demo-the-federalist-papers-alexander-hamilton",
+"category": "highlight",
+"content": "Ambition must be made to counteract ambition.",
+"highlight_offset": 1,
+"tags": {}
+},
+{
+"id": "demo-a-vindication-of-the-rights-of-woman-mary-wollst",
+"title": "A Vindication of the Rights of Woman",
+"author": "Mary Wollstonecraft",
+"category": "epub",
+"parent_id": null,
+"location": "shortlist",
+"tags": {
+"politics": {
+"name": "politics"
+},
+"philosophy": {
+"name": "philosophy"
+},
+"classics": {
+"name": "classics"
+}
+},
+"reading_progress": 0.0,
+"saved_at": "2026-06-26T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": null,
+"summary": "If reason is what makes us human, half of humanity has been badly educated.",
+"notes": "",
+"published_date": null,
+"word_count": 113000,
+"image_url": "demo:a-vindication-of-the-rights-of-woman-mary-wollst",
+"url": "https://standardebooks.org/ebooks?query=A+Vindication+of+the+Rights+of+Woman",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-the-communist-manifesto-karl-marx",
+"title": "The Communist Manifesto",
+"author": "Karl Marx",
+"category": "epub",
+"parent_id": null,
+"location": "archive",
+"tags": {
+"politics": {
+"name": "politics"
+},
+"classics": {
+"name": "classics"
+},
+"communism": {
+"name": "communism"
+}
+},
+"reading_progress": 1.0,
+"saved_at": "2026-08-18T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-11-25T20:00:00Z",
+"summary": "A short programme with a long afterlife.",
+"notes": "",
+"published_date": null,
+"word_count": 14000,
+"image_url": "demo:the-communist-manifesto-karl-marx",
+"url": "https://standardebooks.org/ebooks?query=The+Communist+Manifesto",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-the-communist-manifesto-karl-marx-h0",
+"parent_id": "demo-the-communist-manifesto-karl-marx",
+"category": "highlight",
+"content": "The history of all hitherto existing society is the history of class struggles.",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-the-communist-manifesto-karl-marx-h1",
+"parent_id": "demo-the-communist-manifesto-karl-marx",
+"category": "highlight",
+"content": "All that is solid melts into air, all that is holy is profaned",
+"highlight_offset": 1,
+"tags": {}
+},
+{
+"id": "demo-the-wealth-of-nations-adam-smith",
+"title": "The Wealth of Nations",
+"author": "Adam Smith",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"economics": {
+"name": "economics"
+},
+"classics": {
+"name": "classics"
+},
+"scottish": {
+"name": "scottish"
+}
+},
+"reading_progress": 0.11,
+"saved_at": "2025-11-14T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-04-12T20:00:00Z",
+"summary": "Pins, porters, colonies and why trade makes strangers useful to each other.",
+"notes": "",
+"published_date": null,
+"word_count": 380000,
+"image_url": "demo:the-wealth-of-nations-adam-smith",
+"url": "https://standardebooks.org/ebooks?query=The+Wealth+of+Nations",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-the-wealth-of-nations-adam-smith-h0",
+"parent_id": "demo-the-wealth-of-nations-adam-smith",
+"category": "highlight",
+"content": "It is not from the benevolence of the butcher, the brewer, or the baker that we expect our dinner, but from their regard to their own interest.",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-the-wealth-of-nations-adam-smith-h1",
+"parent_id": "demo-the-wealth-of-nations-adam-smith",
+"category": "highlight",
+"content": "People of the same trade seldom meet together, even for merriment and diversion, but the conversation ends in a conspiracy against the public",
+"highlight_offset": 1,
+"tags": {}
+},
+{
+"id": "demo-progress-and-poverty-henry-george",
+"title": "Progress and Poverty",
+"author": "Henry George",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"economics": {
+"name": "economics"
+},
+"classics": {
+"name": "classics"
+}
+},
+"reading_progress": 0.0,
+"saved_at": "2026-06-22T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": null,
+"summary": "Why poverty keeps pace with progress, and the one tax that would stop it.",
+"notes": "",
+"published_date": null,
+"word_count": 184000,
+"image_url": "demo:progress-and-poverty-henry-george",
+"url": "https://standardebooks.org/ebooks?query=Progress+and+Poverty",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-the-theory-of-the-leisure-class-thorstein-veblen",
+"title": "The Theory of the Leisure Class",
+"author": "Thorstein Veblen",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"economics": {
+"name": "economics"
+},
+"society": {
+"name": "society"
+},
+"classics": {
+"name": "classics"
+}
+},
+"reading_progress": 0.74,
+"saved_at": "2026-09-09T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-09-18T20:00:00Z",
+"summary": "An economist describes the rich as an anthropologist would.",
+"notes": "",
+"published_date": null,
+"word_count": 116000,
+"image_url": "demo:the-theory-of-the-leisure-class-thorstein-veblen",
+"url": "https://standardebooks.org/ebooks?query=The+Theory+of+the+Leisure+Class",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-the-theory-of-the-leisure-class-thorstein-veblen-h0",
+"parent_id": "demo-the-theory-of-the-leisure-class-thorstein-veblen",
+"category": "highlight",
+"content": "Conspicuous consumption of valuable goods is a means of reputability to the gentleman of leisure.",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-the-history-of-the-decline-and-fall-of-the-roman",
+"title": "The History of the Decline and Fall of the Roman Empire",
+"author": "Edward Gibbon",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"history": {
+"name": "history"
+},
+"ancient": {
+"name": "ancient"
+},
+"classics": {
+"name": "classics"
+}
+},
+"reading_progress": 0.08,
+"saved_at": "2025-08-17T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-07-23T20:00:00Z",
+"summary": "Thirteen centuries of misgovernment in perfect sentences.",
+"notes": "",
+"published_date": null,
+"word_count": 83000,
+"image_url": "demo:the-history-of-the-decline-and-fall-of-the-roman",
+"url": "https://standardebooks.org/ebooks?query=The+History+of+the+Decline+and+Fall+of+the+Roman+Empire",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-the-history-of-the-decline-and-fall-of-the-roman-h0",
+"parent_id": "demo-the-history-of-the-decline-and-fall-of-the-roman",
+"category": "highlight",
+"content": "history, which is, indeed, little more than the register of the crimes, follies, and misfortunes of mankind.",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-history-of-the-peloponnesian-war-thucydides",
+"title": "History of the Peloponnesian War",
+"author": "Thucydides",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"history": {
+"name": "history"
+},
+"ancient": {
+"name": "ancient"
+},
+"war": {
+"name": "war"
+},
+"classics": {
+"name": "classics"
+}
+},
+"reading_progress": 0.49,
+"saved_at": "2026-01-22T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-03-19T20:00:00Z",
+"summary": "A general explains, without comfort, how Athens lost.",
+"notes": "",
+"published_date": null,
+"word_count": 118000,
+"image_url": "demo:history-of-the-peloponnesian-war-thucydides",
+"url": "https://standardebooks.org/ebooks?query=History+of+the+Peloponnesian+War",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-history-of-the-peloponnesian-war-thucydides-h0",
+"parent_id": "demo-history-of-the-peloponnesian-war-thucydides",
+"category": "highlight",
+"content": "the strong do what they can and the weak suffer what they must.",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-history-of-the-peloponnesian-war-thucydides-h1",
+"parent_id": "demo-history-of-the-peloponnesian-war-thucydides",
+"category": "highlight",
+"content": "I have written my work, not as an essay which is to win the applause of the moment, but as a possession for all time.",
+"highlight_offset": 1,
+"tags": {}
+},
+{
+"id": "demo-histories-herodotus",
+"title": "Histories",
+"author": "Herodotus",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"history": {
+"name": "history"
+},
+"ancient": {
+"name": "ancient"
+},
+"classics": {
+"name": "classics"
+}
+},
+"reading_progress": 0.0,
+"saved_at": "2025-08-30T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": null,
+"summary": "The Persian wars, and everything he was told on the way.",
+"notes": "",
+"published_date": null,
+"word_count": 151000,
+"image_url": "demo:histories-herodotus",
+"url": "https://standardebooks.org/ebooks?query=Histories",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-sartor-resartus-thomas-carlyle",
+"title": "Sartor Resartus",
+"author": "Thomas Carlyle",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"philosophy": {
+"name": "philosophy"
+},
+"classics": {
+"name": "classics"
+},
+"satire": {
+"name": "satire"
+},
+"scottish": {
+"name": "scottish"
+}
+},
+"reading_progress": 0.0,
+"saved_at": "2026-06-22T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": null,
+"summary": "An editor struggles with a German professor's life work on the philosophy of clothes.",
+"notes": "",
+"published_date": null,
+"word_count": 158000,
+"image_url": "demo:sartor-resartus-thomas-carlyle",
+"url": "https://standardebooks.org/ebooks?query=Sartor+Resartus",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-eminent-victorians-lytton-strachey",
+"title": "Eminent Victorians",
+"author": "Lytton Strachey",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"biography": {
+"name": "biography"
+},
+"history": {
+"name": "history"
+},
+"britain": {
+"name": "britain"
+}
+},
+"reading_progress": 1.0,
+"saved_at": "2026-08-18T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-09-04T20:00:00Z",
+"summary": "Four reputations, taken down carefully.",
+"notes": "",
+"published_date": null,
+"word_count": 104000,
+"image_url": "demo:eminent-victorians-lytton-strachey",
+"url": "https://standardebooks.org/ebooks?query=Eminent+Victorians",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-eminent-victorians-lytton-strachey-h0",
+"parent_id": "demo-eminent-victorians-lytton-strachey",
+"category": "highlight",
+"content": "The history of the Victorian Age will never be written: we know too much about it.",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-eminent-victorians-lytton-strachey-h1",
+"parent_id": "demo-eminent-victorians-lytton-strachey",
+"category": "highlight",
+"content": "ignorance is the first requisite of the historian",
+"highlight_offset": 1,
+"tags": {}
+},
+{
+"id": "demo-the-autobiography-of-benjamin-franklin-benjamin",
+"title": "The Autobiography of Benjamin Franklin",
+"author": "Benjamin Franklin",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"memoir": {
+"name": "memoir"
+},
+"biography": {
+"name": "biography"
+},
+"america": {
+"name": "america"
+}
+},
+"reading_progress": 0.83,
+"saved_at": "2025-11-13T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-05-23T20:00:00Z",
+"summary": "A printer explains how he improved himself, with a chart.",
+"notes": "",
+"published_date": null,
+"word_count": 116000,
+"image_url": "demo:the-autobiography-of-benjamin-franklin-benjamin",
+"url": "https://standardebooks.org/ebooks?query=The+Autobiography+of+Benjamin+Franklin",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-narrative-of-the-life-of-frederick-douglass-fred",
+"title": "Narrative of the Life of Frederick Douglass",
+"author": "Frederick Douglass",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"memoir": {
+"name": "memoir"
+},
+"biography": {
+"name": "biography"
+},
+"history": {
+"name": "history"
+},
+"america": {
+"name": "america"
+}
+},
+"reading_progress": 1.0,
+"saved_at": "2025-11-12T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-06-13T20:00:00Z",
+"summary": "How a man taught himself to read, and what it cost those who owned him.",
+"notes": "",
+"published_date": null,
+"word_count": 37000,
+"image_url": "demo:narrative-of-the-life-of-frederick-douglass-fred",
+"url": "https://standardebooks.org/ebooks?query=Narrative+of+the+Life+of+Frederick+Douglass",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-narrative-of-the-life-of-frederick-douglass-fred-h0",
+"parent_id": "demo-narrative-of-the-life-of-frederick-douglass-fred",
+"category": "highlight",
+"content": "You have seen how a man was made a slave; you shall see how a slave was made a man.",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-narrative-of-the-life-of-frederick-douglass-fred-h1",
+"parent_id": "demo-narrative-of-the-life-of-frederick-douglass-fred",
+"category": "highlight",
+"content": "learning to read had been a curse rather than a blessing",
+"highlight_offset": 1,
+"tags": {}
+},
+{
+"id": "demo-the-education-of-henry-adams-henry-adams",
+"title": "The Education of Henry Adams",
+"author": "Henry Adams",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"memoir": {
+"name": "memoir"
+},
+"biography": {
+"name": "biography"
+},
+"history": {
+"name": "history"
+},
+"america": {
+"name": "america"
+}
+},
+"reading_progress": 0.0,
+"saved_at": "2026-02-10T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": null,
+"summary": "A man educated for the eighteenth century is delivered to the twentieth.",
+"notes": "",
+"published_date": null,
+"word_count": 101000,
+"image_url": "demo:the-education-of-henry-adams-henry-adams",
+"url": "https://standardebooks.org/ebooks?query=The+Education+of+Henry+Adams",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-the-origin-of-species-charles-darwin",
+"title": "The Origin of Species",
+"author": "Charles Darwin",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"science": {
+"name": "science"
+},
+"classics": {
+"name": "classics"
+},
+"british": {
+"name": "british"
+}
+},
+"reading_progress": 0.56,
+"saved_at": "2026-09-07T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-11-04T20:00:00Z",
+"summary": "Pigeons first, then everything else.",
+"notes": "",
+"published_date": null,
+"word_count": 180000,
+"image_url": "demo:the-origin-of-species-charles-darwin",
+"url": "https://standardebooks.org/ebooks?query=The+Origin+of+Species",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-the-origin-of-species-charles-darwin-h0",
+"parent_id": "demo-the-origin-of-species-charles-darwin",
+"category": "highlight",
+"content": "from so simple a beginning endless forms most beautiful and most wonderful have been, and are being evolved.",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-the-origin-of-species-charles-darwin-h1",
+"parent_id": "demo-the-origin-of-species-charles-darwin",
+"category": "highlight",
+"content": "I have called this principle, by which each slight variation, if useful, is preserved, by the term Natural Selection",
+"highlight_offset": 1,
+"tags": {}
+},
+{
+"id": "demo-flatland-edwin-a-abbott",
+"title": "Flatland",
+"author": "Edwin A. Abbott",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"science": {
+"name": "science"
+},
+"satire": {
+"name": "satire"
+},
+"classics": {
+"name": "classics"
+},
+"british": {
+"name": "british"
+},
+"4-star": {
+"name": "4-star"
+}
+},
+"reading_progress": 1.0,
+"saved_at": "2026-02-07T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-03-24T20:00:00Z",
+"summary": "A square is visited by a sphere and tries to tell people.",
+"notes": "",
+"published_date": null,
+"word_count": 33000,
+"image_url": "demo:flatland-edwin-a-abbott",
+"url": "https://standardebooks.org/ebooks?query=Flatland",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-flatland-edwin-a-abbott-h0",
+"parent_id": "demo-flatland-edwin-a-abbott",
+"category": "highlight",
+"content": "to be self-contented is to be vile and ignorant, and that to aspire is better than to be blindly and impotently happy.",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-essays-ralph-waldo-emerson",
+"title": "Essays",
+"author": "Ralph Waldo Emerson",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"essays": {
+"name": "essays"
+},
+"american": {
+"name": "american"
+},
+"philosophy": {
+"name": "philosophy"
+},
+"classics": {
+"name": "classics"
+}
+},
+"reading_progress": 0.19,
+"saved_at": "2025-11-01T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-08-15T20:00:00Z",
+"summary": "Self-reliance, friendship, circles; a sentence at a time.",
+"notes": "",
+"published_date": null,
+"word_count": 171000,
+"image_url": "demo:essays-ralph-waldo-emerson",
+"url": "https://standardebooks.org/ebooks?query=Essays",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-essays-ralph-waldo-emerson-h0",
+"parent_id": "demo-essays-ralph-waldo-emerson",
+"category": "highlight",
+"content": "A foolish consistency is the hobgoblin of little minds",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-essays-ralph-waldo-emerson-h1",
+"parent_id": "demo-essays-ralph-waldo-emerson",
+"category": "highlight",
+"content": "To be great is to be misunderstood.",
+"highlight_offset": 1,
+"tags": {}
+},
+{
+"id": "demo-essays-ralph-waldo-emerson-h2",
+"parent_id": "demo-essays-ralph-waldo-emerson",
+"category": "highlight",
+"content": "Whoso would be a man must be a nonconformist.",
+"highlight_offset": 2,
+"tags": {}
+},
+{
+"id": "demo-the-art-of-war-sun-tzu",
+"title": "The Art of War",
+"author": "Sun Tzu",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"war": {
+"name": "war"
+},
+"ancient": {
+"name": "ancient"
+},
+"classics": {
+"name": "classics"
+},
+"strategy": {
+"name": "strategy"
+}
+},
+"reading_progress": 1.0,
+"saved_at": "2026-09-11T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-11-24T20:00:00Z",
+"summary": "Thirteen short chapters on not having to fight.",
+"notes": "",
+"published_date": null,
+"word_count": 12000,
+"image_url": "demo:the-art-of-war-sun-tzu",
+"url": "https://standardebooks.org/ebooks?query=The+Art+of+War",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-the-art-of-war-sun-tzu-h0",
+"parent_id": "demo-the-art-of-war-sun-tzu",
+"category": "highlight",
+"content": "supreme excellence consists in breaking the enemy’s resistance without fighting.",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-the-art-of-war-sun-tzu-h1",
+"parent_id": "demo-the-art-of-war-sun-tzu",
+"category": "highlight",
+"content": "All warfare is based on deception.",
+"highlight_offset": 1,
+"tags": {}
+},
+{
+"id": "demo-the-art-of-war-sun-tzu-h2",
+"parent_id": "demo-the-art-of-war-sun-tzu",
+"category": "highlight",
+"content": "If you know the enemy and know yourself, you need not fear the result of a hundred battles.",
+"highlight_offset": 2,
+"tags": {}
+},
+{
+"id": "demo-the-souls-of-black-folk-w-e-b-du-bois",
+"title": "The Souls of Black Folk",
+"author": "W. E. B. Du Bois",
+"category": "epub",
+"parent_id": null,
+"location": "shortlist",
+"tags": {
+"essays": {
+"name": "essays"
+},
+"history": {
+"name": "history"
+},
+"society": {
+"name": "society"
+},
+"america": {
+"name": "america"
+}
+},
+"reading_progress": 0.0,
+"saved_at": "2026-11-07T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": null,
+"summary": "Fourteen essays on living behind the veil.",
+"notes": "",
+"published_date": null,
+"word_count": 99000,
+"image_url": "demo:the-souls-of-black-folk-w-e-b-du-bois",
+"url": "https://standardebooks.org/ebooks?query=The+Souls+of+Black+Folk",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-ulysses-james-joyce",
+"title": "Ulysses",
+"author": "James Joyce",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+}
+},
+"reading_progress": 0.04,
+"saved_at": "2026-11-24T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-12-19T20:00:00Z",
+"summary": "One ordinary day in Dublin, told eighteen ways.",
+"notes": "",
+"published_date": null,
+"word_count": 265000,
+"image_url": "demo:ulysses-james-joyce",
+"url": "https://standardebooks.org/ebooks?query=Ulysses",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-mrs-dalloway-virginia-woolf",
+"title": "Mrs. Dalloway",
+"author": "Virginia Woolf",
+"category": "epub",
+"parent_id": null,
+"location": "later",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"british": {
+"name": "british"
+}
+},
+"reading_progress": 0.47,
+"saved_at": "2025-12-28T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-04-29T20:00:00Z",
+"summary": "A party is prepared, and a stranger does not survive the day.",
+"notes": "",
+"published_date": null,
+"word_count": 159000,
+"image_url": "demo:mrs-dalloway-virginia-woolf",
+"url": "https://standardebooks.org/ebooks?query=Mrs.+Dalloway",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-mrs-dalloway-virginia-woolf-h0",
+"parent_id": "demo-mrs-dalloway-virginia-woolf",
+"category": "highlight",
+"content": "Mrs. Dalloway said she would buy the flowers herself.",
+"highlight_offset": 0,
+"tags": {}
+},
+{
+"id": "demo-to-the-lighthouse-virginia-woolf",
+"title": "To the Lighthouse",
+"author": "Virginia Woolf",
+"category": "epub",
+"parent_id": null,
+"location": "shortlist",
+"tags": {
+"fiction": {
+"name": "fiction"
+},
+"classics": {
+"name": "classics"
+},
+"british": {
+"name": "british"
+}
+},
+"reading_progress": 0.0,
+"saved_at": "2026-09-21T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": null,
+"summary": "A boat trip is put off for ten years.",
+"notes": "",
+"published_date": null,
+"word_count": 159000,
+"image_url": "demo:to-the-lighthouse-virginia-woolf",
+"url": "https://standardebooks.org/ebooks?query=To+the+Lighthouse",
+"site_name": "Standard Ebooks"
+},
+{
+"id": "demo-self-reliance",
+"title": "Self-Reliance",
+"author": "Ralph Waldo Emerson",
+"category": "article",
+"parent_id": null,
+"location": "later",
+"tags": {
+"essays": {
+"name": "essays"
+},
+"philosophy": {
+"name": "philosophy"
+},
+"american": {
+"name": "american"
+}
+},
+"reading_progress": 1.0,
+"saved_at": "2025-12-20T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-06-28T20:00:00Z",
+"summary": "Trust yourself, says Emerson, and be prepared to be thought inconsistent for it.",
+"notes": "",
+"published_date": null,
+"word_count": 10100,
+"image_url": "",
+"url": "https://en.wikisource.org/wiki/Self-Reliance",
+"site_name": "Wikisource"
+},
+{
+"id": "demo-civil-disobedience",
+"title": "Civil Disobedience",
+"author": "Henry David Thoreau",
+"category": "article",
+"parent_id": null,
+"location": "later",
+"tags": {
+"essays": {
+"name": "essays"
+},
+"politics": {
+"name": "politics"
+},
+"philosophy": {
+"name": "philosophy"
+},
+"american": {
+"name": "american"
+}
+},
+"reading_progress": 0.64,
+"saved_at": "2026-03-08T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-12-13T20:00:00Z",
+"summary": "One night in jail over a poll tax, and what a citizen owes a government he thinks is wrong.",
+"notes": "",
+"published_date": null,
+"word_count": 9300,
+"image_url": "",
+"url": "https://en.wikisource.org/wiki/Civil_Disobedience",
+"site_name": "Wikisource"
+},
+{
+"id": "demo-a-modest-proposal",
+"title": "A Modest Proposal",
+"author": "Jonathan Swift",
+"category": "article",
+"parent_id": null,
+"location": "archive",
+"tags": {
+"essays": {
+"name": "essays"
+},
+"satire": {
+"name": "satire"
+},
+"politics": {
+"name": "politics"
+}
+},
+"reading_progress": 1.0,
+"saved_at": "2026-04-28T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-06-10T20:00:00Z",
+"summary": "An economist's calm solution to poverty in Ireland, with recipes.",
+"notes": "",
+"published_date": null,
+"word_count": 3400,
+"image_url": "",
+"url": "https://en.wikisource.org/wiki/A_Modest_Proposal",
+"site_name": "Wikisource"
+},
+{
+"id": "demo-the-philosophy-of-composition",
+"title": "The Philosophy of Composition",
+"author": "Edgar Allan Poe",
+"category": "article",
+"parent_id": null,
+"location": "later",
+"tags": {
+"essays": {
+"name": "essays"
+},
+"poetry": {
+"name": "poetry"
+},
+"aesthetics": {
+"name": "aesthetics"
+},
+"american": {
+"name": "american"
+}
+},
+"reading_progress": 0.0,
+"saved_at": "2025-10-29T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": null,
+"summary": "Poe explains how he built The Raven backwards, from its effect.",
+"notes": "",
+"published_date": null,
+"word_count": 4600,
+"image_url": "",
+"url": "https://en.wikisource.org/wiki/The_Philosophy_of_Composition",
+"site_name": "Wikisource"
+},
+{
+"id": "demo-tradition-and-the-individual-talent",
+"title": "Tradition and the Individual Talent",
+"author": "T. S. Eliot",
+"category": "article",
+"parent_id": null,
+"location": "later",
+"tags": {
+"essays": {
+"name": "essays"
+},
+"poetry": {
+"name": "poetry"
+},
+"aesthetics": {
+"name": "aesthetics"
+}
+},
+"reading_progress": 0.35,
+"saved_at": "2026-09-05T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-12-09T20:00:00Z",
+"summary": "A new poem changes all the old ones, and the poet should get out of the way.",
+"notes": "",
+"published_date": null,
+"word_count": 3100,
+"image_url": "",
+"url": "https://en.wikisource.org/wiki/The_Sacred_Wood/Tradition_and_the_Individual_Talent",
+"site_name": "Wikisource"
+},
+{
+"id": "demo-the-tragedy-of-the-machine-shop",
+"title": "The Tragedy of the Machine Shop",
+"author": "The Editors",
+"category": "article",
+"parent_id": null,
+"location": "later",
+"tags": {
+"engineering": {
+"name": "engineering"
+},
+"technology": {
+"name": "technology"
+},
+"history": {
+"name": "history"
+}
+},
+"reading_progress": 0.0,
+"saved_at": "2025-07-16T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": null,
+"summary": "Placeholder article for the demo: what a town loses when the last lathe goes.",
+"notes": "",
+"published_date": null,
+"word_count": 2800,
+"image_url": "demo:the-tragedy-of-the-machine-shop",
+"url": "https://example.org/machine-shop",
+"site_name": "An invented magazine"
+},
+{
+"id": "demo-how-a-street-learns-to-be-crossed",
+"title": "How a Street Learns to Be Crossed",
+"author": "The Editors",
+"category": "article",
+"parent_id": null,
+"location": "later",
+"tags": {
+"urbanism": {
+"name": "urbanism"
+},
+"design": {
+"name": "design"
+}
+},
+"reading_progress": 0.22,
+"saved_at": "2026-07-17T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-11-17T20:00:00Z",
+"summary": "Placeholder article for the demo: kerbs, sight lines and the nerve of pedestrians.",
+"notes": "",
+"published_date": null,
+"word_count": 1900,
+"image_url": "demo:how-a-street-learns-to-be-crossed",
+"url": "https://example.org/street",
+"site_name": "An invented magazine"
+},
+{
+"id": "demo-notes-on-shelving",
+"title": "Notes on Shelving",
+"author": "The Editors",
+"category": "article",
+"parent_id": null,
+"location": "later",
+"tags": {
+"design": {
+"name": "design"
+},
+"culture": {
+"name": "culture"
+}
+},
+"reading_progress": 1.0,
+"saved_at": "2025-10-10T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-05-31T20:00:00Z",
+"summary": "Placeholder article for the demo: by author, by subject, by height, by guilt.",
+"notes": "",
+"published_date": null,
+"word_count": 1200,
+"image_url": "",
+"url": "https://example.org/shelving",
+"site_name": "An invented magazine"
+},
+{
+"id": "demo-on-the-electrodynamics-of-moving-bodies",
+"title": "On the Electrodynamics of Moving Bodies",
+"author": "Albert Einstein",
+"category": "pdf",
+"parent_id": null,
+"location": "later",
+"tags": {
+"science": {
+"name": "science"
+},
+"german": {
+"name": "german"
+}
+},
+"reading_progress": 0.12,
+"saved_at": "2026-05-22T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-11-29T20:00:00Z",
+"summary": "A magnet and a conductor, and the end of the ether.",
+"notes": "",
+"published_date": null,
+"word_count": 9200,
+"image_url": "",
+"url": "https://en.wikisource.org/wiki/On_the_Electrodynamics_of_Moving_Bodies_(1920_edition)",
+"site_name": "Wikisource"
+},
+{
+"id": "demo-on-the-tendency-of-species-to-form-varieties",
+"title": "On the Tendency of Species to Form Varieties",
+"author": "Charles Darwin and Alfred Russel Wallace",
+"category": "pdf",
+"parent_id": null,
+"location": "later",
+"tags": {
+"science": {
+"name": "science"
+},
+"british": {
+"name": "british"
+}
+},
+"reading_progress": 0.0,
+"saved_at": "2026-01-10T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": null,
+"summary": "Two men reach the same idea; it is read aloud to a society that hardly notices.",
+"notes": "",
+"published_date": null,
+"word_count": 6400,
+"image_url": "",
+"url": "https://en.wikisource.org/wiki/On_the_Tendency_of_Species_to_form_Varieties",
+"site_name": "Wikisource"
+},
+{
+"id": "demo-somebody-returned-a-book-today-that-was-due-in-1",
+"title": "Somebody returned a book today that was due in 1987...",
+"author": "The Night Desk",
+"category": "tweet",
+"parent_id": null,
+"location": "later",
+"tags": {
+"culture": {
+"name": "culture"
+}
+},
+"reading_progress": 1.0,
+"saved_at": "2026-09-16T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-09-28T20:00:00Z",
+"summary": "Somebody returned a book today that was due in 1987. No note. The bookmark was still in chapter two.",
+"notes": "",
+"published_date": null,
+"word_count": 38,
+"image_url": "",
+"url": "https://example.org/post/1",
+"site_name": "An invented network"
+},
+{
+"id": "demo-a-shelf-is-a-promise-you-make-to-a-later-self",
+"title": "A shelf is a promise you make to a later self...",
+"author": "The Night Desk",
+"category": "tweet",
+"parent_id": null,
+"location": "archive",
+"tags": {
+"culture": {
+"name": "culture"
+}
+},
+"reading_progress": 1.0,
+"saved_at": "2026-02-22T09:00:00Z",
+"updated_at": "2026-12-20T09:00:00Z",
+"last_opened_at": "2026-07-14T20:00:00Z",
+"summary": "A shelf is a promise you make to a later self, who has not agreed to it.",
+"notes": "",
+"published_date": null,
+"word_count": 31,
+"image_url": "",
+"url": "https://example.org/post/2",
+"site_name": "An invented network"
+}
+]

@@ -1,0 +1,14 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "librarian",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "app/server.py",
+        "8831"
+      ],
+      "port": 8831
+    }
+  ]
+}

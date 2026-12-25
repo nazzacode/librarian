@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/180.png">
+<meta name="theme-color" content="#fcfaf5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#161310" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-title" content="Librarian">
+<title>Librarian</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2314171a'/%3E%3Cpath d='M9 8h3v16H9zM14 8h3v16h-3zM19.5 9.2l2.9-.8 4 15-2.9.8z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<button class="skip" id="skip">Skip to the books</button>
+<header class="top">
+  <button class="railbtn" id="railBtn" aria-label="Show or hide the sidebar" title="Sidebar · ["><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.500" y="3.500" width="15" height="13" rx="2.500"/><path d="M7.500 3.500v13"/></svg></button>
+  <a class="mark" href="#" id="home"><svg viewBox="2 3 16.500 14.500" aria-hidden="true"><rect x="2.500" y="3.500" width="4" height="13.500" rx=".9"/><rect x="7.300" y="3.500" width="4" height="13.500" rx=".9"/><rect x="12.600" y="3.900" width="4" height="13.500" rx=".9" transform="rotate(-15 14.600 10.650)"/></svg><span>Librarian</span></a>
+  <nav class="views topnav" aria-label="Section">
+    <button id="navLib">Shelves</button>
+    <button id="navFind">Bookshop</button>
+  </nav>
+  <span class="sp"></span>
+  <button class="quiet" id="outboxBtn" hidden></button>
+  <span id="sample"></span>
+  <button class="tog" id="findBtn" aria-label="Search"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="5.500"/><path d="M13.200 13.200 17 17"/></svg></button>
+  <button class="tog" id="typeBtn" aria-label="Settings" title="Settings">Aa</button>
+  <button class="tog" id="themeBtn" aria-label="Colour theme"></button>
+</header>
+<form class="dock" id="dock" autocomplete="off">
+  <input id="say" type="text" role="combobox" aria-expanded="false" aria-controls="found" aria-autocomplete="list" spellcheck="false" autocapitalize="off" enterkeyhint="go" placeholder="Search, or ask the librarian" aria-label="Search, or ask the librarian">
+  <kbd>/</kbd>
+  <button type="button" id="mic" aria-label="Speak" title="Speak"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="7.500" y="2.500" width="5" height="9.500" rx="2.500"/><path d="M4.500 9.500a5.500 5.500 0 0 0 11 0M10 15v2.500"/></svg></button>
+  <div id="found" role="listbox" aria-label="Results"></div>
+</form>
+<div class="frame">
+  <aside class="rail" id="rail" aria-label="Library sections">
+    <nav id="railList"></nav>
+  </aside>
+  <div class="grip" id="grip" role="separator" aria-label="Resize sidebar"></div>
+  <main id="main">
+    <div class="head" id="head"></div>
+    <div class="guide" id="guide"></div>
+    <div id="quote"></div>
+    <div id="content"></div>
+  </main>
+  <nav class="scrub" id="scrub" aria-label="Jump"></nav>
+</div>
+<div class="veil" id="veil" hidden></div>
+<aside class="peek" id="peek" hidden aria-label="Book"></aside>
+<section class="desk" id="desk" hidden aria-label="Librarian"></section>
+<div class="menu" id="menu" hidden></div>
+<div class="toast" id="toast" role="status" hidden></div>
+<input type="file" id="file" accept=".epub,.pdf" multiple hidden>
+<script src="data/library.js"></script>
+<script src="data/edits.js"></script>
+<script src="search.js"></script>
+<script src="edits.js"></script>
+<script src="address.js"></script>
+<script src="window.js"></script>
+<script src="pick.js"></script>
+<script src="box.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

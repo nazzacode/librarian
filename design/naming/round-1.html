@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Names and marks</title>
+<!-- Fonts load from Google Fonts as the app does; offline the page falls back to Georgia. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --page:#fcfaf5; --ink:#2a2722; --ink2:#6f675a; --ink3:#9a9183; --rule:rgba(42,39,34,.12);
+  --body:"EB Garamond",Garamond,Georgia,serif; --display:"Cormorant Garamond","EB Garamond",Garamond,Georgia,serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--page:#1d1a16; --ink:#ebe5d9; --ink2:#a89f90; --ink3:#7d7568; --rule:rgba(235,229,217,.14)}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:18px/26px var(--body)}
+main{max-width:1040px;margin:0 auto;padding:72px 32px 120px}
+p{max-width:620px;margin:0 0 12px}
+a{color:inherit;text-decoration-color:var(--rule);text-underline-offset:3px}
+.label{font-size:15px;color:var(--ink2);font-variant:small-caps;letter-spacing:.06em}
+h1{font:400 64px/1 var(--display);margin:8px 0 24px;letter-spacing:-.01em}
+.lede{color:var(--ink2)}
+section{margin-top:96px}
+.head{display:flex;align-items:baseline;gap:20px;flex-wrap:wrap}
+.head .n{font-size:15px;color:var(--ink3);font-variant:small-caps;letter-spacing:.06em}
+h2{font:400 56px/1 var(--display);margin:0}
+.why{color:var(--ink2);margin-top:12px}
+.mark{margin-top:40px}
+.mark figcaption{font-size:15px;color:var(--ink2);margin-bottom:12px}
+.mark figcaption b{font-weight:500;color:var(--ink)}
+figure{margin:0}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.sw{background:#fff;color:#14171a;padding:32px;display:flex;align-items:center;gap:40px;flex-wrap:wrap;border:1px solid var(--rule)}
+.sw.dark{background:#17150f;color:#ebe8e5;border-color:transparent}
+.sw.dark img{filter:invert(1)}
+.lock{display:flex;align-items:center;font-family:var(--body);white-space:nowrap}
+.lock img{display:block;flex:none}
+.l120{gap:24px;font:400 56px/1 var(--display)}
+.l32{gap:10px;font-size:26px}
+.l16{gap:7px;font-size:16px}
+.small{display:flex;flex-direction:column;gap:22px}
+.rejected{margin-top:40px;color:var(--ink2);font-size:16px}
+.rejected .row{display:flex;gap:24px;align-items:center;margin-top:12px;flex-wrap:wrap}
+.rejected img{background:#fff;padding:6px}
+table{border-collapse:collapse;width:100%;font-size:16px;line-height:22px;margin-top:24px}
+th{font-weight:500;color:var(--ink2);text-align:left;border-bottom:1px solid var(--rule);padding:10px 12px 10px 0;vertical-align:bottom}
+td{padding:12px 12px 12px 0;vertical-align:top;color:var(--ink2)}
+td.name{font:400 26px/26px var(--display);color:var(--ink);white-space:nowrap}
+td.wm{white-space:nowrap;color:var(--ink);font-size:16px}
+tr.group td{padding-top:32px;font-variant:small-caps;letter-spacing:.06em;font-size:15px;color:var(--ink3)}
+.pick{color:var(--ink)}
+h3{font:400 34px/1.1 var(--display);margin:0 0 8px}
+ol.src{font-size:15px;line-height:22px;color:var(--ink2);padding-left:20px;max-width:760px}
+@media (max-width:760px){.pair{grid-template-columns:1fr} h1{font-size:44px} h2{font-size:42px} .l120{font-size:40px} table{display:block;overflow-x:auto}}
+</style>
+</head>
+<body>
+<main>
+<div class="label">Naming · 23 December 2026</div>
+<h1>Three names, and their marks</h1>
+<p class="lede">Twelve candidates in three groups, three recommended. Each recommended name is set beside each of its marks at 120, 32 and 16 pixels, on white and on dark. The full table and the checks are at the bottom.</p>
+<p class="lede">My order: <span class="pick">Librarian</span>, then <span class="pick">Stacks</span>, then <span class="pick">Carrel</span>.</p>
+
+<section>
+<div class="head"><span class="n">First</span><h2>Librarian</h2></div>
+<p class="why">The bar at the bottom is someone you ask, and the characters you unlock are librarians. The name is the feature.</p>
+<figure class="mark"><figcaption><b>Desk bell.</b> The bell on the counter: you ring, someone comes. Solid, holds at 16px. My pick. <span style="color:var(--ink3)">librarian-3-bell.png</span></figcaption>
+<div class="pair">
+<div class="sw">
+<div class="lock l120"><img src="librarian-3-bell.png" width="120" height="120" alt="">Librarian</div>
+<div class="small"><div class="lock l32"><img src="librarian-3-bell.png" width="32" height="32" alt="">Librarian</div>
+<div class="lock l16"><img src="librarian-3-bell.png" width="16" height="16" alt="">Librarian</div></div>
+</div>
+<div class="sw dark">
+<div class="lock l120"><img src="librarian-3-bell.png" width="120" height="120" alt="">Librarian</div>
+<div class="small"><div class="lock l32"><img src="librarian-3-bell.png" width="32" height="32" alt="">Librarian</div>
+<div class="lock l16"><img src="librarian-3-bell.png" width="16" height="16" alt="">Librarian</div></div>
+</div>
+</div></figure>
+<figure class="mark"><figcaption><b>Spectacles.</b> A person without a face. Clear at 32px; thin and pale at 16px. <span style="color:var(--ink3)">librarian-1-spectacles.png</span></figcaption>
+<div class="pair">
+<div class="sw">
+<div class="lock l120"><img src="librarian-1-spectacles.png" width="120" height="120" alt="">Librarian</div>
+<div class="small"><div class="lock l32"><img src="librarian-1-spectacles.png" width="32" height="32" alt="">Librarian</div>
+<div class="lock l16"><img src="librarian-1-spectacles.png" width="16" height="16" alt="">Librarian</div></div>
+</div>
+<div class="sw dark">
+<div class="lock l120"><img src="librarian-1-spectacles.png" width="120" height="120" alt="">Librarian</div>
+<div class="small"><div class="lock l32"><img src="librarian-1-spectacles.png" width="32" height="32" alt="">Librarian</div>
+<div class="lock l16"><img src="librarian-1-spectacles.png" width="16" height="16" alt="">Librarian</div></div>
+</div>
+</div></figure>
+<figure class="mark"><figcaption><b>Reading lamp.</b> Calm and heavy. At 16px it can be taken for a mushroom or a table. <span style="color:var(--ink3)">librarian-2-lamp.png</span></figcaption>
+<div class="pair">
+<div class="sw">
+<div class="lock l120"><img src="librarian-2-lamp.png" width="120" height="120" alt="">Librarian</div>
+<div class="small"><div class="lock l32"><img src="librarian-2-lamp.png" width="32" height="32" alt="">Librarian</div>
+<div class="lock l16"><img src="librarian-2-lamp.png" width="16" height="16" alt="">Librarian</div></div>
+</div>
+<div class="sw dark">
+<div class="lock l120"><img src="librarian-2-lamp.png" width="120" height="120" alt="">Librarian</div>
+<div class="small"><div class="lock l32"><img src="librarian-2-lamp.png" width="32" height="32" alt="">Librarian</div>
+<div class="lock l16"><img src="librarian-2-lamp.png" width="16" height="16" alt="">Librarian</div></div>
+</div>
+</div></figure>
+</section>
+<section>
+<div class="head"><span class="n">Second</span><h2>Stacks</h2></div>
+<p class="why">Plain as Library, but it means the shelves you walk among.</p>
+<figure class="mark"><figcaption><b>Three spines (the present mark).</b> Already in the app, redrawn from design/logo/logo-2.png. Still the best at 16px. <span style="color:var(--ink3)">stacks-0-current-spines.png</span></figcaption>
+<div class="pair">
+<div class="sw">
+<div class="lock l120"><img src="stacks-0-current-spines.png" width="120" height="120" alt="">Stacks</div>
+<div class="small"><div class="lock l32"><img src="stacks-0-current-spines.png" width="32" height="32" alt="">Stacks</div>
+<div class="lock l16"><img src="stacks-0-current-spines.png" width="16" height="16" alt="">Stacks</div></div>
+</div>
+<div class="sw dark">
+<div class="lock l120"><img src="stacks-0-current-spines.png" width="120" height="120" alt="">Stacks</div>
+<div class="small"><div class="lock l32"><img src="stacks-0-current-spines.png" width="32" height="32" alt="">Stacks</div>
+<div class="lock l16"><img src="stacks-0-current-spines.png" width="16" height="16" alt="">Stacks</div></div>
+</div>
+</div></figure>
+<figure class="mark"><figcaption><b>Pile of three.</b> The other meaning of the word. Good at 32px; the page edges fill in a little at 16px. <span style="color:var(--ink3)">stacks-1-pile.png</span></figcaption>
+<div class="pair">
+<div class="sw">
+<div class="lock l120"><img src="stacks-1-pile.png" width="120" height="120" alt="">Stacks</div>
+<div class="small"><div class="lock l32"><img src="stacks-1-pile.png" width="32" height="32" alt="">Stacks</div>
+<div class="lock l16"><img src="stacks-1-pile.png" width="16" height="16" alt="">Stacks</div></div>
+</div>
+<div class="sw dark">
+<div class="lock l120"><img src="stacks-1-pile.png" width="120" height="120" alt="">Stacks</div>
+<div class="small"><div class="lock l32"><img src="stacks-1-pile.png" width="32" height="32" alt="">Stacks</div>
+<div class="lock l16"><img src="stacks-1-pile.png" width="16" height="16" alt="">Stacks</div></div>
+</div>
+</div></figure>
+<div class="rejected">Generated and rejected:<div class="row"><img src="stacks-3-ladder.png" width="48" height="48" alt=""><img src="stacks-3-ladder.png" width="16" height="16" alt=""><span>Spines and ladder: the ladder is lost at 16px</span><img src="stacks-2-aisle.png" width="48" height="48" alt=""><img src="stacks-2-aisle.png" width="16" height="16" alt=""><span>Aisle: turns to grey at 16px</span></div></div>
+</section>
+<section>
+<div class="head"><span class="n">Third</span><h2>Carrel</h2></div>
+<p class="why">A desk of your own among the shelves: one room of a larger library.</p>
+<figure class="mark"><figcaption><b>Desk in its booth.</b> The carrel itself, front on. Very sturdy at 16px, though it could be read as a table under an arch. My pick. <span style="color:var(--ink3)">carrel-1-desk.png</span></figcaption>
+<div class="pair">
+<div class="sw">
+<div class="lock l120"><img src="carrel-1-desk.png" width="120" height="120" alt="">Carrel</div>
+<div class="small"><div class="lock l32"><img src="carrel-1-desk.png" width="32" height="32" alt="">Carrel</div>
+<div class="lock l16"><img src="carrel-1-desk.png" width="16" height="16" alt="">Carrel</div></div>
+</div>
+<div class="sw dark">
+<div class="lock l120"><img src="carrel-1-desk.png" width="120" height="120" alt="">Carrel</div>
+<div class="small"><div class="lock l32"><img src="carrel-1-desk.png" width="32" height="32" alt="">Carrel</div>
+<div class="lock l16"><img src="carrel-1-desk.png" width="16" height="16" alt="">Carrel</div></div>
+</div>
+</div></figure>
+<figure class="mark"><figcaption><b>Book in a niche.</b> Warmer; the open book survives at 16px as a notch. <span style="color:var(--ink3)">carrel-2-alcove.png</span></figcaption>
+<div class="pair">
+<div class="sw">
+<div class="lock l120"><img src="carrel-2-alcove.png" width="120" height="120" alt="">Carrel</div>
+<div class="small"><div class="lock l32"><img src="carrel-2-alcove.png" width="32" height="32" alt="">Carrel</div>
+<div class="lock l16"><img src="carrel-2-alcove.png" width="16" height="16" alt="">Carrel</div></div>
+</div>
+<div class="sw dark">
+<div class="lock l120"><img src="carrel-2-alcove.png" width="120" height="120" alt="">Carrel</div>
+<div class="small"><div class="lock l32"><img src="carrel-2-alcove.png" width="32" height="32" alt="">Carrel</div>
+<div class="lock l16"><img src="carrel-2-alcove.png" width="16" height="16" alt="">Carrel</div></div>
+</div>
+</div></figure>
+<div class="rejected">Generated and rejected:<div class="row"><img src="carrel-3-book-lamp.png" width="48" height="48" alt=""><img src="carrel-3-book-lamp.png" width="16" height="16" alt=""><span>Book under a lamp: the lamp becomes a blot at 16px</span></div></div>
+</section>
+
+<section>
+<h3>All twelve</h3>
+<p class="lede">"Already used" means a product for books or reading turned up under that name in a web search on 23 December 2026. "None found" is one search, not a trademark check. Numbers point to the sources below.</p>
+<table>
+<thead><tr><th>Name</th><th>At 16px</th><th>As a small serif wordmark</th><th>Fits, or risks</th><th>Already used for books?</th></tr></thead>
+<tbody>
+<tr class="group"><td colspan="5">Plain and literal</td></tr>
+<tr><td class="name">Library</td><td class="wm">Library</td><td>Seven letters, three ascenders and a tail on the y. Even and quiet.</td><td>Says what it is, and nothing else. It is also the name of a tab inside Reader, Kindle and Apple Books, so it names a part, not the thing.</td><td>As a section label everywhere; no standalone product found <sup>1</sup></td></tr>
+<tr><td class="name">Shelves</td><td class="wm">Shelves</td><td>Soft, all curves and one tall h and l. Reads slower than Library.</td><td>The app already has shelves in it, so the name would again be a part standing for the whole.</td><td>Yes: Shelves, Home Library Manager; Shelves, For Constant Readers <sup>2</sup></td></tr>
+<tr><td class="name pick">Stacks</td><td class="wm">Stacks</td><td>Six letters, compact, the t and k give it two posts. Holds at 13px.</td><td>Plain, yet "the stacks" is where you go wandering in a library. The present three-spines mark already fits. Slight risk: programmers hear a data structure.</td><td>Yes, small: Stacks Reading List (iPhone, not updated in years); Stacks Inc. makes public-library apps <sup>3</sup></td></tr>
+<tr><td class="name">Reading Room</td><td class="wm">Reading Room</td><td>Two words, twelve characters. Too long beside a 16px mark; the double R is handsome large.</td><td>Calm and a place. But the app is for finding books more than reading them, and two words make a weak tab title.</td><td>Yes: The Reading Room, Home Library <sup>4</sup></td></tr>
+<tr class="group"><td colspan="5">Character or role</td></tr>
+<tr><td class="name pick">Librarian</td><td class="wm">Librarian</td><td>Nine letters; L, b and the dotted i's make a clear outline. Long but legible at 13px.</td><td>The bar at the bottom is a librarian, and the unlockable characters are librarians. The name is the feature. You said it was good.</td><td>No exact match found; near names: eLibrarian, theLibrarian, LazyLibrarian <sup>5</sup></td></tr>
+<tr><td class="name">Bookkeeper</td><td class="wm">Bookkeeper</td><td>Ten letters with oo-kk-ee in a row: a curiosity, lumpy at small size.</td><td>A nice pun, keeper of books. But the word belongs to accounts and will always need explaining.</td><td>None found for books <sup>6</sup></td></tr>
+<tr><td class="name">Custodian</td><td class="wm">Custodian</td><td>Nine letters, mostly round. Reads cleanly.</td><td>Dignified, but in American English it is the janitor, and it sounds like software that guards things.</td><td>None found <sup>7</sup></td></tr>
+<tr><td class="name">Archivist</td><td class="wm">Archivist</td><td>Nine letters, thin strokes (i, i, t). Lighter on the page than Librarian.</td><td>Suggests storing, not reading. Colder than Librarian with no gain.</td><td>None found; nearest is ArchiveList, a read-later app <sup>8</sup></td></tr>
+<tr class="group"><td colspan="5">Place or game world</td></tr>
+<tr><td class="name pick">Carrel</td><td class="wm">Carrel</td><td>Six letters, a double r and one tall l at the end. Short and distinctive.</td><td>The desk in the stacks where you sit alone with a pile of books: a place inside the game world, not the whole building. Risk: many people do not know the word.</td><td>Yes: Carrel, Focus Reader &amp; Blocker (an iPhone e-reader); Carrel Bookshelf <sup>9</sup></td></tr>
+<tr><td class="name">Athenaeum</td><td class="wm">Athenaeum</td><td>Nine letters with the ae-eu knot in the middle. Grand large, hard to spell.</td><td>The right world, a private reading club. But it is a mouthful, and grander than a quiet page of covers.</td><td>Yes: Athenaeum, a self-hosted library server; an older FictionBook reader <sup>10</sup></td></tr>
+<tr><td class="name">Alcove</td><td class="wm">Alcove</td><td>Six letters, open and round. Pretty in Cormorant.</td><td>A nook to read in. Pleasant, but leans cosy, and says nothing of books by itself.</td><td>Yes: Alcove, an ebook library manager for Mac and iPad (developer's own pages only) <sup>11</sup></td></tr>
+<tr><td class="name">Scriptorium</td><td class="wm">Scriptorium</td><td>Eleven letters. Too long for the header; fine as a title.</td><td>The most game-like of the set. But a scriptorium is where books are copied, not read, and it tips towards costume.</td><td>None found <sup>12</sup></td></tr>
+</tbody>
+</table>
+</section>
+
+<section>
+<h3>Why this order</h3>
+<p><span class="pick">1. Librarian.</span> It names the one thing this app has that Reader does not: someone to ask. It carries the characters you want to unlock without any further invention, it is warm without being a game title, and nobody else's book product has exactly this name.</p>
+<p><span class="pick">2. Stacks.</span> The best plain name. It is as short as Library, but it means the shelves you walk among, so it holds the wandering idea quietly. The mark you already have draws it. The existing uses are small and stale.</p>
+<p><span class="pick">3. Carrel.</span> The best place name: unusual, short, handsome in a serif, and it gives the app a spot in a larger imagined library (the carrel now; the stacks, the desk, the bookshop as rooms later). It is third because the word is obscure and an iPhone e-reader already carries it, which matters only if this is ever published.</p>
+<p class="lede">One thing to keep in mind for any name with "Readwise" or "Books" in it: Readwise launched its own app called Readwise Books this month <sup>13</sup>.</p>
+</section>
+
+<section>
+<h3>Sources</h3>
+<ol class="src">
+<li>Library: search of reading-app round-ups; e.g. <a href="https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads">TechCrunch on Readwise Books</a>. Not checked as a product name beyond that.</li>
+<li>Shelves: <a href="https://apps.apple.com/us/app/id6757828544">Shelves, Home Library Manager</a>; <a href="https://apps.apple.com/app/id985954273">Shelves, For Constant Readers</a>.</li>
+<li>Stacks: <a href="https://apps.apple.com/us/app/stacks-reading-list/id734184669">Stacks Reading List</a>; Stacks Inc. via the <a href="https://apps.apple.com/us/app/id6449469791">Austin Memorial Library app</a>.</li>
+<li>Reading Room: <a href="https://apps.apple.com/app/id6818637233">The Reading Room: Home Library</a>.</li>
+<li>Librarian: <a href="https://apps.apple.com/us/app/id1523729873">eLibrarian</a>; <a href="https://alternativeto.net/software/thelibrarian">theLibrarian</a>; <a href="https://apps.umbrel.com/app/lazylibrarian">LazyLibrarian</a>.</li>
+<li>Bookkeeper: search for "Bookkeeper" / "Book Keeper" book trackers returned only apps under other names.</li>
+<li>Custodian: search returned no book or reading product of that name.</li>
+<li>Archivist: search returned <a href="https://apps.apple.com/dk/app/archivelist/id6449965443">ArchiveList</a> only.</li>
+<li>Carrel: <a href="https://iphoneaddict.fr/apps/livres/carrel-focus-reader-blocker-890.html">Carrel, Focus Reader &amp; Blocker</a>; <a href="https://alternativeto.net/software/carrel-bookshelf/">Carrel Bookshelf</a>.</li>
+<li>Athenaeum: <a href="https://athenaeum.quad4.io/">athenaeum.quad4.io</a>; <a href="https://sourceforge.net/projects/athenaeum/">Athenaeum, The FictionBook Reader</a>.</li>
+<li>Alcove: <a href="https://alcove-docs.pages.dev/library/">alcove-docs.pages.dev</a>.</li>
+<li>Scriptorium: search returned no ebook or reading app of that name.</li>
+<li><a href="https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads">TechCrunch, 17 December 2026</a>.</li>
+</ol>
+</section>
+</main>
+</body>
+</html>

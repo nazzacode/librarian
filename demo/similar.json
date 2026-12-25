@@ -1,0 +1,8074 @@
+{
+"pride and prejudice|austen": [
+{
+"title": "Little Women",
+"author": "Louisa May Alcott",
+"year": 1848,
+"ol": "/works/OL29983W",
+"editions": 1890,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8775559-M.jpg"
+},
+{
+"title": "Washington Square",
+"author": "Henry James",
+"year": 1880,
+"ol": "/works/OL276395W",
+"editions": 219,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8243278-M.jpg"
+},
+{
+"title": "The House of Mirth",
+"author": "Edith Wharton",
+"year": 1905,
+"ol": "/works/OL98587W",
+"editions": 694,
+"pg": "53272",
+"cover": "https://covers.openlibrary.org/b/id/9329539-M.jpg"
+},
+{
+"title": "The Mill on the Floss",
+"author": "George Eliot",
+"year": 1800,
+"ol": "/works/OL20938W",
+"editions": 763,
+"pg": "6688",
+"cover": "https://covers.openlibrary.org/b/id/8236884-M.jpg"
+},
+{
+"title": "The Great Gatsby",
+"author": "F. Scott Fitzgerald",
+"year": 1920,
+"ol": "/works/OL468431W",
+"editions": 1192,
+"pg": "64317",
+"cover": "https://covers.openlibrary.org/b/id/10590366-M.jpg"
+},
+{
+"title": "Women in Love",
+"author": "D. H. Lawrence",
+"year": 1877,
+"ol": "/works/OL81294W",
+"editions": 564,
+"pg": "4240",
+"cover": "https://covers.openlibrary.org/b/id/13140934-M.jpg"
+},
+{
+"title": "Ethan Frome",
+"author": "Edith Wharton",
+"year": 1910,
+"ol": "/works/OL98501W",
+"editions": 1000,
+"pg": "37990",
+"cover": "https://covers.openlibrary.org/b/id/8303480-M.jpg"
+},
+{
+"title": "Howards End",
+"author": "E. M. Forster",
+"year": 1910,
+"ol": "/works/OL88881W",
+"editions": 498,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8235207-M.jpg"
+},
+{
+"title": "Middlemarch",
+"author": "George Eliot",
+"year": 1871,
+"ol": "/works/OL20867W",
+"editions": 332,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/252882-M.jpg"
+},
+{
+"title": "Adventures of Huckleberry Finn",
+"author": "Mark Twain",
+"year": 1876,
+"ol": "/works/OL53908W",
+"editions": 2626,
+"pg": "76",
+"cover": "https://covers.openlibrary.org/b/id/8157718-M.jpg"
+},
+{
+"title": "Anne's House of Dreams",
+"author": "Lucy Maud Montgomery",
+"year": 1917,
+"ol": "/works/OL77764W",
+"editions": 822,
+"pg": "544",
+"cover": "https://covers.openlibrary.org/b/id/14640440-M.jpg"
+},
+{
+"title": "The Woodlanders",
+"author": "Thomas Hardy",
+"year": 1800,
+"ol": "/works/OL44990W",
+"editions": 392,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8243078-M.jpg"
+},
+{
+"title": "The old wives' tale",
+"author": "Arnold Bennett",
+"year": 1900,
+"ol": "/works/OL109236W",
+"editions": 172,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8243350-M.jpg"
+},
+{
+"title": "April Lady",
+"author": "Georgette Heyer",
+"year": 1956,
+"ol": "/works/OL4092682W",
+"editions": 38,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/221683-M.jpg"
+},
+{
+"title": "Great Expectations",
+"author": "Charles Dickens",
+"year": 1861,
+"ol": "/works/OL8721462W",
+"editions": 1489,
+"pg": "1400",
+"cover": "https://covers.openlibrary.org/b/id/13322313-M.jpg"
+},
+{
+"title": "Rose in Bloom",
+"author": "Louisa May Alcott",
+"year": 1876,
+"ol": "/works/OL30020W",
+"editions": 257,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/7242794-M.jpg"
+}
+],
+"emma|austen": [
+{
+"title": "A Room with a View",
+"author": "E. M. Forster",
+"year": 1905,
+"ol": "/works/OL88813W",
+"editions": 755,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/1748132-M.jpg"
+},
+{
+"title": "Washington Square",
+"author": "Henry James",
+"year": 1880,
+"ol": "/works/OL276395W",
+"editions": 219,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8243278-M.jpg"
+},
+{
+"title": "Adventures of Huckleberry Finn",
+"author": "Mark Twain",
+"year": 1876,
+"ol": "/works/OL53908W",
+"editions": 2626,
+"pg": "76",
+"cover": "https://covers.openlibrary.org/b/id/8157718-M.jpg"
+},
+{
+"title": "Middlemarch",
+"author": "George Eliot",
+"year": 1871,
+"ol": "/works/OL20867W",
+"editions": 332,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/252882-M.jpg"
+},
+{
+"title": "Three Men in a Boat (to say nothing of the dog)",
+"author": "Jerome Klapka Jérôme",
+"year": 1889,
+"ol": "/works/OL1793164W",
+"editions": 1136,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8243006-M.jpg"
+},
+{
+"title": "Anne's House of Dreams",
+"author": "Lucy Maud Montgomery",
+"year": 1917,
+"ol": "/works/OL77764W",
+"editions": 822,
+"pg": "544",
+"cover": "https://covers.openlibrary.org/b/id/14640440-M.jpg"
+},
+{
+"title": "The Adventures of Tom Sawyer",
+"author": "Mark Twain",
+"year": 1817,
+"ol": "/works/OL53919W",
+"editions": 879,
+"pg": "45333",
+"cover": "https://covers.openlibrary.org/b/id/12043351-M.jpg"
+},
+{
+"title": "Voyage Out",
+"author": "Virginia Woolf",
+"year": 1915,
+"ol": "/works/OL27064817W",
+"editions": 465,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/12621766-M.jpg"
+},
+{
+"title": "Little Women",
+"author": "Louisa May Alcott",
+"year": 1848,
+"ol": "/works/OL29983W",
+"editions": 1890,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8775559-M.jpg"
+},
+{
+"title": "Oliver Twist",
+"author": "Charles Dickens",
+"year": 1838,
+"ol": "/works/OL8193478W",
+"editions": 2211,
+"pg": "56586",
+"cover": "https://covers.openlibrary.org/b/id/13300802-M.jpg"
+},
+{
+"title": "Circle of Friends",
+"author": "Maeve Binchy",
+"year": 1990,
+"ol": "/works/OL56806W",
+"editions": 57,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5296581-M.jpg"
+},
+{
+"title": "Ethan Frome",
+"author": "Edith Wharton",
+"year": 1910,
+"ol": "/works/OL98501W",
+"editions": 1000,
+"pg": "37990",
+"cover": "https://covers.openlibrary.org/b/id/8303480-M.jpg"
+},
+{
+"title": "The Enchanted April",
+"author": "Elizabeth von Arnim",
+"year": 1922,
+"ol": "/works/OL8202750W",
+"editions": 209,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/872835-M.jpg"
+},
+{
+"title": "David Copperfield",
+"author": "Charles Dickens",
+"year": 1800,
+"ol": "/works/OL8662242W",
+"editions": 846,
+"pg": "766",
+"cover": "https://covers.openlibrary.org/b/id/1048892-M.jpg"
+},
+{
+"title": "Anne of Avonlea",
+"author": "Lucy Maud Montgomery",
+"year": 1909,
+"ol": "/works/OL77744W",
+"editions": 813,
+"pg": "49812",
+"cover": "https://covers.openlibrary.org/b/id/14638062-M.jpg"
+},
+{
+"title": "The Turn of the Screw",
+"author": "Henry James",
+"year": 1898,
+"ol": "/works/OL276386W",
+"editions": 563,
+"pg": "209",
+"cover": "https://covers.openlibrary.org/b/id/181493-M.jpg"
+}
+],
+"persuasion|austen": [
+{
+"title": "Powder and Patch",
+"author": "Georgette Heyer",
+"year": 1923,
+"ol": "/works/OL4092668W",
+"editions": 58,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8263370-M.jpg"
+},
+{
+"title": "The thirteen-gun salute",
+"author": "Patrick O'Brian",
+"year": 1989,
+"ol": "/works/OL11687343W",
+"editions": 27,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/13454750-M.jpg"
+},
+{
+"title": "The quest of the silver fleece",
+"author": "W. E. B. Du Bois",
+"year": 1911,
+"ol": "/works/OL28612W",
+"editions": 40,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/528453-M.jpg"
+},
+{
+"title": "Poems by John Keats",
+"author": "John Keats",
+"year": 1800,
+"ol": "/works/OL1455259W",
+"editions": 200,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5635209-M.jpg"
+},
+{
+"title": "The Wine - Dark Sea",
+"author": "Patrick O'Brian",
+"year": 1989,
+"ol": "/works/OL14870990W",
+"editions": 22,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/14039731-M.jpg"
+},
+{
+"title": "The Black Moth",
+"author": "Georgette Heyer",
+"year": 1921,
+"ol": "/works/OL4092663W",
+"editions": 90,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6888895-M.jpg"
+},
+{
+"title": "Throne of Jade (Temeraire, Book 2)",
+"author": "Naomi Novik",
+"year": 2006,
+"ol": "/works/OL5846666W",
+"editions": 22,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/211936-M.jpg"
+},
+{
+"title": "Peter Simple",
+"author": "Frederick Marryat",
+"year": 1834,
+"ol": "/works/OL166775W",
+"editions": 29,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/2037520-M.jpg"
+},
+{
+"title": "Passage to Mutiny",
+"author": "Douglas Reeman",
+"year": 1976,
+"ol": "/works/OL134181W",
+"editions": 28,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/714047-M.jpg"
+},
+{
+"title": "Relentless Pursuit",
+"author": "Douglas Reeman",
+"year": 1998,
+"ol": "/works/OL3871268W",
+"editions": 15,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/3233375-M.jpg"
+},
+{
+"title": "Plays (36)",
+"author": "William Shakespeare",
+"year": 1623,
+"ol": "/works/OL362289W",
+"editions": 256,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/9023411-M.jpg"
+},
+{
+"title": "A Fleet in Being",
+"author": "Rudyard Kipling",
+"year": 1898,
+"ol": "/works/OL19873W",
+"editions": 35,
+"pg": "45871",
+"cover": "https://covers.openlibrary.org/b/id/12713448-M.jpg"
+},
+{
+"title": "Theatre",
+"author": "William Somerset Maugham",
+"year": 1937,
+"ol": "/works/OL505794W",
+"editions": 37,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/229510-M.jpg"
+},
+{
+"title": "Commodore Hornblower",
+"author": "C. S. Forester",
+"year": 1945,
+"ol": "/works/OL1937648W",
+"editions": 30,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/9764996-M.jpg"
+},
+{
+"title": "The Sixth Wife (Wheeler Compass)",
+"author": "Eleanor Burford",
+"year": 1953,
+"ol": "/works/OL3453456W",
+"editions": 27,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/500010-M.jpg"
+},
+{
+"title": "The Touchstone",
+"author": "Edith Wharton",
+"year": 1900,
+"ol": "/works/OL98575W",
+"editions": 47,
+"pg": "267",
+"cover": "https://covers.openlibrary.org/b/id/9329022-M.jpg"
+}
+],
+"middlemarch|eliot": [
+{
+"title": "Pride and Prejudice",
+"author": "Jane Austen",
+"year": 1813,
+"ol": "/works/OL66554W",
+"editions": 4051,
+"pg": "1342",
+"cover": "https://covers.openlibrary.org/b/id/14348537-M.jpg"
+},
+{
+"title": "Emma",
+"author": "Jane Austen",
+"year": 1815,
+"ol": "/works/OL66513W",
+"editions": 2264,
+"pg": "158",
+"cover": "https://covers.openlibrary.org/b/id/9278312-M.jpg"
+},
+{
+"title": "Bleak House",
+"author": "Charles Dickens",
+"year": 1850,
+"ol": "/works/OL14868510W",
+"editions": 418,
+"pg": "1023",
+"cover": "https://covers.openlibrary.org/b/id/9279273-M.jpg"
+},
+{
+"title": "The Scarlet Letter",
+"author": "Nathaniel Hawthorne",
+"year": 1800,
+"ol": "/works/OL455305W",
+"editions": 2425,
+"pg": "36990",
+"cover": "https://covers.openlibrary.org/b/id/5654516-M.jpg"
+},
+{
+"title": "The Tenant of Wildfell Hall",
+"author": "Anne Brontë",
+"year": 1847,
+"ol": "/works/OL260101W",
+"editions": 558,
+"pg": "969",
+"cover": "https://covers.openlibrary.org/b/id/1023552-M.jpg"
+},
+{
+"title": "Dubliners",
+"author": "James Joyce",
+"year": 1914,
+"ol": "/works/OL86320W",
+"editions": 997,
+"pg": "2814",
+"cover": "https://covers.openlibrary.org/b/id/8216412-M.jpg"
+},
+{
+"title": "The Beautiful and Damned",
+"author": "F. Scott Fitzgerald",
+"year": 1920,
+"ol": "/works/OL468362W",
+"editions": 495,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/7152019-M.jpg"
+},
+{
+"title": "Little Women",
+"author": "Louisa May Alcott",
+"year": 1848,
+"ol": "/works/OL29983W",
+"editions": 1890,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8775559-M.jpg"
+},
+{
+"title": "Main Street",
+"author": "Sinclair Lewis",
+"year": 1905,
+"ol": "/works/OL51117W",
+"editions": 274,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8244638-M.jpg"
+},
+{
+"title": "Sons and Lovers",
+"author": "D. H. Lawrence",
+"year": 1913,
+"ol": "/works/OL81295W",
+"editions": 332,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8246175-M.jpg"
+},
+{
+"title": "Ethan Frome",
+"author": "Edith Wharton",
+"year": 1910,
+"ol": "/works/OL98501W",
+"editions": 1000,
+"pg": "37990",
+"cover": "https://covers.openlibrary.org/b/id/8303480-M.jpg"
+},
+{
+"title": "Mrs. Dalloway",
+"author": "Virginia Woolf",
+"year": 1925,
+"ol": "/works/OL39349W",
+"editions": 477,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6397580-M.jpg"
+},
+{
+"title": "The Portrait of a Lady",
+"author": "Henry James",
+"year": 1881,
+"ol": "/works/OL276365W",
+"editions": 432,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/3352367-M.jpg"
+},
+{
+"title": "Lady Audley's secret",
+"author": "Mary Elizabeth Braddon",
+"year": 1862,
+"ol": "/works/OL1490133W",
+"editions": 221,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/4513421-M.jpg"
+},
+{
+"title": "Sister Carrie",
+"author": "Theodore Dreiser",
+"year": 1900,
+"ol": "/works/OL100203W",
+"editions": 463,
+"pg": "5267",
+"cover": "https://covers.openlibrary.org/b/id/9330145-M.jpg"
+},
+{
+"title": "My Ántonia",
+"author": "Willa Cather",
+"year": 1918,
+"ol": "/works/OL12791W",
+"editions": 832,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8369013-M.jpg"
+}
+],
+"silas marner|eliot": [
+{
+"title": "The Scarlet Letter",
+"author": "Nathaniel Hawthorne",
+"year": 1800,
+"ol": "/works/OL455305W",
+"editions": 2425,
+"pg": "36990",
+"cover": "https://covers.openlibrary.org/b/id/5654516-M.jpg"
+},
+{
+"title": "The Turn of the Screw",
+"author": "Henry James",
+"year": 1898,
+"ol": "/works/OL276386W",
+"editions": 563,
+"pg": "209",
+"cover": "https://covers.openlibrary.org/b/id/181493-M.jpg"
+},
+{
+"title": "Cranford",
+"author": "Elizabeth Cleghorn Gaskell",
+"year": 1853,
+"ol": "/works/OL1103093W",
+"editions": 473,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5188445-M.jpg"
+},
+{
+"title": "Candide",
+"author": "Voltaire",
+"year": 1746,
+"ol": "/works/OL100672W",
+"editions": 1080,
+"pg": "4650",
+"cover": "https://covers.openlibrary.org/b/id/12736044-M.jpg"
+},
+{
+"title": "The Secret Garden",
+"author": "Frances Hodgson Burnett",
+"year": 1911,
+"ol": "/works/OL69612W",
+"editions": 1598,
+"pg": "113",
+"cover": "https://covers.openlibrary.org/b/id/12622062-M.jpg"
+},
+{
+"title": "Major Barbara",
+"author": "George Bernard Shaw",
+"year": 1909,
+"ol": "/works/OL1066517W",
+"editions": 175,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8245287-M.jpg"
+},
+{
+"title": "Little Women",
+"author": "Louisa May Alcott",
+"year": 1848,
+"ol": "/works/OL29983W",
+"editions": 1890,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8775559-M.jpg"
+},
+{
+"title": "Through the Looking-Glass",
+"author": "Lewis Carroll",
+"year": 1865,
+"ol": "/works/OL151406W",
+"editions": 1379,
+"pg": "12",
+"cover": "https://covers.openlibrary.org/b/id/11272464-M.jpg"
+},
+{
+"title": "Ethan Frome",
+"author": "Edith Wharton",
+"year": 1910,
+"ol": "/works/OL98501W",
+"editions": 1000,
+"pg": "37990",
+"cover": "https://covers.openlibrary.org/b/id/8303480-M.jpg"
+},
+{
+"title": "A Christmas Carol",
+"author": "Charles Dickens",
+"year": 1843,
+"ol": "/works/OL32466W",
+"editions": 3200,
+"pg": "46",
+"cover": "https://covers.openlibrary.org/b/id/12875748-M.jpg"
+},
+{
+"title": "The Importance of Being Earnest",
+"author": "Oscar Wilde",
+"year": 1893,
+"ol": "/works/OL27776452W",
+"editions": 455,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/1260453-M.jpg"
+},
+{
+"title": "Anne of Green Gables",
+"author": "Lucy Maud Montgomery",
+"year": 1908,
+"ol": "/works/OL77746W",
+"editions": 1299,
+"pg": "49717",
+"cover": "https://covers.openlibrary.org/b/id/14641084-M.jpg"
+},
+{
+"title": "Pride and Prejudice",
+"author": "Jane Austen",
+"year": 1813,
+"ol": "/works/OL66554W",
+"editions": 4051,
+"pg": "1342",
+"cover": "https://covers.openlibrary.org/b/id/14348537-M.jpg"
+},
+{
+"title": "A Tale of Two Cities",
+"author": "Charles Dickens",
+"year": 1832,
+"ol": "/works/OL8193465W",
+"editions": 2062,
+"pg": "48023",
+"cover": "https://covers.openlibrary.org/b/id/13301713-M.jpg"
+},
+{
+"title": "The Autobiography of Benjamin Franklin",
+"author": "Benjamin Franklin",
+"year": 1791,
+"ol": "/works/OL26492W",
+"editions": 679,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5647361-M.jpg"
+},
+{
+"title": "The Railway Children",
+"author": "Edith Nesbit",
+"year": 1900,
+"ol": "/works/OL99509W",
+"editions": 985,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/13241123-M.jpg"
+}
+],
+"bleak house|dickens": [
+{
+"title": "Mansfield Park",
+"author": "Jane Austen",
+"year": 1814,
+"ol": "/works/OL66530W",
+"editions": 1109,
+"pg": "141",
+"cover": "https://covers.openlibrary.org/b/id/14618737-M.jpg"
+},
+{
+"title": "Howards End",
+"author": "E. M. Forster",
+"year": 1910,
+"ol": "/works/OL88881W",
+"editions": 498,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8235207-M.jpg"
+},
+{
+"title": "Little Women",
+"author": "Louisa May Alcott",
+"year": 1848,
+"ol": "/works/OL29983W",
+"editions": 1890,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8775559-M.jpg"
+},
+{
+"title": "Pride and Prejudice",
+"author": "Jane Austen",
+"year": 1813,
+"ol": "/works/OL66554W",
+"editions": 4051,
+"pg": "1342",
+"cover": "https://covers.openlibrary.org/b/id/14348537-M.jpg"
+},
+{
+"title": "To Kill a Mockingbird",
+"author": "Harper Lee",
+"year": 1960,
+"ol": "/works/OL3140822W",
+"editions": 214,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/14351077-M.jpg"
+},
+{
+"title": "Middlemarch",
+"author": "George Eliot",
+"year": 1871,
+"ol": "/works/OL20867W",
+"editions": 332,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/252882-M.jpg"
+},
+{
+"title": "Sons and Lovers",
+"author": "D. H. Lawrence",
+"year": 1913,
+"ol": "/works/OL81295W",
+"editions": 332,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8246175-M.jpg"
+},
+{
+"title": "Washington Square",
+"author": "Henry James",
+"year": 1880,
+"ol": "/works/OL276395W",
+"editions": 219,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8243278-M.jpg"
+},
+{
+"title": "Tess of the d'Urbervilles",
+"author": "Thomas Hardy",
+"year": 1891,
+"ol": "/works/OL44927W",
+"editions": 747,
+"pg": "110",
+"cover": "https://covers.openlibrary.org/b/id/13109386-M.jpg"
+},
+{
+"title": "Evelina",
+"author": "Fanny Burney",
+"year": 1778,
+"ol": "/works/OL2252006W",
+"editions": 204,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/103219-M.jpg"
+},
+{
+"title": "The Song of the Lark",
+"author": "Willa Cather",
+"year": 1915,
+"ol": "/works/OL12831W",
+"editions": 409,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6728038-M.jpg"
+},
+{
+"title": "Ethan Frome",
+"author": "Edith Wharton",
+"year": 1910,
+"ol": "/works/OL98501W",
+"editions": 1000,
+"pg": "37990",
+"cover": "https://covers.openlibrary.org/b/id/8303480-M.jpg"
+},
+{
+"title": "The Scarlet Letter",
+"author": "Nathaniel Hawthorne",
+"year": 1800,
+"ol": "/works/OL455305W",
+"editions": 2425,
+"pg": "36990",
+"cover": "https://covers.openlibrary.org/b/id/5654516-M.jpg"
+},
+{
+"title": "The Mill on the Floss",
+"author": "George Eliot",
+"year": 1800,
+"ol": "/works/OL20938W",
+"editions": 763,
+"pg": "6688",
+"cover": "https://covers.openlibrary.org/b/id/8236884-M.jpg"
+},
+{
+"title": "The  black arrow",
+"author": "Robert Louis Stevenson",
+"year": 1888,
+"ol": "/works/OL24161W",
+"editions": 341,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8239493-M.jpg"
+},
+{
+"title": "The Picture of Dorian Gray",
+"author": "Oscar Wilde",
+"year": 1890,
+"ol": "/works/OL8193416W",
+"editions": 3014,
+"pg": "4078",
+"cover": "https://covers.openlibrary.org/b/id/14314858-M.jpg"
+}
+],
+"great expectations|dickens": [
+{
+"title": "Adventures of Huckleberry Finn",
+"author": "Mark Twain",
+"year": 1876,
+"ol": "/works/OL53908W",
+"editions": 2626,
+"pg": "76",
+"cover": "https://covers.openlibrary.org/b/id/8157718-M.jpg"
+},
+{
+"title": "Pride and Prejudice",
+"author": "Jane Austen",
+"year": 1813,
+"ol": "/works/OL66554W",
+"editions": 4051,
+"pg": "1342",
+"cover": "https://covers.openlibrary.org/b/id/14348537-M.jpg"
+},
+{
+"title": "Candide",
+"author": "Voltaire",
+"year": 1746,
+"ol": "/works/OL100672W",
+"editions": 1080,
+"pg": "4650",
+"cover": "https://covers.openlibrary.org/b/id/12736044-M.jpg"
+},
+{
+"title": "Sons and Lovers",
+"author": "D. H. Lawrence",
+"year": 1913,
+"ol": "/works/OL81295W",
+"editions": 332,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8246175-M.jpg"
+},
+{
+"title": "Three Men in a Boat (to say nothing of the dog)",
+"author": "Jerome Klapka Jérôme",
+"year": 1889,
+"ol": "/works/OL1793164W",
+"editions": 1136,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8243006-M.jpg"
+},
+{
+"title": "The Prince and the Pauper",
+"author": "Mark Twain",
+"year": 1881,
+"ol": "/works/OL53994W",
+"editions": 756,
+"pg": "47257",
+"cover": "https://covers.openlibrary.org/b/id/8221267-M.jpg"
+},
+{
+"title": "Kipps",
+"author": "H. G. Wells",
+"year": 1900,
+"ol": "/works/OL52261W",
+"editions": 112,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8244473-M.jpg"
+},
+{
+"title": "The Red Badge of Courage",
+"author": "Stephen Crane",
+"year": 1855,
+"ol": "/works/OL20844W",
+"editions": 639,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8236915-M.jpg"
+},
+{
+"title": "Treasure Island",
+"author": "Robert Louis Stevenson",
+"year": 1880,
+"ol": "/works/OL24034W",
+"editions": 1997,
+"pg": "49424",
+"cover": "https://covers.openlibrary.org/b/id/13859660-M.jpg"
+},
+{
+"title": "Poems by John Keats",
+"author": "John Keats",
+"year": 1800,
+"ol": "/works/OL1455259W",
+"editions": 200,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5635209-M.jpg"
+},
+{
+"title": "A Portrait of the Artist as a Young Man",
+"author": "James Joyce",
+"year": 1916,
+"ol": "/works/OL86343W",
+"editions": 766,
+"pg": "4217",
+"cover": "https://covers.openlibrary.org/b/id/9328410-M.jpg"
+},
+{
+"title": "Goldsmith's The vicar of Wakefield",
+"author": "Oliver Goldsmith",
+"year": 1766,
+"ol": "/works/OL890896W",
+"editions": 609,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6720851-M.jpg"
+},
+{
+"title": "This Side of Paradise",
+"author": "F. Scott Fitzgerald",
+"year": 1920,
+"ol": "/works/OL468488W",
+"editions": 631,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8243609-M.jpg"
+},
+{
+"title": "The Return of the Native",
+"author": "Thomas Hardy",
+"year": 1878,
+"ol": "/works/OL44994W",
+"editions": 205,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8162989-M.jpg"
+},
+{
+"title": "Mansfield Park",
+"author": "Jane Austen",
+"year": 1814,
+"ol": "/works/OL66530W",
+"editions": 1109,
+"pg": "141",
+"cover": "https://covers.openlibrary.org/b/id/14618737-M.jpg"
+},
+{
+"title": "Little Women",
+"author": "Louisa May Alcott",
+"year": 1848,
+"ol": "/works/OL29983W",
+"editions": 1890,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8775559-M.jpg"
+}
+],
+"hard times|dickens": [
+{
+"title": "The Tenant of Wildfell Hall",
+"author": "Anne Brontë",
+"year": 1847,
+"ol": "/works/OL260101W",
+"editions": 558,
+"pg": "969",
+"cover": "https://covers.openlibrary.org/b/id/1023552-M.jpg"
+},
+{
+"title": "Ethan Frome",
+"author": "Edith Wharton",
+"year": 1910,
+"ol": "/works/OL98501W",
+"editions": 1000,
+"pg": "37990",
+"cover": "https://covers.openlibrary.org/b/id/8303480-M.jpg"
+},
+{
+"title": "Rebecca of Sunnybrook Farm (Wordsworth Collection) (Wordsworth Collection)",
+"author": "Kate Douglas Smith Wiggin",
+"year": 1903,
+"ol": "/works/OL3468594W",
+"editions": 547,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/902103-M.jpg"
+},
+{
+"title": "The Beautiful and Damned",
+"author": "F. Scott Fitzgerald",
+"year": 1920,
+"ol": "/works/OL468362W",
+"editions": 495,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/7152019-M.jpg"
+},
+{
+"title": "Mrs. Dalloway",
+"author": "Virginia Woolf",
+"year": 1925,
+"ol": "/works/OL39349W",
+"editions": 477,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6397580-M.jpg"
+},
+{
+"title": "What's wrong with the world",
+"author": "Gilbert Keith Chesterton",
+"year": 1910,
+"ol": "/works/OL76479W",
+"editions": 213,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8246105-M.jpg"
+},
+{
+"title": "The Longest Journey",
+"author": "E. M. Forster",
+"year": 1907,
+"ol": "/works/OL88878W",
+"editions": 386,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/2955358-M.jpg"
+},
+{
+"title": "The mis-education of the Negro",
+"author": "Carter Godwin Woodson",
+"year": 1933,
+"ol": "/works/OL48136W",
+"editions": 101,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/799531-M.jpg"
+},
+{
+"title": "The Secret Adversary",
+"author": "Agatha Christie",
+"year": 1922,
+"ol": "/works/OL471789W",
+"editions": 800,
+"pg": "1155",
+"cover": "https://covers.openlibrary.org/b/id/14590159-M.jpg"
+},
+{
+"title": "Main Street",
+"author": "Sinclair Lewis",
+"year": 1905,
+"ol": "/works/OL51117W",
+"editions": 274,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8244638-M.jpg"
+},
+{
+"title": "Ulysses",
+"author": "James Joyce",
+"year": 1914,
+"ol": "/works/OL86318W",
+"editions": 612,
+"pg": "4300",
+"cover": "https://covers.openlibrary.org/b/id/13136548-M.jpg"
+},
+{
+"title": "Middlemarch",
+"author": "George Eliot",
+"year": 1871,
+"ol": "/works/OL20867W",
+"editions": 332,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/252882-M.jpg"
+},
+{
+"title": "My Ántonia",
+"author": "Willa Cather",
+"year": 1918,
+"ol": "/works/OL12791W",
+"editions": 832,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8369013-M.jpg"
+},
+{
+"title": "Anne of Green Gables",
+"author": "Lucy Maud Montgomery",
+"year": 1908,
+"ol": "/works/OL77746W",
+"editions": 1299,
+"pg": "49717",
+"cover": "https://covers.openlibrary.org/b/id/14641084-M.jpg"
+},
+{
+"title": "Brave New World",
+"author": "Aldous Huxley",
+"year": 1932,
+"ol": "/works/OL64365W",
+"editions": 723,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8231823-M.jpg"
+},
+{
+"title": "The Good Soldier",
+"author": "Ford Madox Ford",
+"year": 1915,
+"ol": "/works/OL509889W",
+"editions": 355,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/908543-M.jpg"
+}
+],
+"jane eyre|brontë": [
+{
+"title": "Emma",
+"author": "Jane Austen",
+"year": 1815,
+"ol": "/works/OL66513W",
+"editions": 2264,
+"pg": "158",
+"cover": "https://covers.openlibrary.org/b/id/9278312-M.jpg"
+},
+{
+"title": "Pride and Prejudice",
+"author": "Jane Austen",
+"year": 1813,
+"ol": "/works/OL66554W",
+"editions": 4051,
+"pg": "1342",
+"cover": "https://covers.openlibrary.org/b/id/14348537-M.jpg"
+},
+{
+"title": "The Scarlet Letter",
+"author": "Nathaniel Hawthorne",
+"year": 1800,
+"ol": "/works/OL455305W",
+"editions": 2425,
+"pg": "36990",
+"cover": "https://covers.openlibrary.org/b/id/5654516-M.jpg"
+},
+{
+"title": "Great Expectations",
+"author": "Charles Dickens",
+"year": 1861,
+"ol": "/works/OL8721462W",
+"editions": 1489,
+"pg": "1400",
+"cover": "https://covers.openlibrary.org/b/id/13322313-M.jpg"
+},
+{
+"title": "David Copperfield",
+"author": "Charles Dickens",
+"year": 1800,
+"ol": "/works/OL8662242W",
+"editions": 846,
+"pg": "766",
+"cover": "https://covers.openlibrary.org/b/id/1048892-M.jpg"
+},
+{
+"title": "Little Women",
+"author": "Louisa May Alcott",
+"year": 1848,
+"ol": "/works/OL29983W",
+"editions": 1890,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8775559-M.jpg"
+},
+{
+"title": "A Room with a View",
+"author": "E. M. Forster",
+"year": 1905,
+"ol": "/works/OL88813W",
+"editions": 755,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/1748132-M.jpg"
+},
+{
+"title": "Howards End",
+"author": "E. M. Forster",
+"year": 1910,
+"ol": "/works/OL88881W",
+"editions": 498,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8235207-M.jpg"
+},
+{
+"title": "Middlemarch",
+"author": "George Eliot",
+"year": 1871,
+"ol": "/works/OL20867W",
+"editions": 332,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/252882-M.jpg"
+},
+{
+"title": "The Portrait of a Lady",
+"author": "Henry James",
+"year": 1881,
+"ol": "/works/OL276365W",
+"editions": 432,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/3352367-M.jpg"
+},
+{
+"title": "The Great Gatsby",
+"author": "F. Scott Fitzgerald",
+"year": 1920,
+"ol": "/works/OL468431W",
+"editions": 1192,
+"pg": "64317",
+"cover": "https://covers.openlibrary.org/b/id/10590366-M.jpg"
+},
+{
+"title": "Romeo and Juliet",
+"author": "William Shakespeare",
+"year": 1597,
+"ol": "/works/OL362427W",
+"editions": 986,
+"pg": "6996",
+"cover": "https://covers.openlibrary.org/b/id/8257991-M.jpg"
+},
+{
+"title": "The House of Mirth",
+"author": "Edith Wharton",
+"year": 1905,
+"ol": "/works/OL98587W",
+"editions": 694,
+"pg": "53272",
+"cover": "https://covers.openlibrary.org/b/id/9329539-M.jpg"
+},
+{
+"title": "Ethan Frome",
+"author": "Edith Wharton",
+"year": 1910,
+"ol": "/works/OL98501W",
+"editions": 1000,
+"pg": "37990",
+"cover": "https://covers.openlibrary.org/b/id/8303480-M.jpg"
+},
+{
+"title": "A Midsummer Night's Dream",
+"author": "William Shakespeare",
+"year": 1600,
+"ol": "/works/OL259010W",
+"editions": 2015,
+"pg": "44831",
+"cover": "https://covers.openlibrary.org/b/id/7205924-M.jpg"
+},
+{
+"title": "Silas Marner",
+"author": "George Eliot",
+"year": 1800,
+"ol": "/works/OL20874W",
+"editions": 628,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/9286405-M.jpg"
+}
+],
+"wuthering heights|brontë": [
+{
+"title": "The Scarlet Letter",
+"author": "Nathaniel Hawthorne",
+"year": 1800,
+"ol": "/works/OL455305W",
+"editions": 2425,
+"pg": "36990",
+"cover": "https://covers.openlibrary.org/b/id/5654516-M.jpg"
+},
+{
+"title": "Howards End",
+"author": "E. M. Forster",
+"year": 1910,
+"ol": "/works/OL88881W",
+"editions": 498,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8235207-M.jpg"
+},
+{
+"title": "Ethan Frome",
+"author": "Edith Wharton",
+"year": 1910,
+"ol": "/works/OL98501W",
+"editions": 1000,
+"pg": "37990",
+"cover": "https://covers.openlibrary.org/b/id/8303480-M.jpg"
+},
+{
+"title": "Mansfield Park",
+"author": "Jane Austen",
+"year": 1814,
+"ol": "/works/OL66530W",
+"editions": 1109,
+"pg": "141",
+"cover": "https://covers.openlibrary.org/b/id/14618737-M.jpg"
+},
+{
+"title": "Hamlet",
+"author": "William Shakespeare",
+"year": 1603,
+"ol": "/works/OL9170454W",
+"editions": 2489,
+"pg": "31797",
+"cover": "https://covers.openlibrary.org/b/id/8281954-M.jpg"
+},
+{
+"title": "Madame Bovary",
+"author": "Gustave Flaubert",
+"year": 1856,
+"ol": "/works/OL893707W",
+"editions": 1558,
+"pg": "48359",
+"cover": "https://covers.openlibrary.org/b/id/12993424-M.jpg"
+},
+{
+"title": "Emma",
+"author": "Jane Austen",
+"year": 1815,
+"ol": "/works/OL66513W",
+"editions": 2264,
+"pg": "158",
+"cover": "https://covers.openlibrary.org/b/id/9278312-M.jpg"
+},
+{
+"title": "Adventures of Huckleberry Finn",
+"author": "Mark Twain",
+"year": 1876,
+"ol": "/works/OL53908W",
+"editions": 2626,
+"pg": "76",
+"cover": "https://covers.openlibrary.org/b/id/8157718-M.jpg"
+},
+{
+"title": "Three Men in a Boat (to say nothing of the dog)",
+"author": "Jerome Klapka Jérôme",
+"year": 1889,
+"ol": "/works/OL1793164W",
+"editions": 1136,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8243006-M.jpg"
+},
+{
+"title": "Silas Marner",
+"author": "George Eliot",
+"year": 1800,
+"ol": "/works/OL20874W",
+"editions": 628,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/9286405-M.jpg"
+},
+{
+"title": "Anne of Avonlea",
+"author": "Lucy Maud Montgomery",
+"year": 1909,
+"ol": "/works/OL77744W",
+"editions": 813,
+"pg": "49812",
+"cover": "https://covers.openlibrary.org/b/id/14638062-M.jpg"
+},
+{
+"title": "Adam Bede",
+"author": "George Eliot",
+"year": 1800,
+"ol": "/works/OL20935W",
+"editions": 543,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6379692-M.jpg"
+},
+{
+"title": "Eight cousins",
+"author": "Louisa May Alcott",
+"year": 1874,
+"ol": "/works/OL17846238W",
+"editions": 596,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8143360-M.jpg"
+},
+{
+"title": "Works [37 plays, 6 poems, sonnets]",
+"author": "William Shakespeare",
+"year": 1730,
+"ol": "/works/OL259028W",
+"editions": 213,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8779054-M.jpg"
+},
+{
+"title": "Little Women",
+"author": "Louisa May Alcott",
+"year": 1848,
+"ol": "/works/OL29983W",
+"editions": 1890,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8775559-M.jpg"
+},
+{
+"title": "Anne's House of Dreams",
+"author": "Lucy Maud Montgomery",
+"year": 1917,
+"ol": "/works/OL77764W",
+"editions": 822,
+"pg": "544",
+"cover": "https://covers.openlibrary.org/b/id/14640440-M.jpg"
+}
+],
+"frankenstein|shelley": [
+{
+"title": "The Invisible Man",
+"author": "H. G. Wells",
+"year": 1897,
+"ol": "/works/OL52266W",
+"editions": 563,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6419199-M.jpg"
+},
+{
+"title": "Dracula",
+"author": "Bram Stoker",
+"year": 1897,
+"ol": "/works/OL85892W",
+"editions": 1920,
+"pg": "345",
+"cover": "https://covers.openlibrary.org/b/id/12216503-M.jpg"
+},
+{
+"title": "The Strange Case of Dr. Jekyll and Mr. Hyde",
+"author": "Robert Louis Stevenson",
+"year": 1875,
+"ol": "/works/OL24156W",
+"editions": 377,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/295773-M.jpg"
+},
+{
+"title": "Bram Stoker's Dracula omnibus",
+"author": "Bram Stoker",
+"year": 1897,
+"ol": "/works/OL85875W",
+"editions": 598,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8028797-M.jpg"
+},
+{
+"title": "The Picture of Dorian Gray",
+"author": "Oscar Wilde",
+"year": 1890,
+"ol": "/works/OL8193416W",
+"editions": 3014,
+"pg": "4078",
+"cover": "https://covers.openlibrary.org/b/id/14314858-M.jpg"
+},
+{
+"title": "The Time Machine",
+"author": "H. G. Wells",
+"year": 1895,
+"ol": "/works/OL52267W",
+"editions": 1149,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/9009316-M.jpg"
+},
+{
+"title": "Northanger Abbey",
+"author": "Jane Austen",
+"year": 1818,
+"ol": "/works/OL66534W",
+"editions": 1014,
+"pg": "121",
+"cover": "https://covers.openlibrary.org/b/id/12567961-M.jpg"
+},
+{
+"title": "Monster Blood",
+"author": "Robert Lawrence Stine",
+"year": 1992,
+"ol": "/works/OL72431W",
+"editions": 34,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8259921-M.jpg"
+},
+{
+"title": "The White People",
+"author": "Arthur Machen",
+"year": 2004,
+"ol": "/works/OL3388994W",
+"editions": 247,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/1803998-M.jpg"
+},
+{
+"title": "The Great God Pan",
+"author": "Arthur Machen",
+"year": 1894,
+"ol": "/works/OL3388961W",
+"editions": 431,
+"pg": "389",
+"cover": "https://covers.openlibrary.org/b/id/921610-M.jpg"
+},
+{
+"title": "The Lost World",
+"author": "Arthur Conan Doyle",
+"year": 1900,
+"ol": "/works/OL262460W",
+"editions": 747,
+"pg": "51818",
+"cover": "https://covers.openlibrary.org/b/id/8231444-M.jpg"
+},
+{
+"title": "Carmilla",
+"author": "Sheridan Le Fanu",
+"year": 1971,
+"ol": "/works/OL2895536W",
+"editions": 571,
+"pg": "10007",
+"cover": "https://covers.openlibrary.org/b/id/973851-M.jpg"
+},
+{
+"title": "Percy Jackson",
+"author": "Rick Riordan",
+"year": 2005,
+"ol": "/works/OL492646W",
+"editions": 84,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/108909-M.jpg"
+},
+{
+"title": "The Willows",
+"author": "Algernon Blackwood",
+"year": 2002,
+"ol": "/works/OL2700635W",
+"editions": 280,
+"pg": "11438",
+"cover": "https://covers.openlibrary.org/b/id/2751803-M.jpg"
+},
+{
+"title": "Eaters of the Dead",
+"author": "Michael Crichton",
+"year": 1976,
+"ol": "/works/OL46873W",
+"editions": 50,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/12640575-M.jpg"
+},
+{
+"title": "The Battle of the Labyrinth",
+"author": "Rick Riordan",
+"year": 2005,
+"ol": "/works/OL492640W",
+"editions": 70,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6274739-M.jpg"
+}
+],
+"dracula|stoker": [
+{
+"title": "Treasure Island",
+"author": "Robert Louis Stevenson",
+"year": 1880,
+"ol": "/works/OL24034W",
+"editions": 1997,
+"pg": "49424",
+"cover": "https://covers.openlibrary.org/b/id/13859660-M.jpg"
+},
+{
+"title": "The Red Badge of Courage",
+"author": "Stephen Crane",
+"year": 1855,
+"ol": "/works/OL20844W",
+"editions": 639,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8236915-M.jpg"
+},
+{
+"title": "Interview With the Vampire",
+"author": "Anne Rice",
+"year": 1976,
+"ol": "/works/OL77826W",
+"editions": 83,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8401488-M.jpg"
+},
+{
+"title": "The Invisible Man",
+"author": "H. G. Wells",
+"year": 1897,
+"ol": "/works/OL52266W",
+"editions": 563,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6419199-M.jpg"
+},
+{
+"title": "Frankenstein; or, The Modern Prometheus",
+"author": "Mary Shelley",
+"year": 1818,
+"ol": "/works/OL450063W",
+"editions": 2190,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/12356249-M.jpg"
+},
+{
+"title": "King Solomon's Mines",
+"author": "H. Rider Haggard",
+"year": 1876,
+"ol": "/works/OL17448W",
+"editions": 1105,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8665393-M.jpg"
+},
+{
+"title": "The House of Seven Gables Readalong",
+"author": "Nathaniel Hawthorne",
+"year": 1851,
+"ol": "/works/OL455288W",
+"editions": 471,
+"pg": "77",
+"cover": "https://covers.openlibrary.org/b/id/10956643-M.jpg"
+},
+{
+"title": "The Turn of the Screw",
+"author": "Henry James",
+"year": 1898,
+"ol": "/works/OL276386W",
+"editions": 563,
+"pg": "209",
+"cover": "https://covers.openlibrary.org/b/id/181493-M.jpg"
+}
+],
+"picture of dorian gray|wilde": [
+{
+"title": "Bram Stoker's Dracula omnibus",
+"author": "Bram Stoker",
+"year": 1897,
+"ol": "/works/OL85875W",
+"editions": 598,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8028797-M.jpg"
+},
+{
+"title": "The Strange Case of Dr. Jekyll and Mr. Hyde",
+"author": "Robert Louis Stevenson",
+"year": 1875,
+"ol": "/works/OL24156W",
+"editions": 377,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/295773-M.jpg"
+},
+{
+"title": "The Great God Pan",
+"author": "Arthur Machen",
+"year": 1894,
+"ol": "/works/OL3388961W",
+"editions": 431,
+"pg": "389",
+"cover": "https://covers.openlibrary.org/b/id/921610-M.jpg"
+},
+{
+"title": "Twice-Told Tales",
+"author": "Nathaniel Hawthorne",
+"year": 1800,
+"ol": "/works/OL455489W",
+"editions": 369,
+"pg": "508",
+"cover": "https://covers.openlibrary.org/b/id/10223473-M.jpg"
+},
+{
+"title": "The Woman in White",
+"author": "Wilkie Collins",
+"year": 1800,
+"ol": "/works/OL176045W",
+"editions": 790,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/4684227-M.jpg"
+},
+{
+"title": "The Invisible Man",
+"author": "H. G. Wells",
+"year": 1897,
+"ol": "/works/OL52266W",
+"editions": 563,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6419199-M.jpg"
+},
+{
+"title": "Carmilla",
+"author": "Sheridan Le Fanu",
+"year": 1971,
+"ol": "/works/OL2895536W",
+"editions": 571,
+"pg": "10007",
+"cover": "https://covers.openlibrary.org/b/id/973851-M.jpg"
+},
+{
+"title": "The Turn of the Screw",
+"author": "Henry James",
+"year": 1898,
+"ol": "/works/OL276386W",
+"editions": 563,
+"pg": "209",
+"cover": "https://covers.openlibrary.org/b/id/181493-M.jpg"
+},
+{
+"title": "The Castle of Otranto",
+"author": "Horace Walpole",
+"year": 1764,
+"ol": "/works/OL183675W",
+"editions": 582,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6468730-M.jpg"
+},
+{
+"title": "A Christmas Carol",
+"author": "Charles Dickens",
+"year": 1843,
+"ol": "/works/OL32466W",
+"editions": 3200,
+"pg": "46",
+"cover": "https://covers.openlibrary.org/b/id/12875748-M.jpg"
+},
+{
+"title": "Frankenstein; or, The Modern Prometheus",
+"author": "Mary Shelley",
+"year": 1818,
+"ol": "/works/OL450063W",
+"editions": 2190,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/12356249-M.jpg"
+},
+{
+"title": "The House of Seven Gables Readalong",
+"author": "Nathaniel Hawthorne",
+"year": 1851,
+"ol": "/works/OL455288W",
+"editions": 471,
+"pg": "77",
+"cover": "https://covers.openlibrary.org/b/id/10956643-M.jpg"
+},
+{
+"title": "Dracula",
+"author": "Bram Stoker",
+"year": 1897,
+"ol": "/works/OL85892W",
+"editions": 1920,
+"pg": "345",
+"cover": "https://covers.openlibrary.org/b/id/12216503-M.jpg"
+},
+{
+"title": "The Prince and the Pauper",
+"author": "Mark Twain",
+"year": 1881,
+"ol": "/works/OL53994W",
+"editions": 756,
+"pg": "47257",
+"cover": "https://covers.openlibrary.org/b/id/8221267-M.jpg"
+},
+{
+"title": "Great Expectations",
+"author": "Charles Dickens",
+"year": 1861,
+"ol": "/works/OL8721462W",
+"editions": 1489,
+"pg": "1400",
+"cover": "https://covers.openlibrary.org/b/id/13322313-M.jpg"
+},
+{
+"title": "The Secret Garden",
+"author": "Frances Hodgson Burnett",
+"year": 1911,
+"ol": "/works/OL69612W",
+"editions": 1598,
+"pg": "113",
+"cover": "https://covers.openlibrary.org/b/id/12622062-M.jpg"
+}
+],
+"nostromo|conrad": [
+{
+"title": "The Sea-Wolf",
+"author": "Jack London",
+"year": 1900,
+"ol": "/works/OL144824W",
+"editions": 283,
+"pg": "48489",
+"cover": "https://covers.openlibrary.org/b/id/8236975-M.jpg"
+},
+{
+"title": "The plumed serpent",
+"author": "D. H. Lawrence",
+"year": 1926,
+"ol": "/works/OL81191W",
+"editions": 34,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/598268-M.jpg"
+},
+{
+"title": "The Iron Heel",
+"author": "Jack London",
+"year": 1907,
+"ol": "/works/OL74502W",
+"editions": 597,
+"pg": "24848",
+"cover": "https://covers.openlibrary.org/b/id/8243314-M.jpg"
+},
+{
+"title": "State and Revolution",
+"author": "Vladimir Il’ich Lenin",
+"year": 1900,
+"ol": "/works/OL301143W",
+"editions": 133,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/12727116-M.jpg"
+},
+{
+"title": "Robinson Crusoe",
+"author": "Daniel Defoe",
+"year": 1686,
+"ol": "/works/OL45089W",
+"editions": 2421,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/368541-M.jpg"
+},
+{
+"title": "It Can't Happen Here",
+"author": "Sinclair Lewis",
+"year": 1935,
+"ol": "/works/OL51145W",
+"editions": 157,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/12719018-M.jpg"
+},
+{
+"title": "Treasure Island",
+"author": "Robert Louis Stevenson",
+"year": 1881,
+"ol": "/works/OL29469980W",
+"editions": 110,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/13178250-M.jpg"
+},
+{
+"title": "New shoes for Sylvia",
+"author": "Johanna Hurwitz",
+"year": 1993,
+"ol": "/works/OL152012W",
+"editions": 7,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5723877-M.jpg"
+},
+{
+"title": "Adventures of Roderick Random",
+"author": "Tobias Smollett",
+"year": 1748,
+"ol": "/works/OL814632W",
+"editions": 72,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8245241-M.jpg"
+},
+{
+"title": "Soldiers of Fortune",
+"author": "Richard Harding Davis",
+"year": 1897,
+"ol": "/works/OL247075W",
+"editions": 131,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/2842313-M.jpg"
+},
+{
+"title": "Freedom's challenge",
+"author": "Anne McCaffrey",
+"year": 1998,
+"ol": "/works/OL73331W",
+"editions": 19,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/258599-M.jpg"
+},
+{
+"title": "Bodily Harm",
+"author": "Margaret Atwood",
+"year": 1981,
+"ol": "/works/OL675768W",
+"editions": 39,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/12506520-M.jpg"
+},
+{
+"title": "The Blue Lagoon",
+"author": "H. De Vere Stacpoole",
+"year": 1900,
+"ol": "/works/OL5289607W",
+"editions": 83,
+"pg": "393",
+"cover": "https://covers.openlibrary.org/b/id/1747387-M.jpg"
+},
+{
+"title": "Gascoyne",
+"author": "Robert Michael Ballantyne",
+"year": 1863,
+"ol": "/works/OL2320011W",
+"editions": 117,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5850043-M.jpg"
+},
+{
+"title": "May Day",
+"author": "F. Scott Fitzgerald",
+"year": 2004,
+"ol": "/works/OL468464W",
+"editions": 127,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/3062851-M.jpg"
+},
+{
+"title": "Billy Budd",
+"author": "Herman Melville",
+"year": 1900,
+"ol": "/works/OL102746W",
+"editions": 91,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/9223569-M.jpg"
+}
+],
+"secret agent|conrad": [
+{
+"title": "The Man Who Was Thursday",
+"author": "Gilbert Keith Chesterton",
+"year": 1908,
+"ol": "/works/OL76487W",
+"editions": 1105,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8242857-M.jpg"
+},
+{
+"title": "3rd Degree",
+"author": "James Patterson",
+"year": 2004,
+"ol": "/works/OL167144W",
+"editions": 34,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/190160-M.jpg"
+},
+{
+"title": "Cathedral",
+"author": "Nelson DeMille",
+"year": 1980,
+"ol": "/works/OL22897W",
+"editions": 43,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/10411107-M.jpg"
+},
+{
+"title": "The Levanter",
+"author": "Eric Ambler",
+"year": 1972,
+"ol": "/works/OL3297226W",
+"editions": 36,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/13379317-M.jpg"
+},
+{
+"title": "Saturday",
+"author": "Ian McEwan",
+"year": 2004,
+"ol": "/works/OL1855945W",
+"editions": 53,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/11280683-M.jpg"
+},
+{
+"title": "Deep Black",
+"author": "Stephen Coonts",
+"year": 2003,
+"ol": "/works/OL14923894W",
+"editions": 26,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/2595747-M.jpg"
+},
+{
+"title": "The Innocence of Father Brown (Father Brown Mystery)",
+"author": "Gilbert Keith Chesterton",
+"year": 1911,
+"ol": "/works/OL76341W",
+"editions": 859,
+"pg": "204",
+"cover": "https://covers.openlibrary.org/b/id/94081-M.jpg"
+},
+{
+"title": "Evening News, The",
+"author": "Arthur Hailey",
+"year": 1990,
+"ol": "/works/OL2475111W",
+"editions": 33,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/280384-M.jpg"
+},
+{
+"title": "O telefteos pirasmos",
+"author": "Nikos Kazantzakis",
+"year": 1901,
+"ol": "/works/OL85516W",
+"editions": 39,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/377179-M.jpg"
+},
+{
+"title": "London Bridges",
+"author": "James Patterson",
+"year": 2004,
+"ol": "/works/OL167163W",
+"editions": 37,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/187500-M.jpg"
+}
+],
+"moby dick|melville": [
+{
+"title": "The cruise of the Cachalot around the world after sperm whales",
+"author": "Frank Thomas Bullen",
+"year": 1897,
+"ol": "/works/OL2345179W",
+"editions": 86,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5856854-M.jpg"
+},
+{
+"title": "The world of ice, or, Adventures in the polar regions",
+"author": "Robert Michael Ballantyne",
+"year": 1860,
+"ol": "/works/OL2319977W",
+"editions": 94,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5635204-M.jpg"
+},
+{
+"title": "The Sea-Wolf",
+"author": "Jack London",
+"year": 1900,
+"ol": "/works/OL144824W",
+"editions": 283,
+"pg": "48489",
+"cover": "https://covers.openlibrary.org/b/id/8236975-M.jpg"
+},
+{
+"title": "The Call of the Wild",
+"author": "Jack London",
+"year": 1903,
+"ol": "/works/OL14942956W",
+"editions": 1775,
+"pg": "45487",
+"cover": "https://covers.openlibrary.org/b/id/12393037-M.jpg"
+},
+{
+"title": "Fighting the Whales",
+"author": "Robert Michael Ballantyne",
+"year": 1800,
+"ol": "/works/OL248474W",
+"editions": 57,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/2892284-M.jpg"
+},
+{
+"title": "The Old Man and the Sea",
+"author": "Ernest Hemingway",
+"year": 1952,
+"ol": "/works/OL63073W",
+"editions": 307,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/463307-M.jpg"
+},
+{
+"title": "The water-witch",
+"author": "James Fenimore Cooper",
+"year": 1830,
+"ol": "/works/OL78052W",
+"editions": 90,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/1846352-M.jpg"
+},
+{
+"title": "The Red Rover",
+"author": "James Fenimore Cooper",
+"year": 1827,
+"ol": "/works/OL77998W",
+"editions": 85,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5742734-M.jpg"
+},
+{
+"title": "The Invisible Man",
+"author": "H. G. Wells",
+"year": 1897,
+"ol": "/works/OL52266W",
+"editions": 563,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6419199-M.jpg"
+},
+{
+"title": "The Man Without a Country",
+"author": "Edward Everett Hale",
+"year": 1865,
+"ol": "/works/OL2339752W",
+"editions": 189,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8239495-M.jpg"
+},
+{
+"title": "The Adventures of Tom Sawyer",
+"author": "Mark Twain",
+"year": 1817,
+"ol": "/works/OL53919W",
+"editions": 879,
+"pg": "45333",
+"cover": "https://covers.openlibrary.org/b/id/12043351-M.jpg"
+},
+{
+"title": "Nightbirds on Nantucket (Wolves #3)",
+"author": "Joan Aiken",
+"year": 1966,
+"ol": "/works/OL14851456W",
+"editions": 27,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/75249-M.jpg"
+},
+{
+"title": "The Silver Chair",
+"author": "C. S. Lewis",
+"year": 1953,
+"ol": "/works/OL71078W",
+"editions": 142,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6950992-M.jpg"
+},
+{
+"title": "The Narrative of Arthur Gordon Pym",
+"author": "Edgar Allan Poe",
+"year": 1838,
+"ol": "/works/OL40962W",
+"editions": 391,
+"pg": "52676",
+"cover": "https://covers.openlibrary.org/b/id/7160877-M.jpg"
+},
+{
+"title": "One Flew Over the Cuckoo's Nest",
+"author": "Ken Kesey",
+"year": 1962,
+"ol": "/works/OL2944469W",
+"editions": 104,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/9272688-M.jpg"
+},
+{
+"title": "The Bell Jar",
+"author": "Sylvia Plath",
+"year": 1948,
+"ol": "/works/OL1865528W",
+"editions": 178,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8477115-M.jpg"
+}
+],
+"scarlet letter|hawthorne": [
+{
+"title": "Barchester Towers",
+"author": "Anthony Trollope",
+"year": 1815,
+"ol": "/works/OL109724W",
+"editions": 467,
+"pg": "3409",
+"cover": "https://covers.openlibrary.org/b/id/1468666-M.jpg"
+},
+{
+"title": "The Great Gatsby",
+"author": "F. Scott Fitzgerald",
+"year": 1920,
+"ol": "/works/OL468431W",
+"editions": 1192,
+"pg": "64317",
+"cover": "https://covers.openlibrary.org/b/id/10590366-M.jpg"
+},
+{
+"title": "Ethan Frome",
+"author": "Edith Wharton",
+"year": 1910,
+"ol": "/works/OL98501W",
+"editions": 1000,
+"pg": "37990",
+"cover": "https://covers.openlibrary.org/b/id/8303480-M.jpg"
+},
+{
+"title": "Lady Chatterley's Lover",
+"author": "D. H. Lawrence",
+"year": 1900,
+"ol": "/works/OL81180W",
+"editions": 515,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/12983362-M.jpg"
+},
+{
+"title": "Madame Bovary",
+"author": "Gustave Flaubert",
+"year": 1856,
+"ol": "/works/OL893707W",
+"editions": 1558,
+"pg": "48359",
+"cover": "https://covers.openlibrary.org/b/id/12993424-M.jpg"
+},
+{
+"title": "Howards End",
+"author": "E. M. Forster",
+"year": 1910,
+"ol": "/works/OL88881W",
+"editions": 498,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8235207-M.jpg"
+},
+{
+"title": "Twelfth Night, or What You Will",
+"author": "William Shakespeare",
+"year": 1734,
+"ol": "/works/OL362694W",
+"editions": 687,
+"pg": "27708",
+"cover": "https://covers.openlibrary.org/b/id/9119932-M.jpg"
+},
+{
+"title": "The Bostonians",
+"author": "Henry James",
+"year": 1885,
+"ol": "/works/OL276321W",
+"editions": 130,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6384571-M.jpg"
+},
+{
+"title": "The Awakening",
+"author": "Kate Chopin",
+"year": 1899,
+"ol": "/works/OL65430W",
+"editions": 347,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8750241-M.jpg"
+},
+{
+"title": "Ivanhoe",
+"author": "Sir Walter Scott",
+"year": 1800,
+"ol": "/works/OL863808W",
+"editions": 481,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/314235-M.jpg"
+},
+{
+"title": "Othello",
+"author": "William Shakespeare",
+"year": 1622,
+"ol": "/works/OL258850W",
+"editions": 1949,
+"pg": "2267",
+"cover": "https://covers.openlibrary.org/b/id/7165018-M.jpg"
+},
+{
+"title": "Jude the Obscure",
+"author": "Thomas Hardy",
+"year": 1895,
+"ol": "/works/OL44986W",
+"editions": 425,
+"pg": "153",
+"cover": "https://covers.openlibrary.org/b/id/12973053-M.jpg"
+},
+{
+"title": "The Portrait of a Lady",
+"author": "Henry James",
+"year": 1881,
+"ol": "/works/OL276365W",
+"editions": 432,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/3352367-M.jpg"
+},
+{
+"title": "Middlemarch",
+"author": "George Eliot",
+"year": 1871,
+"ol": "/works/OL20867W",
+"editions": 332,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/252882-M.jpg"
+},
+{
+"title": "The Good Soldier",
+"author": "Ford Madox Ford",
+"year": 1915,
+"ol": "/works/OL509889W",
+"editions": 355,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/908543-M.jpg"
+},
+{
+"title": "Some Do Not ..",
+"author": "Ford Madox Ford",
+"year": 1924,
+"ol": "/works/OL510006W",
+"editions": 77,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/14320492-M.jpg"
+}
+],
+"walden|thoreau": [
+{
+"title": "My first summer in the Sierra",
+"author": "John Muir",
+"year": 1911,
+"ol": "/works/OL1618182W",
+"editions": 93,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6267880-M.jpg"
+},
+{
+"title": "Black Boy",
+"author": "Richard Wright",
+"year": 1945,
+"ol": "/works/OL275946W",
+"editions": 64,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/12707931-M.jpg"
+},
+{
+"title": "In the wilderness",
+"author": "Charles Dudley Warner",
+"year": 1878,
+"ol": "/works/OL1497685W",
+"editions": 20,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/10675539-M.jpg"
+},
+{
+"title": "The Autobiography of Benjamin Franklin",
+"author": "Benjamin Franklin",
+"year": 1791,
+"ol": "/works/OL26492W",
+"editions": 679,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5647361-M.jpg"
+},
+{
+"title": "Histoire naturelle",
+"author": "Georges-Louis Leclerc, comte de Buffon",
+"year": 1749,
+"ol": "/works/OL1356870W",
+"editions": 174,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6130908-M.jpg"
+},
+{
+"title": "I Know Why the Caged Bird Sings",
+"author": "Maya Angelou",
+"year": 1969,
+"ol": "/works/OL80021W",
+"editions": 81,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/9367075-M.jpg"
+},
+{
+"title": "Adventures in friendship",
+"author": "David Grayson",
+"year": 1910,
+"ol": "/works/OL2243958W",
+"editions": 67,
+"pg": "10592",
+"cover": "https://covers.openlibrary.org/b/id/782924-M.jpg"
+},
+{
+"title": "Travels with Charley",
+"author": "John Steinbeck",
+"year": 1962,
+"ol": "/works/OL23192W",
+"editions": 78,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8219483-M.jpg"
+},
+{
+"title": "The story of my heart",
+"author": "Richard Jefferies",
+"year": 1883,
+"ol": "/works/OL1133483W",
+"editions": 88,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5815533-M.jpg"
+},
+{
+"title": "Adventures in Contentment",
+"author": "David Grayson",
+"year": 1907,
+"ol": "/works/OL2243957W",
+"editions": 55,
+"pg": "10605",
+"cover": "https://covers.openlibrary.org/b/id/6291667-M.jpg"
+},
+{
+"title": "De rerum natura",
+"author": "Titus Lucretius Carus",
+"year": 1486,
+"ol": "/works/OL1548597W",
+"editions": 537,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/566208-M.jpg"
+},
+{
+"title": "The Land of Little Rain",
+"author": "Mary Austin",
+"year": 1903,
+"ol": "/works/OL1917146W",
+"editions": 127,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8245372-M.jpg"
+},
+{
+"title": "The Secret Garden",
+"author": "Frances Hodgson Burnett",
+"year": 1911,
+"ol": "/works/OL69612W",
+"editions": 1598,
+"pg": "113",
+"cover": "https://covers.openlibrary.org/b/id/12622062-M.jpg"
+},
+{
+"title": "On Writing",
+"author": "Stephen King",
+"year": 1999,
+"ol": "/works/OL81601W",
+"editions": 70,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/9255939-M.jpg"
+},
+{
+"title": "The Souls of Black Folk",
+"author": "W. E. B. Du Bois",
+"year": 1903,
+"ol": "/works/OL28577W",
+"editions": 413,
+"pg": "408",
+"cover": "https://covers.openlibrary.org/b/id/6564090-M.jpg"
+},
+{
+"title": "Homer and His Age",
+"author": "Andrew Lang",
+"year": 1968,
+"ol": "/works/OL1089014W",
+"editions": 91,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/1812763-M.jpg"
+}
+],
+"adventures of huckleberry finn|twain": [],
+"age of innocence|wharton": [
+{
+"title": "Pride and Prejudice",
+"author": "Jane Austen",
+"year": 1813,
+"ol": "/works/OL66554W",
+"editions": 4051,
+"pg": "1342",
+"cover": "https://covers.openlibrary.org/b/id/14348537-M.jpg"
+},
+{
+"title": "The Pit",
+"author": "Frank Norris",
+"year": 1903,
+"ol": "/works/OL1794919W",
+"editions": 291,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8244629-M.jpg"
+},
+{
+"title": "The Beautiful and Damned",
+"author": "F. Scott Fitzgerald",
+"year": 1920,
+"ol": "/works/OL468362W",
+"editions": 495,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/7152019-M.jpg"
+},
+{
+"title": "The Woodlanders",
+"author": "Thomas Hardy",
+"year": 1800,
+"ol": "/works/OL44990W",
+"editions": 392,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8243078-M.jpg"
+},
+{
+"title": "Sense and Sensibility",
+"author": "Jane Austen",
+"year": 1811,
+"ol": "/works/OL66562W",
+"editions": 2091,
+"pg": "25946",
+"cover": "https://covers.openlibrary.org/b/id/9278292-M.jpg"
+},
+{
+"title": "Lady Chatterley's Lover",
+"author": "D. H. Lawrence",
+"year": 1900,
+"ol": "/works/OL81180W",
+"editions": 515,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/12983362-M.jpg"
+},
+{
+"title": "Madame Bovary",
+"author": "Gustave Flaubert",
+"year": 1856,
+"ol": "/works/OL893707W",
+"editions": 1558,
+"pg": "48359",
+"cover": "https://covers.openlibrary.org/b/id/12993424-M.jpg"
+},
+{
+"title": "The Bostonians",
+"author": "Henry James",
+"year": 1885,
+"ol": "/works/OL276321W",
+"editions": 130,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6384571-M.jpg"
+},
+{
+"title": "Anne of Ingleside",
+"author": "Lucy Maud Montgomery",
+"year": 1939,
+"ol": "/works/OL77747W",
+"editions": 280,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/14640696-M.jpg"
+},
+{
+"title": "Tono-Bungay",
+"author": "H. G. Wells",
+"year": 1890,
+"ol": "/works/OL52269W",
+"editions": 332,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/897404-M.jpg"
+},
+{
+"title": "The Portrait of a Lady",
+"author": "Henry James",
+"year": 1881,
+"ol": "/works/OL276365W",
+"editions": 432,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/3352367-M.jpg"
+},
+{
+"title": "The Great Gatsby",
+"author": "F. Scott Fitzgerald",
+"year": 1920,
+"ol": "/works/OL468431W",
+"editions": 1192,
+"pg": "64317",
+"cover": "https://covers.openlibrary.org/b/id/10590366-M.jpg"
+},
+{
+"title": "An American Tragedy",
+"author": "Theodore Dreiser",
+"year": 1900,
+"ol": "/works/OL100239W",
+"editions": 210,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/12728401-M.jpg"
+},
+{
+"title": "The Scarlet Letter",
+"author": "Nathaniel Hawthorne",
+"year": 1800,
+"ol": "/works/OL455305W",
+"editions": 2425,
+"pg": "36990",
+"cover": "https://covers.openlibrary.org/b/id/5654516-M.jpg"
+},
+{
+"title": "Jude the Obscure",
+"author": "Thomas Hardy",
+"year": 1895,
+"ol": "/works/OL44986W",
+"editions": 425,
+"pg": "153",
+"cover": "https://covers.openlibrary.org/b/id/12973053-M.jpg"
+},
+{
+"title": "The Tenant of Wildfell Hall",
+"author": "Anne Brontë",
+"year": 1847,
+"ol": "/works/OL260101W",
+"editions": 558,
+"pg": "969",
+"cover": "https://covers.openlibrary.org/b/id/1023552-M.jpg"
+}
+],
+"great gatsby|fitzgerald": [
+{
+"title": "The Scarlet Letter",
+"author": "Nathaniel Hawthorne",
+"year": 1800,
+"ol": "/works/OL455305W",
+"editions": 2425,
+"pg": "36990",
+"cover": "https://covers.openlibrary.org/b/id/5654516-M.jpg"
+},
+{
+"title": "Lady Chatterley's Lover",
+"author": "D. H. Lawrence",
+"year": 1900,
+"ol": "/works/OL81180W",
+"editions": 515,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/12983362-M.jpg"
+},
+{
+"title": "L'Éducation sentimentale",
+"author": "Gustave Flaubert",
+"year": 1898,
+"ol": "/works/OL893802W",
+"editions": 162,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/10507050-M.jpg"
+},
+{
+"title": "Madame Bovary",
+"author": "Gustave Flaubert",
+"year": 1856,
+"ol": "/works/OL893707W",
+"editions": 1558,
+"pg": "48359",
+"cover": "https://covers.openlibrary.org/b/id/12993424-M.jpg"
+},
+{
+"title": "The Portrait of a Lady",
+"author": "Henry James",
+"year": 1881,
+"ol": "/works/OL276365W",
+"editions": 432,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/3352367-M.jpg"
+},
+{
+"title": "Sense and Sensibility",
+"author": "Jane Austen",
+"year": 1811,
+"ol": "/works/OL66562W",
+"editions": 2091,
+"pg": "25946",
+"cover": "https://covers.openlibrary.org/b/id/9278292-M.jpg"
+},
+{
+"title": "The Red Badge of Courage",
+"author": "Stephen Crane",
+"year": 1855,
+"ol": "/works/OL20844W",
+"editions": 639,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8236915-M.jpg"
+},
+{
+"title": "Mrs. Dalloway",
+"author": "Virginia Woolf",
+"year": 1925,
+"ol": "/works/OL39349W",
+"editions": 477,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6397580-M.jpg"
+},
+{
+"title": "The Time Machine",
+"author": "H. G. Wells",
+"year": 1895,
+"ol": "/works/OL52267W",
+"editions": 1149,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/9009316-M.jpg"
+},
+{
+"title": "Twilight",
+"author": "Stephenie Meyer",
+"year": 2005,
+"ol": "/works/OL5720023W",
+"editions": 133,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/12641977-M.jpg"
+},
+{
+"title": "Persuasion",
+"author": "Jane Austen",
+"year": 1789,
+"ol": "/works/OL66544W",
+"editions": 1237,
+"pg": "105",
+"cover": "https://covers.openlibrary.org/b/id/12824691-M.jpg"
+},
+{
+"title": "The House of Mirth",
+"author": "Edith Wharton",
+"year": 1905,
+"ol": "/works/OL98587W",
+"editions": 694,
+"pg": "53272",
+"cover": "https://covers.openlibrary.org/b/id/9329539-M.jpg"
+},
+{
+"title": "A Room with a View",
+"author": "E. M. Forster",
+"year": 1905,
+"ol": "/works/OL88813W",
+"editions": 755,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/1748132-M.jpg"
+},
+{
+"title": "Ethan Frome",
+"author": "Edith Wharton",
+"year": 1910,
+"ol": "/works/OL98501W",
+"editions": 1000,
+"pg": "37990",
+"cover": "https://covers.openlibrary.org/b/id/8303480-M.jpg"
+},
+{
+"title": "My Ántonia",
+"author": "Willa Cather",
+"year": 1918,
+"ol": "/works/OL12791W",
+"editions": 832,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8369013-M.jpg"
+},
+{
+"title": "Rebecca",
+"author": "Daphne du Maurier",
+"year": 1938,
+"ol": "/works/OL36633W",
+"editions": 200,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8238729-M.jpg"
+}
+],
+"crime and punishment|dostoevsky": [],
+"brothers karamazov|dostoevsky": [
+{
+"title": "Poor Miss Finch",
+"author": "Wilkie Collins",
+"year": 1872,
+"ol": "/works/OL176089W",
+"editions": 132,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8242218-M.jpg"
+},
+{
+"title": "The ordeal of Richard Feverel",
+"author": "George Meredith",
+"year": 1859,
+"ol": "/works/OL890339W",
+"editions": 73,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8243110-M.jpg"
+},
+{
+"title": "The Pit",
+"author": "Frank Norris",
+"year": 1903,
+"ol": "/works/OL1794919W",
+"editions": 291,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8244629-M.jpg"
+},
+{
+"title": "The Professor's House",
+"author": "Willa Cather",
+"year": 1925,
+"ol": "/works/OL12798W",
+"editions": 261,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/573461-M.jpg"
+},
+{
+"title": "Riceyman Steps",
+"author": "Arnold Bennett",
+"year": 1923,
+"ol": "/works/OL109222W",
+"editions": 335,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/696629-M.jpg"
+},
+{
+"title": "The master of Ballantrae",
+"author": "Robert Louis Stevenson",
+"year": 1888,
+"ol": "/works/OL24164W",
+"editions": 205,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8230370-M.jpg"
+},
+{
+"title": "Mrs Dalloway",
+"author": "Virginia Woolf",
+"year": 1990,
+"ol": "/works/OL26733889W",
+"editions": 257,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/12621768-M.jpg"
+},
+{
+"title": "Cutting for Stone",
+"author": "Abraham Verghese",
+"year": 2009,
+"ol": "/works/OL14933038W",
+"editions": 34,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8474220-M.jpg"
+},
+{
+"title": "Mr. Scarborough's Family",
+"author": "Anthony Trollope",
+"year": 1883,
+"ol": "/works/OL109858W",
+"editions": 60,
+"pg": "12234",
+"cover": "https://covers.openlibrary.org/b/id/4516522-M.jpg"
+},
+{
+"title": "The Virginians",
+"author": "William Makepeace Thackeray",
+"year": 1858,
+"ol": "/works/OL16310W",
+"editions": 57,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8242308-M.jpg"
+},
+{
+"title": "Lady Audley's secret",
+"author": "Mary Elizabeth Braddon",
+"year": 1862,
+"ol": "/works/OL1490133W",
+"editions": 221,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/4513421-M.jpg"
+},
+{
+"title": "The Beautiful and Damned",
+"author": "F. Scott Fitzgerald",
+"year": 1920,
+"ol": "/works/OL468362W",
+"editions": 495,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/7152019-M.jpg"
+},
+{
+"title": "The Mill on the Floss",
+"author": "George Eliot",
+"year": 1800,
+"ol": "/works/OL20938W",
+"editions": 763,
+"pg": "6688",
+"cover": "https://covers.openlibrary.org/b/id/8236884-M.jpg"
+},
+{
+"title": "Gladiator",
+"author": "Philip Wylie",
+"year": 1930,
+"ol": "/works/OL31043W",
+"editions": 48,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/574893-M.jpg"
+},
+{
+"title": "Gone for Good",
+"author": "Harlan Coben",
+"year": 2002,
+"ol": "/works/OL79324W",
+"editions": 54,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/984345-M.jpg"
+},
+{
+"title": "The Flight of the Falcon",
+"author": "Daphne du Maurier",
+"year": 1965,
+"ol": "/works/OL10421716W",
+"editions": 36,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/7385724-M.jpg"
+}
+],
+"notes from underground|dostoevsky": [
+{
+"title": "Decamerone",
+"author": "Giovanni Boccaccio",
+"year": 1516,
+"ol": "/works/OL7180368W",
+"editions": 700,
+"pg": "23700",
+"cover": "https://covers.openlibrary.org/b/id/6073528-M.jpg"
+},
+{
+"title": "Gulliver's Travels",
+"author": "Jonathan Swift",
+"year": 1726,
+"ol": "/works/OL20600W",
+"editions": 1810,
+"pg": "829",
+"cover": "https://covers.openlibrary.org/b/id/12717083-M.jpg"
+}
+],
+"war and peace|tolstoy": [
+{
+"title": "Through Russian Snows",
+"author": "G. A. Henty",
+"year": 1895,
+"ol": "/works/OL1794637W",
+"editions": 139,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/2121829-M.jpg"
+},
+{
+"title": "Im Westen nichts Neues",
+"author": "Erich Maria Remarque",
+"year": 1928,
+"ol": "/works/OL1209288W",
+"editions": 226,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/12706822-M.jpg"
+},
+{
+"title": "The Red Badge of Courage",
+"author": "Stephen Crane",
+"year": 1855,
+"ol": "/works/OL20844W",
+"editions": 639,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8236915-M.jpg"
+},
+{
+"title": "A Tale of Two Cities",
+"author": "Charles Dickens",
+"year": 1832,
+"ol": "/works/OL8193465W",
+"editions": 2062,
+"pg": "48023",
+"cover": "https://covers.openlibrary.org/b/id/13301713-M.jpg"
+},
+{
+"title": "The Scarlet Letter",
+"author": "Nathaniel Hawthorne",
+"year": 1800,
+"ol": "/works/OL455305W",
+"editions": 2425,
+"pg": "36990",
+"cover": "https://covers.openlibrary.org/b/id/5654516-M.jpg"
+},
+{
+"title": "Where Eagles Dare",
+"author": "Alistair MacLean",
+"year": 1752,
+"ol": "/works/OL257692W",
+"editions": 171,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/290501-M.jpg"
+},
+{
+"title": "The Last of the Mohicans",
+"author": "James Fenimore Cooper",
+"year": 1826,
+"ol": "/works/OL77958W",
+"editions": 864,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8236937-M.jpg"
+},
+{
+"title": "The Horizon",
+"author": "Douglas Reeman",
+"year": 1993,
+"ol": "/works/OL3871274W",
+"editions": 31,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/1019631-M.jpg"
+},
+{
+"title": "Under Fire",
+"author": "Henri Barbusse",
+"year": 2009,
+"ol": "/works/OL21069238W",
+"editions": 33,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/11734565-M.jpg"
+},
+{
+"title": "Seven Pillars of Wisdom",
+"author": "T. E. Lawrence",
+"year": 1905,
+"ol": "/works/OL830503W",
+"editions": 152,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/1448352-M.jpg"
+},
+{
+"title": "Feldzug 1812 in Russland",
+"author": "Carl von Clausewitz",
+"year": 1970,
+"ol": "/works/OL62742W",
+"editions": 24,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/164713-M.jpg"
+},
+{
+"title": "A Farewell to Arms",
+"author": "Ernest Hemingway",
+"year": 1929,
+"ol": "/works/OL63072W",
+"editions": 181,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/7226599-M.jpg"
+},
+{
+"title": "The Naked and the Dead",
+"author": "Norman Mailer",
+"year": 1948,
+"ol": "/works/OL1822241W",
+"editions": 31,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/4363243-M.jpg"
+},
+{
+"title": "Lawrence and the Arabian adventure",
+"author": "Robert Graves",
+"year": 1927,
+"ol": "/works/OL5036818W",
+"editions": 33,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/11033234-M.jpg"
+},
+{
+"title": "Campaigning with Grant",
+"author": "Horace Porter",
+"year": 1897,
+"ol": "/works/OL5265020W",
+"editions": 32,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/574605-M.jpg"
+},
+{
+"title": "Complete Works of W. R. Bion",
+"author": "W. R. Bion",
+"year": 2014,
+"ol": "/works/OL21694912W",
+"editions": 108,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/13227090-M.jpg"
+}
+],
+"anna karenina|tolstoy": [],
+"fathers and children|turgenev": [],
+"count of monte cristo|dumas": [],
+"eugénie grandet|balzac": [],
+"madame bovary|flaubert": [
+{
+"title": "The Scarlet Letter",
+"author": "Nathaniel Hawthorne",
+"year": 1800,
+"ol": "/works/OL455305W",
+"editions": 2425,
+"pg": "36990",
+"cover": "https://covers.openlibrary.org/b/id/5654516-M.jpg"
+},
+{
+"title": "Candide",
+"author": "Voltaire",
+"year": 1746,
+"ol": "/works/OL100672W",
+"editions": 1080,
+"pg": "4650",
+"cover": "https://covers.openlibrary.org/b/id/12736044-M.jpg"
+},
+{
+"title": "Lady Chatterley's Lover",
+"author": "D. H. Lawrence",
+"year": 1900,
+"ol": "/works/OL81180W",
+"editions": 515,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/12983362-M.jpg"
+},
+{
+"title": "Mrs. Dalloway",
+"author": "Virginia Woolf",
+"year": 1925,
+"ol": "/works/OL39349W",
+"editions": 477,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6397580-M.jpg"
+},
+{
+"title": "Jude the Obscure",
+"author": "Thomas Hardy",
+"year": 1895,
+"ol": "/works/OL44986W",
+"editions": 425,
+"pg": "153",
+"cover": "https://covers.openlibrary.org/b/id/12973053-M.jpg"
+},
+{
+"title": "The Great Gatsby",
+"author": "F. Scott Fitzgerald",
+"year": 1920,
+"ol": "/works/OL468431W",
+"editions": 1192,
+"pg": "64317",
+"cover": "https://covers.openlibrary.org/b/id/10590366-M.jpg"
+},
+{
+"title": "Far from the Madding Crowd",
+"author": "Thomas Hardy",
+"year": 1874,
+"ol": "/works/OL44995W",
+"editions": 250,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/902038-M.jpg"
+},
+{
+"title": "The Awakening",
+"author": "Kate Chopin",
+"year": 1899,
+"ol": "/works/OL65430W",
+"editions": 347,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8750241-M.jpg"
+},
+{
+"title": "Princesse de Clèves",
+"author": "Madame de La Fayette",
+"year": 1678,
+"ol": "/works/OL1244914W",
+"editions": 417,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/119470-M.jpg"
+},
+{
+"title": "Assommoir",
+"author": "Émile Zola",
+"year": 1870,
+"ol": "/works/OL118983W",
+"editions": 83,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8243261-M.jpg"
+},
+{
+"title": "Notre Dame de Paris",
+"author": "Victor Hugo",
+"year": 1831,
+"ol": "/works/OL15202030W",
+"editions": 267,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/2626880-M.jpg"
+},
+{
+"title": "Sense and Sensibility",
+"author": "Jane Austen",
+"year": 1811,
+"ol": "/works/OL66562W",
+"editions": 2091,
+"pg": "25946",
+"cover": "https://covers.openlibrary.org/b/id/9278292-M.jpg"
+},
+{
+"title": "To the Lighthouse",
+"author": "Virginia Woolf",
+"year": 1927,
+"ol": "/works/OL39396W",
+"editions": 522,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8231846-M.jpg"
+},
+{
+"title": "Middlemarch",
+"author": "George Eliot",
+"year": 1871,
+"ol": "/works/OL20867W",
+"editions": 332,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/252882-M.jpg"
+},
+{
+"title": "Sons and Lovers",
+"author": "D. H. Lawrence",
+"year": 1913,
+"ol": "/works/OL81295W",
+"editions": 332,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8246175-M.jpg"
+},
+{
+"title": "Great Expectations",
+"author": "Charles Dickens",
+"year": 1861,
+"ol": "/works/OL8721462W",
+"editions": 1489,
+"pg": "1400",
+"cover": "https://covers.openlibrary.org/b/id/13322313-M.jpg"
+}
+],
+"charterhouse of parma|stendhal": [],
+"candide|voltaire": [
+{
+"title": "Adventures of Huckleberry Finn",
+"author": "Mark Twain",
+"year": 1876,
+"ol": "/works/OL53908W",
+"editions": 2626,
+"pg": "76",
+"cover": "https://covers.openlibrary.org/b/id/8157718-M.jpg"
+},
+{
+"title": "The Autobiography of Benjamin Franklin",
+"author": "Benjamin Franklin",
+"year": 1791,
+"ol": "/works/OL26492W",
+"editions": 679,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5647361-M.jpg"
+},
+{
+"title": "The History of Tom Jones",
+"author": "Henry Fielding",
+"year": 1749,
+"ol": "/works/OL45623W",
+"editions": 435,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/12968864-M.jpg"
+},
+{
+"title": "Great Expectations",
+"author": "Charles Dickens",
+"year": 1861,
+"ol": "/works/OL8721462W",
+"editions": 1489,
+"pg": "1400",
+"cover": "https://covers.openlibrary.org/b/id/13322313-M.jpg"
+},
+{
+"title": "Three Men in a Boat (to say nothing of the dog)",
+"author": "Jerome Klapka Jérôme",
+"year": 1889,
+"ol": "/works/OL1793164W",
+"editions": 1136,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8243006-M.jpg"
+},
+{
+"title": "Madame Bovary",
+"author": "Gustave Flaubert",
+"year": 1856,
+"ol": "/works/OL893707W",
+"editions": 1558,
+"pg": "48359",
+"cover": "https://covers.openlibrary.org/b/id/12993424-M.jpg"
+},
+{
+"title": "Silas Marner",
+"author": "George Eliot",
+"year": 1800,
+"ol": "/works/OL20874W",
+"editions": 628,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/9286405-M.jpg"
+},
+{
+"title": "Meditations",
+"author": "Marcus Aurelius",
+"year": 1626,
+"ol": "/works/OL1317211W",
+"editions": 647,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/211529-M.jpg"
+},
+{
+"title": "The Scarlet Letter",
+"author": "Nathaniel Hawthorne",
+"year": 1800,
+"ol": "/works/OL455305W",
+"editions": 2425,
+"pg": "36990",
+"cover": "https://covers.openlibrary.org/b/id/5654516-M.jpg"
+},
+{
+"title": "Through the Looking-Glass",
+"author": "Lewis Carroll",
+"year": 1865,
+"ol": "/works/OL151406W",
+"editions": 1379,
+"pg": "12",
+"cover": "https://covers.openlibrary.org/b/id/11272464-M.jpg"
+},
+{
+"title": "Little Women",
+"author": "Louisa May Alcott",
+"year": 1848,
+"ol": "/works/OL29983W",
+"editions": 1890,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8775559-M.jpg"
+},
+{
+"title": "Gulliver's Travels",
+"author": "Jonathan Swift",
+"year": 1726,
+"ol": "/works/OL20600W",
+"editions": 1810,
+"pg": "829",
+"cover": "https://covers.openlibrary.org/b/id/12717083-M.jpg"
+},
+{
+"title": "The Pathfinder",
+"author": "James Fenimore Cooper",
+"year": 1800,
+"ol": "/works/OL78009W",
+"editions": 427,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8980913-M.jpg"
+},
+{
+"title": "Treasure Island",
+"author": "Robert Louis Stevenson",
+"year": 1880,
+"ol": "/works/OL24034W",
+"editions": 1997,
+"pg": "49424",
+"cover": "https://covers.openlibrary.org/b/id/13859660-M.jpg"
+},
+{
+"title": "Dracula",
+"author": "Bram Stoker",
+"year": 1897,
+"ol": "/works/OL85892W",
+"editions": 1920,
+"pg": "345",
+"cover": "https://covers.openlibrary.org/b/id/12216503-M.jpg"
+},
+{
+"title": "The Secret Garden",
+"author": "Frances Hodgson Burnett",
+"year": 1911,
+"ol": "/works/OL69612W",
+"editions": 1598,
+"pg": "113",
+"cover": "https://covers.openlibrary.org/b/id/12622062-M.jpg"
+}
+],
+"don quixote|saavedra": [],
+"gulliver s travels|swift": [
+{
+"title": "Robinson Crusoe",
+"author": "Daniel Defoe",
+"year": 1686,
+"ol": "/works/OL45089W",
+"editions": 2421,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/368541-M.jpg"
+},
+{
+"title": "Adventures of Huckleberry Finn",
+"author": "Mark Twain",
+"year": 1876,
+"ol": "/works/OL53908W",
+"editions": 2626,
+"pg": "76",
+"cover": "https://covers.openlibrary.org/b/id/8157718-M.jpg"
+},
+{
+"title": "Alice's Adventures in Wonderland",
+"author": "Lewis Carroll",
+"year": 1865,
+"ol": "/works/OL138052W",
+"editions": 3565,
+"pg": "19002",
+"cover": "https://covers.openlibrary.org/b/id/10527843-M.jpg"
+},
+{
+"title": "Three Men in a Boat (to say nothing of the dog)",
+"author": "Jerome Klapka Jérôme",
+"year": 1889,
+"ol": "/works/OL1793164W",
+"editions": 1136,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8243006-M.jpg"
+},
+{
+"title": "Treasure Island",
+"author": "Robert Louis Stevenson",
+"year": 1880,
+"ol": "/works/OL24034W",
+"editions": 1997,
+"pg": "49424",
+"cover": "https://covers.openlibrary.org/b/id/13859660-M.jpg"
+},
+{
+"title": "The Pickwick Papers",
+"author": "Charles Dickens",
+"year": 1800,
+"ol": "/works/OL8763776W",
+"editions": 539,
+"pg": "580",
+"cover": "https://covers.openlibrary.org/b/id/13130696-M.jpg"
+},
+{
+"title": "Flatland",
+"author": "Edwin Abbott Abbott",
+"year": 1884,
+"ol": "/works/OL118388W",
+"editions": 585,
+"pg": "201",
+"cover": "https://covers.openlibrary.org/b/id/10069547-M.jpg"
+},
+{
+"title": "The Wonderful Wizard of Oz",
+"author": "L. Frank Baum",
+"year": 1899,
+"ol": "/works/OL18417W",
+"editions": 2052,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/552443-M.jpg"
+},
+{
+"title": "Five Children and It",
+"author": "Edith Nesbit",
+"year": 1905,
+"ol": "/works/OL99499W",
+"editions": 950,
+"pg": "17314",
+"cover": "https://covers.openlibrary.org/b/id/28174-M.jpg"
+},
+{
+"title": "Through the Looking-Glass",
+"author": "Lewis Carroll",
+"year": 1865,
+"ol": "/works/OL151406W",
+"editions": 1379,
+"pg": "12",
+"cover": "https://covers.openlibrary.org/b/id/11272464-M.jpg"
+},
+{
+"title": "Utopia",
+"author": "Thomas More",
+"year": 1518,
+"ol": "/works/OL15366912W",
+"editions": 199,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/7222976-M.jpg"
+},
+{
+"title": "Kim",
+"author": "Rudyard Kipling",
+"year": 1901,
+"ol": "/works/OL19908W",
+"editions": 942,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/1053011-M.jpg"
+},
+{
+"title": "Dracula",
+"author": "Bram Stoker",
+"year": 1897,
+"ol": "/works/OL85892W",
+"editions": 1920,
+"pg": "345",
+"cover": "https://covers.openlibrary.org/b/id/12216503-M.jpg"
+},
+{
+"title": "The Adventures of Tom Sawyer",
+"author": "Mark Twain",
+"year": 1817,
+"ol": "/works/OL53919W",
+"editions": 879,
+"pg": "45333",
+"cover": "https://covers.openlibrary.org/b/id/12043351-M.jpg"
+},
+{
+"title": "The description of a new world",
+"author": "Margaret Cavendish, Duchess of Newcastle",
+"year": 1666,
+"ol": "/works/OL1112413W",
+"editions": 361,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/103235-M.jpg"
+},
+{
+"title": "Candide",
+"author": "Voltaire",
+"year": 1746,
+"ol": "/works/OL100672W",
+"editions": 1080,
+"pg": "4650",
+"cover": "https://covers.openlibrary.org/b/id/12736044-M.jpg"
+}
+],
+"three men in a boat|jerome": [
+{
+"title": "David Copperfield",
+"author": "Charles Dickens",
+"year": 1800,
+"ol": "/works/OL8662242W",
+"editions": 846,
+"pg": "766",
+"cover": "https://covers.openlibrary.org/b/id/1048892-M.jpg"
+},
+{
+"title": "Adventures of Huckleberry Finn",
+"author": "Mark Twain",
+"year": 1876,
+"ol": "/works/OL53908W",
+"editions": 2626,
+"pg": "76",
+"cover": "https://covers.openlibrary.org/b/id/8157718-M.jpg"
+},
+{
+"title": "The Railway Children",
+"author": "Edith Nesbit",
+"year": 1900,
+"ol": "/works/OL99509W",
+"editions": 985,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/13241123-M.jpg"
+},
+{
+"title": "The Pickwick Papers",
+"author": "Charles Dickens",
+"year": 1800,
+"ol": "/works/OL8763776W",
+"editions": 539,
+"pg": "580",
+"cover": "https://covers.openlibrary.org/b/id/13130696-M.jpg"
+},
+{
+"title": "The History of Tom Jones",
+"author": "Henry Fielding",
+"year": 1749,
+"ol": "/works/OL45623W",
+"editions": 435,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/12968864-M.jpg"
+},
+{
+"title": "Five Children and It",
+"author": "Edith Nesbit",
+"year": 1905,
+"ol": "/works/OL99499W",
+"editions": 950,
+"pg": "17314",
+"cover": "https://covers.openlibrary.org/b/id/28174-M.jpg"
+},
+{
+"title": "Candide",
+"author": "Voltaire",
+"year": 1746,
+"ol": "/works/OL100672W",
+"editions": 1080,
+"pg": "4650",
+"cover": "https://covers.openlibrary.org/b/id/12736044-M.jpg"
+},
+{
+"title": "Martin Rattler, or, A boy's adventures in the forests of Brazil",
+"author": "Robert Michael Ballantyne",
+"year": 1867,
+"ol": "/works/OL2320050W",
+"editions": 204,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/1813742-M.jpg"
+},
+{
+"title": "The Scarlet Letter",
+"author": "Nathaniel Hawthorne",
+"year": 1800,
+"ol": "/works/OL455305W",
+"editions": 2425,
+"pg": "36990",
+"cover": "https://covers.openlibrary.org/b/id/5654516-M.jpg"
+},
+{
+"title": "Gulliver's Travels",
+"author": "Jonathan Swift",
+"year": 1726,
+"ol": "/works/OL20600W",
+"editions": 1810,
+"pg": "829",
+"cover": "https://covers.openlibrary.org/b/id/12717083-M.jpg"
+},
+{
+"title": "A Tramp Abroad",
+"author": "Mark Twain",
+"year": 1878,
+"ol": "/works/OL53918W",
+"editions": 197,
+"pg": "119",
+"cover": "https://covers.openlibrary.org/b/id/9168741-M.jpg"
+},
+{
+"title": "Treasure Island",
+"author": "Robert Louis Stevenson",
+"year": 1880,
+"ol": "/works/OL24034W",
+"editions": 1997,
+"pg": "49424",
+"cover": "https://covers.openlibrary.org/b/id/13859660-M.jpg"
+},
+{
+"title": "The deerslayer",
+"author": "James Fenimore Cooper",
+"year": 1841,
+"ol": "/works/OL77950W",
+"editions": 504,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8237593-M.jpg"
+},
+{
+"title": "A Room with a View",
+"author": "E. M. Forster",
+"year": 1905,
+"ol": "/works/OL88813W",
+"editions": 755,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/1748132-M.jpg"
+},
+{
+"title": "Dracula",
+"author": "Bram Stoker",
+"year": 1897,
+"ol": "/works/OL85892W",
+"editions": 1920,
+"pg": "345",
+"cover": "https://covers.openlibrary.org/b/id/12216503-M.jpg"
+},
+{
+"title": "King Solomon's Mines",
+"author": "H. Rider Haggard",
+"year": 1876,
+"ol": "/works/OL17448W",
+"editions": 1105,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8665393-M.jpg"
+}
+],
+"time machine|wells": [
+{
+"title": "Anthem",
+"author": "Ayn Rand",
+"year": 1936,
+"ol": "/works/OL731737W",
+"editions": 306,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/802982-M.jpg"
+},
+{
+"title": "The Strange Case of Dr. Jekyll and Mr. Hyde",
+"author": "Robert Louis Stevenson",
+"year": 1875,
+"ol": "/works/OL24156W",
+"editions": 377,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/295773-M.jpg"
+},
+{
+"title": "1984",
+"author": "George Orwell",
+"year": 1949,
+"ol": "/works/OL1168083W",
+"editions": 741,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/9267242-M.jpg"
+},
+{
+"title": "Watchmen",
+"author": "Alan Moore",
+"year": 1986,
+"ol": "/works/OL2897798W",
+"editions": 44,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/7774899-M.jpg"
+},
+{
+"title": "The Lost World",
+"author": "Arthur Conan Doyle",
+"year": 1900,
+"ol": "/works/OL262460W",
+"editions": 747,
+"pg": "51818",
+"cover": "https://covers.openlibrary.org/b/id/8231444-M.jpg"
+},
+{
+"title": "The Autobiography of Benjamin Franklin",
+"author": "Benjamin Franklin",
+"year": 1791,
+"ol": "/works/OL26492W",
+"editions": 679,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5647361-M.jpg"
+},
+{
+"title": "Frankenstein; or, The Modern Prometheus",
+"author": "Mary Shelley",
+"year": 1818,
+"ol": "/works/OL450063W",
+"editions": 2190,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/12356249-M.jpg"
+},
+{
+"title": "Star Wars Legends Epic Collection",
+"author": "W. Haden Blackman",
+"year": 2003,
+"ol": "/works/OL20167074W",
+"editions": 15,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8813042-M.jpg"
+},
+{
+"title": "Brave New World",
+"author": "Aldous Huxley",
+"year": 1932,
+"ol": "/works/OL64365W",
+"editions": 723,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8231823-M.jpg"
+},
+{
+"title": "Uglies",
+"author": "Scott Westerfeld",
+"year": 2005,
+"ol": "/works/OL547172W",
+"editions": 34,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/438244-M.jpg"
+},
+{
+"title": "Catching Fire",
+"author": "Suzanne Collins",
+"year": 2009,
+"ol": "/works/OL5735360W",
+"editions": 118,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/12646539-M.jpg"
+},
+{
+"title": "Ringworld",
+"author": "Larry Niven",
+"year": 1970,
+"ol": "/works/OL510405W",
+"editions": 51,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8999878-M.jpg"
+},
+{
+"title": "The Forever War",
+"author": "Joe Haldeman",
+"year": 1974,
+"ol": "/works/OL271163W",
+"editions": 44,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/10693768-M.jpg"
+},
+{
+"title": "The Time Traders",
+"author": "Andre Norton",
+"year": 1958,
+"ol": "/works/OL473477W",
+"editions": 91,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8311641-M.jpg"
+},
+{
+"title": "The Giver",
+"author": "Lois Lowry",
+"year": 1993,
+"ol": "/works/OL1846076W",
+"editions": 106,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8352502-M.jpg"
+},
+{
+"title": "The Hunger Games",
+"author": "Suzanne Collins",
+"year": 2008,
+"ol": "/works/OL5735363W",
+"editions": 143,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/12646537-M.jpg"
+}
+],
+"war of the worlds|wells": [
+{
+"title": "Flatland",
+"author": "Edwin Abbott Abbott",
+"year": 1884,
+"ol": "/works/OL118388W",
+"editions": 585,
+"pg": "201",
+"cover": "https://covers.openlibrary.org/b/id/10069547-M.jpg"
+},
+{
+"title": "Little Fuzzy",
+"author": "H. Beam Piper",
+"year": 1961,
+"ol": "/works/OL579085W",
+"editions": 110,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/1591936-M.jpg"
+},
+{
+"title": "Thuvia, Maid of Mars",
+"author": "Edgar Rice Burroughs",
+"year": 1916,
+"ol": "/works/OL1418128W",
+"editions": 206,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/284442-M.jpg"
+},
+{
+"title": "At the Earth's Core",
+"author": "Edgar Rice Burroughs",
+"year": 1914,
+"ol": "/works/OL1417907W",
+"editions": 219,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/9317372-M.jpg"
+},
+{
+"title": "Star Born",
+"author": "Andre Norton",
+"year": 1957,
+"ol": "/works/OL473476W",
+"editions": 89,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5542954-M.jpg"
+},
+{
+"title": "Stranger in a Strange Land",
+"author": "Robert A. Heinlein",
+"year": 1961,
+"ol": "/works/OL59688W",
+"editions": 80,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/14630668-M.jpg"
+},
+{
+"title": "The Lost World",
+"author": "Arthur Conan Doyle",
+"year": 1900,
+"ol": "/works/OL262460W",
+"editions": 747,
+"pg": "51818",
+"cover": "https://covers.openlibrary.org/b/id/8231444-M.jpg"
+},
+{
+"title": "Dorothy and the Wizard in Oz",
+"author": "L. Frank Baum",
+"year": 1908,
+"ol": "/works/OL18412W",
+"editions": 622,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/12648659-M.jpg"
+},
+{
+"title": "World War Z",
+"author": "Max Brooks",
+"year": 2006,
+"ol": "/works/OL5969057W",
+"editions": 46,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/168106-M.jpg"
+},
+{
+"title": "The Strange Case of Dr. Jekyll and Mr. Hyde",
+"author": "Robert Louis Stevenson",
+"year": 1875,
+"ol": "/works/OL24156W",
+"editions": 377,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/295773-M.jpg"
+},
+{
+"title": "The 5th wave (The 5th Wave #1)",
+"author": "Richard Yancey",
+"year": 2013,
+"ol": "/works/OL16820266W",
+"editions": 30,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/7393264-M.jpg"
+},
+{
+"title": "Red Planet",
+"author": "Robert A. Heinlein",
+"year": 1949,
+"ol": "/works/OL59723W",
+"editions": 29,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/13148670-M.jpg"
+},
+{
+"title": "The Martian",
+"author": "Andy Weir",
+"year": 2011,
+"ol": "/works/OL17091839W",
+"editions": 75,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/11447888-M.jpg"
+},
+{
+"title": "The Day of the Triffids",
+"author": "John Wyndham",
+"year": 1951,
+"ol": "/works/OL1911336W",
+"editions": 63,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/535027-M.jpg"
+},
+{
+"title": "Red Storm Rising",
+"author": "Tom Clancy",
+"year": 1983,
+"ol": "/works/OL159642W",
+"editions": 35,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/12928732-M.jpg"
+},
+{
+"title": "Beric the Briton",
+"author": "G. A. Henty",
+"year": 1892,
+"ol": "/works/OL1794485W",
+"editions": 186,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/934673-M.jpg"
+}
+],
+"castle|kafka": [],
+"leaves of grass|whitman": [
+{
+"title": "Poems",
+"author": "Robert Frost",
+"year": 1923,
+"ol": "/works/OL1108089W",
+"editions": 47,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5335721-M.jpg"
+},
+{
+"title": "Farewell address",
+"author": "George Washington",
+"year": 1796,
+"ol": "/works/OL75367W",
+"editions": 81,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6119791-M.jpg"
+},
+{
+"title": "The Prophet",
+"author": "Kahlil Gibran",
+"year": 1923,
+"ol": "/works/OL318900W",
+"editions": 570,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/418324-M.jpg"
+},
+{
+"title": "North of Boston",
+"author": "Robert Frost",
+"year": 1910,
+"ol": "/works/OL240168W",
+"editions": 56,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/1761008-M.jpg"
+},
+{
+"title": "Personae",
+"author": "Ezra Pound",
+"year": 1909,
+"ol": "/works/OL7023201W",
+"editions": 22,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/598099-M.jpg"
+},
+{
+"title": "Adventures of Huckleberry Finn",
+"author": "Mark Twain",
+"year": 1876,
+"ol": "/works/OL53908W",
+"editions": 2626,
+"pg": "76",
+"cover": "https://covers.openlibrary.org/b/id/8157718-M.jpg"
+},
+{
+"title": "The Poems of Emily Dickinson Volume II",
+"author": "Emily Dickinson",
+"year": 1890,
+"ol": "/works/OL51381W",
+"editions": 151,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8236924-M.jpg"
+},
+{
+"title": "Poems",
+"author": "William Cullen Bryant",
+"year": 1800,
+"ol": "/works/OL15309751W",
+"editions": 81,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/9083794-M.jpg"
+},
+{
+"title": "Dubliners",
+"author": "James Joyce",
+"year": 1914,
+"ol": "/works/OL86320W",
+"editions": 997,
+"pg": "2814",
+"cover": "https://covers.openlibrary.org/b/id/8216412-M.jpg"
+},
+{
+"title": "The garden of the prophet",
+"author": "Kahlil Gibran",
+"year": 1923,
+"ol": "/works/OL318897W",
+"editions": 41,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/3889578-M.jpg"
+},
+{
+"title": "Great Expectations",
+"author": "Charles Dickens",
+"year": 1861,
+"ol": "/works/OL8721462W",
+"editions": 1489,
+"pg": "1400",
+"cover": "https://covers.openlibrary.org/b/id/13322313-M.jpg"
+},
+{
+"title": "Poems",
+"author": "Oliver Wendell Holmes, Sr.",
+"year": 1836,
+"ol": "/works/OL1109051W",
+"editions": 86,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5573449-M.jpg"
+},
+{
+"title": "Spoon River Anthology",
+"author": "Edgar Lee Masters",
+"year": 1914,
+"ol": "/works/OL267926W",
+"editions": 171,
+"pg": "26471",
+"cover": "https://covers.openlibrary.org/b/id/13100876-M.jpg"
+},
+{
+"title": "Evangeline",
+"author": "Henry Wadsworth Longfellow",
+"year": 1847,
+"ol": "/works/OL495761W",
+"editions": 177,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6153860-M.jpg"
+},
+{
+"title": "The Night Before Christmas",
+"author": "Clement Clarke Moore",
+"year": 1857,
+"ol": "/works/OL655908W",
+"editions": 389,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8236410-M.jpg"
+},
+{
+"title": "Where the Sidewalk Ends",
+"author": "Shel Silverstein",
+"year": 1974,
+"ol": "/works/OL3368235W",
+"editions": 42,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/2270510-M.jpg"
+}
+],
+"paradise lost|milton": [
+{
+"title": "Bible de Jérusalem",
+"author": "Anonymous",
+"year": 1611,
+"ol": "/works/OL17732W",
+"editions": 6117,
+"pg": "30",
+"cover": "https://covers.openlibrary.org/b/id/12707846-M.jpg"
+},
+{
+"title": "The sorrows of Satan, or, The strange experience of one Geoffrey Tempest, millionaire ; a romance",
+"author": "Marie Corelli",
+"year": 1895,
+"ol": "/works/OL1487943W",
+"editions": 216,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5341875-M.jpg"
+},
+{
+"title": "Poems",
+"author": "Percy Bysshe Shelley",
+"year": 1800,
+"ol": "/works/OL14853463W",
+"editions": 233,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8231548-M.jpg"
+},
+{
+"title": "Hudibras",
+"author": "Samuel Butler",
+"year": 1662,
+"ol": "/works/OL3159983W",
+"editions": 283,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/9938523-M.jpg"
+},
+{
+"title": "The great controversy",
+"author": "Ellen Gould Harmon White",
+"year": 1858,
+"ol": "/works/OL1887655W",
+"editions": 160,
+"pg": "25833",
+"cover": "https://covers.openlibrary.org/b/id/14620253-M.jpg"
+},
+{
+"title": "Ben Hur",
+"author": "Lew Wallace",
+"year": 1880,
+"ol": "/works/OL240210W",
+"editions": 201,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6456470-M.jpg"
+},
+{
+"title": "Inferno",
+"author": "Dante Alighieri",
+"year": 1767,
+"ol": "/works/OL93227W",
+"editions": 446,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6387077-M.jpg"
+},
+{
+"title": "Doctor Faustus",
+"author": "Christopher Marlowe",
+"year": 1662,
+"ol": "/works/OL45757W",
+"editions": 89,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8237009-M.jpg"
+},
+{
+"title": "The story of the other wise man",
+"author": "Henry van Dyke",
+"year": 1895,
+"ol": "/works/OL2254120W",
+"editions": 135,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/1379656-M.jpg"
+},
+{
+"title": "The golden asse of Lucius Apuleius",
+"author": "Ovid",
+"year": 1469,
+"ol": "/works/OL441970W",
+"editions": 377,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5687372-M.jpg"
+},
+{
+"title": "The Pilgrim's Progress",
+"author": "John Bunyan",
+"year": 1678,
+"ol": "/works/OL107195W",
+"editions": 683,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8229224-M.jpg"
+},
+{
+"title": "Hamlet",
+"author": "William Shakespeare",
+"year": 1603,
+"ol": "/works/OL9170454W",
+"editions": 2489,
+"pg": "31797",
+"cover": "https://covers.openlibrary.org/b/id/8281954-M.jpg"
+},
+{
+"title": "Legenda aurea",
+"author": "Jacobus de Voragine",
+"year": 1476,
+"ol": "/works/OL813733W",
+"editions": 96,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6284843-M.jpg"
+},
+{
+"title": "God’s Trombones",
+"author": "James Weldon Johnson",
+"year": 1927,
+"ol": "/works/OL37230W",
+"editions": 30,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/97384-M.jpg"
+},
+{
+"title": "Metamorfosi",
+"author": "Ovid",
+"year": 1474,
+"ol": "/works/OL97727W",
+"editions": 747,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5701612-M.jpg"
+},
+{
+"title": "Q. Horatii Flacci opera",
+"author": "Horace",
+"year": 1498,
+"ol": "/works/OL88208W",
+"editions": 248,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6924561-M.jpg"
+}
+],
+"prophet|gibran": [
+{
+"title": "Practical mysticism",
+"author": "Evelyn Underhill",
+"year": 1914,
+"ol": "/works/OL1101636W",
+"editions": 185,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/4813754-M.jpg"
+},
+{
+"title": "Siddhartha",
+"author": "Hermann Hesse",
+"year": 1922,
+"ol": "/works/OL872932W",
+"editions": 209,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6562535-M.jpg"
+},
+{
+"title": "Imitation of Christ",
+"author": "Thomas à Kempis",
+"year": 1568,
+"ol": "/works/OL260847W",
+"editions": 396,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5954136-M.jpg"
+},
+{
+"title": "Heretics",
+"author": "Gilbert Keith Chesterton",
+"year": 1905,
+"ol": "/works/OL76482W",
+"editions": 551,
+"pg": "470",
+"cover": "https://covers.openlibrary.org/b/id/1754959-M.jpg"
+},
+{
+"title": "Yoga: immortality and freedom",
+"author": "Mircea Eliade",
+"year": 1936,
+"ol": "/works/OL748597W",
+"editions": 39,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/13331908-M.jpg"
+},
+{
+"title": "Dracula",
+"author": "Bram Stoker",
+"year": 1897,
+"ol": "/works/OL85892W",
+"editions": 1920,
+"pg": "345",
+"cover": "https://covers.openlibrary.org/b/id/12216503-M.jpg"
+},
+{
+"title": "Leaves of Grass",
+"author": "Walt Whitman",
+"year": 1855,
+"ol": "/works/OL16333W",
+"editions": 757,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/9000447-M.jpg"
+},
+{
+"title": "Llama de amor viva",
+"author": "John of the Cross",
+"year": 1912,
+"ol": "/works/OL665543W",
+"editions": 35,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5620066-M.jpg"
+},
+{
+"title": "Exercitia spiritualia",
+"author": "Saint Ignatius of Loyola",
+"year": 1548,
+"ol": "/works/OL1238284W",
+"editions": 149,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8027976-M.jpg"
+},
+{
+"title": "Grosse Mutter",
+"author": "Erich Neumann",
+"year": 1955,
+"ol": "/works/OL1571351W",
+"editions": 33,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/762415-M.jpg"
+},
+{
+"title": "The great controversy",
+"author": "Ellen Gould Harmon White",
+"year": 1858,
+"ol": "/works/OL1887655W",
+"editions": 160,
+"pg": "25833",
+"cover": "https://covers.openlibrary.org/b/id/14620253-M.jpg"
+},
+{
+"title": "American Gods",
+"author": "Neil Gaiman",
+"year": 2001,
+"ol": "/works/OL679360W",
+"editions": 72,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8494659-M.jpg"
+},
+{
+"title": "The Power of Now",
+"author": "Eckhart Tolle",
+"year": 1997,
+"ol": "/works/OL5727686W",
+"editions": 45,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/551262-M.jpg"
+},
+{
+"title": "Camino de perfección [por] Santa Teresa de Jesús",
+"author": "Teresa of Avila",
+"year": 1852,
+"ol": "/works/OL313297W",
+"editions": 71,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8241419-M.jpg"
+},
+{
+"title": "The Pilgrim's Progress",
+"author": "John Bunyan",
+"year": 1678,
+"ol": "/works/OL107195W",
+"editions": 683,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8229224-M.jpg"
+},
+{
+"title": "The Tao of Physics",
+"author": "Fritjof Capra",
+"year": 1975,
+"ol": "/works/OL3258255W",
+"editions": 35,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6981251-M.jpg"
+}
+],
+"meditations|aurelius": [],
+"beyond good and evil|nietzsche": [],
+"thus spake zarathustra|nietzsche": [
+{
+"title": "Sofies verden",
+"author": "Jostein Gaarder",
+"year": 1991,
+"ol": "/works/OL922430W",
+"editions": 75,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/223463-M.jpg"
+},
+{
+"title": "Nietzsche's Thus spoke Zarathustra",
+"author": "James Luchte",
+"year": 2008,
+"ol": "/works/OL18623203W",
+"editions": 5,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/14110855-M.jpg"
+}
+],
+"dialogues|plato": [
+{
+"title": "Nicomachean Ethics",
+"author": "Aristotle",
+"year": 1558,
+"ol": "/works/OL8273964W",
+"editions": 417,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/12593945-M.jpg"
+},
+{
+"title": "The golden asse of Lucius Apuleius",
+"author": "Ovid",
+"year": 1469,
+"ol": "/works/OL441970W",
+"editions": 377,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5687372-M.jpg"
+},
+{
+"title": "Philosophical essays concerning human understanding",
+"author": "David Hume",
+"year": 1900,
+"ol": "/works/OL93547W",
+"editions": 157,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/314112-M.jpg"
+},
+{
+"title": "Poetics",
+"author": "Aristotle",
+"year": 1536,
+"ol": "/works/OL13703833W",
+"editions": 252,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6528920-M.jpg"
+},
+{
+"title": "Meditations",
+"author": "Marcus Aurelius",
+"year": 1626,
+"ol": "/works/OL1317211W",
+"editions": 647,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/211529-M.jpg"
+},
+{
+"title": "A defence of poetry, by P.B. Shelley",
+"author": "Percy Bysshe Shelley",
+"year": 1890,
+"ol": "/works/OL14853182W",
+"editions": 42,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/1545798-M.jpg"
+},
+{
+"title": "De consolatione philosophiae",
+"author": "Boethius",
+"year": 1476,
+"ol": "/works/OL1393130W",
+"editions": 268,
+"pg": "14328",
+"cover": "https://covers.openlibrary.org/b/id/8237802-M.jpg"
+},
+{
+"title": "Essais",
+"author": "Michel de Montaigne",
+"year": 1600,
+"ol": "/works/OL1086528W",
+"editions": 294,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/104154-M.jpg"
+},
+{
+"title": "Tusculanae disputationes",
+"author": "Cicero",
+"year": 1539,
+"ol": "/works/OL67547W",
+"editions": 85,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6105264-M.jpg"
+},
+{
+"title": "On the sublime",
+"author": "Longinus",
+"year": 1612,
+"ol": "/works/OL2101248W",
+"editions": 113,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8235184-M.jpg"
+},
+{
+"title": "Meditations",
+"author": "Marcus Aurelius",
+"year": 2003,
+"ol": "/works/OL28521353W",
+"editions": 72,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/13202688-M.jpg"
+},
+{
+"title": "An inquiry into the original of our ideas of beauty and virtue",
+"author": "Francis Hutcheson",
+"year": 1725,
+"ol": "/works/OL4296273W",
+"editions": 58,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/1735407-M.jpg"
+},
+{
+"title": "Moralia",
+"author": "Plutarch",
+"year": 1500,
+"ol": "/works/OL723491W",
+"editions": 211,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5788251-M.jpg"
+},
+{
+"title": "Cicero",
+"author": "Cicero",
+"year": 1881,
+"ol": "/works/OL15733517W",
+"editions": 64,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/9243244-M.jpg"
+},
+{
+"title": "Summa Theologica",
+"author": "Thomas Aquinas",
+"year": 1467,
+"ol": "/works/OL15314568W",
+"editions": 277,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8236222-M.jpg"
+},
+{
+"title": "De rerum natura",
+"author": "Titus Lucretius Carus",
+"year": 1486,
+"ol": "/works/OL1548597W",
+"editions": 537,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/566208-M.jpg"
+}
+],
+"nicomachean ethics|aristotle": [
+{
+"title": "Philosophical essays concerning human understanding",
+"author": "David Hume",
+"year": 1900,
+"ol": "/works/OL93547W",
+"editions": 157,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/314112-M.jpg"
+},
+{
+"title": "The Wind in the Willows",
+"author": "Kenneth Grahame",
+"year": 1908,
+"ol": "/works/OL28570037W",
+"editions": 1346,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/13335427-M.jpg"
+}
+],
+"leviathan|hobbes": [
+{
+"title": "De republica",
+"author": "Cicero",
+"year": 1823,
+"ol": "/works/OL67541W",
+"editions": 55,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6488564-M.jpg"
+},
+{
+"title": "The Origins of Totalitarianism",
+"author": "Hannah Arendt",
+"year": 1951,
+"ol": "/works/OL10460640W",
+"editions": 63,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/10793645-M.jpg"
+},
+{
+"title": "The modern state",
+"author": "Christopher Pierson",
+"year": 1996,
+"ol": "/works/OL1870106W",
+"editions": 20,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/4306704-M.jpg"
+},
+{
+"title": "Common Sense",
+"author": "Thomas Paine",
+"year": 1776,
+"ol": "/works/OL60358W",
+"editions": 172,
+"pg": "147",
+"cover": "https://covers.openlibrary.org/b/id/5921030-M.jpg"
+},
+{
+"title": "Philosophical essays concerning human understanding",
+"author": "David Hume",
+"year": 1900,
+"ol": "/works/OL93547W",
+"editions": 157,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/314112-M.jpg"
+},
+{
+"title": "Turning Operations",
+"author": "Mary Dietz",
+"year": 2002,
+"ol": "/works/OL8104547W",
+"editions": 7,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/1222190-M.jpg"
+},
+{
+"title": "Prince",
+"author": "Niccolò Machiavelli",
+"year": 1998,
+"ol": "/works/OL21456413W",
+"editions": 183,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/13345917-M.jpg"
+},
+{
+"title": "Tusculanae disputationes",
+"author": "Cicero",
+"year": 1539,
+"ol": "/works/OL67547W",
+"editions": 85,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6105264-M.jpg"
+},
+{
+"title": "History of Chinese Political Thought",
+"author": "Liang Chi-Chao",
+"year": 2000,
+"ol": "/works/OL8096306W",
+"editions": 6,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/1210776-M.jpg"
+},
+{
+"title": "State and Revolution",
+"author": "Vladimir Il’ich Lenin",
+"year": 1900,
+"ol": "/works/OL301143W",
+"editions": 133,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/12727116-M.jpg"
+},
+{
+"title": "Essays moral, political, and literary",
+"author": "David Hume",
+"year": 1875,
+"ol": "/works/OL93563W",
+"editions": 16,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5627527-M.jpg"
+},
+{
+"title": "Tractatus theologico-politicus",
+"author": "Benedictus de Spinoza",
+"year": 1670,
+"ol": "/works/OL36017W",
+"editions": 35,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/314258-M.jpg"
+},
+{
+"title": "Utopia",
+"author": "Thomas More",
+"year": 1518,
+"ol": "/works/OL15366912W",
+"editions": 199,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/7222976-M.jpg"
+},
+{
+"title": "Nicomachean Ethics",
+"author": "Aristotle",
+"year": 1558,
+"ol": "/works/OL8273964W",
+"editions": 417,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/12593945-M.jpg"
+},
+{
+"title": "Constitution d'Athènes",
+"author": "Aristotle",
+"year": 1891,
+"ol": "/works/OL151501W",
+"editions": 60,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6889812-M.jpg"
+},
+{
+"title": "An Enquiry Concerning Political Justice",
+"author": "William Godwin",
+"year": 1793,
+"ol": "/works/OL45972W",
+"editions": 45,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5598228-M.jpg"
+}
+],
+"on liberty|mill": [
+{
+"title": "Rights of Man",
+"author": "Thomas Paine",
+"year": 1791,
+"ol": "/works/OL60359W",
+"editions": 282,
+"pg": "3742",
+"cover": "https://covers.openlibrary.org/b/id/12726959-M.jpg"
+},
+{
+"title": "On civil liberty and self-government",
+"author": "Francis Lieber",
+"year": 1853,
+"ol": "/works/OL508401W",
+"editions": 22,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5820305-M.jpg"
+},
+{
+"title": "Escape from Freedom",
+"author": "Erich Fromm",
+"year": 1941,
+"ol": "/works/OL1184906W",
+"editions": 93,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/1051932-M.jpg"
+},
+{
+"title": "Our Androcentric Culture, or the Man-Made World",
+"author": "Charlotte Perkins Gilman",
+"year": 1911,
+"ol": "/works/OL2772023W",
+"editions": 409,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/2981535-M.jpg"
+},
+{
+"title": "Liberty, equality, fraternity",
+"author": "Sir James Fitzjames Stephen",
+"year": 1873,
+"ol": "/works/OL1073872W",
+"editions": 12,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/9794411-M.jpg"
+},
+{
+"title": "Civil Disobedience",
+"author": "Henry David Thoreau",
+"year": 1800,
+"ol": "/works/OL55631W",
+"editions": 261,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/12679584-M.jpg"
+},
+{
+"title": "Universal declaration of human rights",
+"author": "United Nations. General Assembly.",
+"year": 1949,
+"ol": "/works/OL680510W",
+"editions": 26,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/9455457-M.jpg"
+},
+{
+"title": "Freedom in the World",
+"author": "Raymond D. Gastil",
+"year": 1978,
+"ol": "/works/OL2365427W",
+"editions": 20,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5139485-M.jpg"
+},
+{
+"title": "Brennendes Geheimnis",
+"author": "Stefan Zweig",
+"year": 1914,
+"ol": "/works/OL28427W",
+"editions": 43,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8056960-M.jpg"
+},
+{
+"title": "Anarchism and Other Essays",
+"author": "Emma Goldman",
+"year": 1910,
+"ol": "/works/OL2983646W",
+"editions": 92,
+"pg": "2162",
+"cover": "https://covers.openlibrary.org/b/id/1861511-M.jpg"
+},
+{
+"title": "Women and economics",
+"author": "Charlotte Perkins Gilman",
+"year": 1898,
+"ol": "/works/OL2772026W",
+"editions": 279,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/2978367-M.jpg"
+},
+{
+"title": "Two Treatises on Government",
+"author": "John Locke",
+"year": 1689,
+"ol": "/works/OL880131W",
+"editions": 112,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8210287-M.jpg"
+},
+{
+"title": "Maria; or, The Wrongs of Woman",
+"author": "Mary Wollstonecraft",
+"year": 1975,
+"ol": "/works/OL849217W",
+"editions": 265,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/314559-M.jpg"
+},
+{
+"title": "Areopagitica",
+"author": "John Milton",
+"year": 1738,
+"ol": "/works/OL810614W",
+"editions": 114,
+"pg": "608",
+"cover": "https://covers.openlibrary.org/b/id/12707922-M.jpg"
+},
+{
+"title": "The principles of moral and political philosophy",
+"author": "William Paley",
+"year": 1746,
+"ol": "/works/OL3716637W",
+"editions": 46,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8245286-M.jpg"
+},
+{
+"title": "A Vindication of Rights of Woman",
+"author": "Mary Wollstonecraft",
+"year": 1792,
+"ol": "/works/OL849186W",
+"editions": 309,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/675852-M.jpg"
+}
+],
+"prince|machiavelli": [
+{
+"title": "Ab urbe condita",
+"author": "Titus Livius",
+"year": 1481,
+"ol": "/works/OL1261147W",
+"editions": 559,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6657951-M.jpg"
+},
+{
+"title": "Anti-Machiavel",
+"author": "Friedrich II, King of Prussia",
+"year": 1740,
+"ol": "/works/OL928729W",
+"editions": 41,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5293451-M.jpg"
+},
+{
+"title": "Human nature in politics",
+"author": "Graham Wallas",
+"year": 1908,
+"ol": "/works/OL1117720W",
+"editions": 29,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/4380364-M.jpg"
+},
+{
+"title": "What is history?",
+"author": "Edward Hallet Carr",
+"year": 1961,
+"ol": "/works/OL1170598W",
+"editions": 53,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/95329-M.jpg"
+},
+{
+"title": "An Enquiry Concerning Political Justice",
+"author": "William Godwin",
+"year": 1793,
+"ol": "/works/OL45972W",
+"editions": 45,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5598228-M.jpg"
+},
+{
+"title": "The philosophy of Gandhi",
+"author": "Glyn Richards",
+"year": 1982,
+"ol": "/works/OL3745672W",
+"editions": 13,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/4383139-M.jpg"
+},
+{
+"title": "Livy's Women",
+"author": "Peter Keegan",
+"year": 2021,
+"ol": "/works/OL25765325W",
+"editions": 6,
+"pg": "",
+"cover": ""
+},
+{
+"title": "The Price of Salt",
+"author": "Patricia Highsmith",
+"year": 1952,
+"ol": "/works/OL59448W",
+"editions": 72,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/250778-M.jpg"
+},
+{
+"title": "Public Service Ethics",
+"author": "James S. Bowman",
+"year": 2014,
+"ol": "/works/OL21069912W",
+"editions": 13,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/12929964-M.jpg"
+},
+{
+"title": "Routledge Revivals",
+"author": "Bhikhu Parekh",
+"year": 2017,
+"ol": "/works/OL21344701W",
+"editions": 13,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/13875729-M.jpg"
+},
+{
+"title": "On Tyranny",
+"author": "Timothy Snyder",
+"year": 2017,
+"ol": "/works/OL17710110W",
+"editions": 21,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/10186935-M.jpg"
+},
+{
+"title": "The Muqaddimah, an introduction to history",
+"author": "Ibn Khaldūn",
+"year": 1858,
+"ol": "/works/OL1597257W",
+"editions": 54,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/440215-M.jpg"
+}
+],
+"social contract|rousseau": [
+{
+"title": "Two Treatises on Government",
+"author": "John Locke",
+"year": 1689,
+"ol": "/works/OL880131W",
+"editions": 112,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8210287-M.jpg"
+},
+{
+"title": "Prince",
+"author": "Niccolò Machiavelli",
+"year": 1998,
+"ol": "/works/OL21456413W",
+"editions": 183,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/13345917-M.jpg"
+},
+{
+"title": "Rights of Man",
+"author": "Thomas Paine",
+"year": 1791,
+"ol": "/works/OL60359W",
+"editions": 282,
+"pg": "3742",
+"cover": "https://covers.openlibrary.org/b/id/12726959-M.jpg"
+},
+{
+"title": "Nicomachean Ethics",
+"author": "Aristotle",
+"year": 1558,
+"ol": "/works/OL8273964W",
+"editions": 417,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/12593945-M.jpg"
+},
+{
+"title": "De monarchia",
+"author": "Dante Alighieri",
+"year": 1904,
+"ol": "/works/OL93217W",
+"editions": 28,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5754801-M.jpg"
+},
+{
+"title": "Common Sense",
+"author": "Thomas Paine",
+"year": 1776,
+"ol": "/works/OL60358W",
+"editions": 172,
+"pg": "147",
+"cover": "https://covers.openlibrary.org/b/id/5921030-M.jpg"
+},
+{
+"title": "Two treatises on civil government",
+"author": "John Locke",
+"year": 1884,
+"ol": "/works/OL880186W",
+"editions": 19,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5945118-M.jpg"
+},
+{
+"title": "Política",
+"author": "Aristotle",
+"year": 1882,
+"ol": "/works/OL14998287W",
+"editions": 22,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/7422911-M.jpg"
+},
+{
+"title": "Tractatus theologico-politicus",
+"author": "Benedictus de Spinoza",
+"year": 1670,
+"ol": "/works/OL36017W",
+"editions": 35,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/314258-M.jpg"
+},
+{
+"title": "Essais",
+"author": "Michel de Montaigne",
+"year": 1600,
+"ol": "/works/OL1086528W",
+"editions": 294,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/104154-M.jpg"
+},
+{
+"title": "Discourses on Livy",
+"author": "Niccolò Machiavelli",
+"year": 1531,
+"ol": "/works/OL1089260W",
+"editions": 81,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/2427518-M.jpg"
+},
+{
+"title": "Leviathan",
+"author": "Thomas Hobbes",
+"year": 1651,
+"ol": "/works/OL653987W",
+"editions": 99,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6525465-M.jpg"
+},
+{
+"title": "Medieval political ideas",
+"author": "Ewart Lewis",
+"year": 1954,
+"ol": "/works/OL7209519W",
+"editions": 20,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/9398612-M.jpg"
+},
+{
+"title": "An Enquiry Concerning Political Justice",
+"author": "William Godwin",
+"year": 1793,
+"ol": "/works/OL45972W",
+"editions": 45,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5598228-M.jpg"
+},
+{
+"title": "Speeches",
+"author": "Cicero",
+"year": 1499,
+"ol": "/works/OL15733518W",
+"editions": 152,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8236472-M.jpg"
+},
+{
+"title": "Human nature",
+"author": "Thomas Hobbes",
+"year": 1889,
+"ol": "/works/OL654091W",
+"editions": 21,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/119428-M.jpg"
+}
+],
+"rights of man|paine": [
+{
+"title": "Prince",
+"author": "Niccolò Machiavelli",
+"year": 1998,
+"ol": "/works/OL21456413W",
+"editions": 183,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/13345917-M.jpg"
+},
+{
+"title": "De monarchia",
+"author": "Dante Alighieri",
+"year": 1904,
+"ol": "/works/OL93217W",
+"editions": 28,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5754801-M.jpg"
+},
+{
+"title": "Two treatises on civil government",
+"author": "John Locke",
+"year": 1884,
+"ol": "/works/OL880186W",
+"editions": 19,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5945118-M.jpg"
+},
+{
+"title": "Política",
+"author": "Aristotle",
+"year": 1882,
+"ol": "/works/OL14998287W",
+"editions": 22,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/7422911-M.jpg"
+},
+{
+"title": "Tractatus theologico-politicus",
+"author": "Benedictus de Spinoza",
+"year": 1670,
+"ol": "/works/OL36017W",
+"editions": 35,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/314258-M.jpg"
+},
+{
+"title": "Discourses on Livy",
+"author": "Niccolò Machiavelli",
+"year": 1531,
+"ol": "/works/OL1089260W",
+"editions": 81,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/2427518-M.jpg"
+},
+{
+"title": "Two Treatises on Government",
+"author": "John Locke",
+"year": 1689,
+"ol": "/works/OL880131W",
+"editions": 112,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8210287-M.jpg"
+},
+{
+"title": "Nicomachean Ethics",
+"author": "Aristotle",
+"year": 1558,
+"ol": "/works/OL8273964W",
+"editions": 417,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/12593945-M.jpg"
+},
+{
+"title": "Leviathan",
+"author": "Thomas Hobbes",
+"year": 1651,
+"ol": "/works/OL653987W",
+"editions": 99,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6525465-M.jpg"
+},
+{
+"title": "Medieval political ideas",
+"author": "Ewart Lewis",
+"year": 1954,
+"ol": "/works/OL7209519W",
+"editions": 20,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/9398612-M.jpg"
+},
+{
+"title": "An Enquiry Concerning Political Justice",
+"author": "William Godwin",
+"year": 1793,
+"ol": "/works/OL45972W",
+"editions": 45,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5598228-M.jpg"
+},
+{
+"title": "The Social Contract and Discourses",
+"author": "Jean-Jacques Rousseau",
+"year": 1913,
+"ol": "/works/OL80731W",
+"editions": 19,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/2292601-M.jpg"
+},
+{
+"title": "Speeches",
+"author": "Cicero",
+"year": 1499,
+"ol": "/works/OL15733518W",
+"editions": 152,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8236472-M.jpg"
+},
+{
+"title": "Human nature",
+"author": "Thomas Hobbes",
+"year": 1889,
+"ol": "/works/OL654091W",
+"editions": 21,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/119428-M.jpg"
+},
+{
+"title": "De republica",
+"author": "Cicero",
+"year": 1823,
+"ol": "/works/OL67541W",
+"editions": 55,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6488564-M.jpg"
+},
+{
+"title": "Dei delitte e delle pene",
+"author": "Cesare Beccaria",
+"year": 1764,
+"ol": "/works/OL1223677W",
+"editions": 165,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8553099-M.jpg"
+}
+],
+"federalist papers|hamilton": [],
+"vindication of the rights of woman|wollstonecraft": [
+{
+"title": "On Liberty",
+"author": "John Stuart Mill",
+"year": 1859,
+"ol": "/works/OL1068091W",
+"editions": 466,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/966821-M.jpg"
+},
+{
+"title": "Women and economics",
+"author": "Charlotte Perkins Gilman",
+"year": 1898,
+"ol": "/works/OL2772026W",
+"editions": 279,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/2978367-M.jpg"
+},
+{
+"title": "Woman in the nineteenth century",
+"author": "Margaret Fuller",
+"year": 1845,
+"ol": "/works/OL76891W",
+"editions": 47,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5967153-M.jpg"
+},
+{
+"title": "What Eight Million Women Want",
+"author": "Rheta Childe Dorr",
+"year": 1971,
+"ol": "/works/OL6557451W",
+"editions": 10,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5820277-M.jpg"
+},
+{
+"title": "In defense of women",
+"author": "H. L. Mencken",
+"year": 1918,
+"ol": "/works/OL2629637W",
+"editions": 17,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/314074-M.jpg"
+},
+{
+"title": "Constitutional equality a right of woman",
+"author": "Tennessee C. Claflin",
+"year": 1970,
+"ol": "/works/OL155330W",
+"editions": 15,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5883547-M.jpg"
+},
+{
+"title": "The renaissance of motherhood",
+"author": "Ellen Key",
+"year": 1914,
+"ol": "/works/OL2859908W",
+"editions": 9,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5829563-M.jpg"
+},
+{
+"title": "Marriage as a trade",
+"author": "Cicely Mary Hamilton",
+"year": 1909,
+"ol": "/works/OL3713398W",
+"editions": 21,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8490551-M.jpg"
+},
+{
+"title": "The Subjection of Women",
+"author": "John Stuart Mill",
+"year": 1869,
+"ol": "/works/OL1068105W",
+"editions": 54,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/2992627-M.jpg"
+},
+{
+"title": "The Feminine Mystique",
+"author": "Betty Friedan",
+"year": 1963,
+"ol": "/works/OL2643698W",
+"editions": 52,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/95389-M.jpg"
+},
+{
+"title": "Serious proposal to the ladies, for the advancement of their true and greatest interest",
+"author": "Mary Astell",
+"year": 1694,
+"ol": "/works/OL2928914W",
+"editions": 12,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/770353-M.jpg"
+},
+{
+"title": "Woman and labor",
+"author": "Olive Schreiner",
+"year": 1972,
+"ol": "/works/OL890569W",
+"editions": 11,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5944497-M.jpg"
+},
+{
+"title": "Women, the longest revolution",
+"author": "Juliet Mitchell",
+"year": 1966,
+"ol": "/works/OL4723854W",
+"editions": 9,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/4232614-M.jpg"
+}
+],
+"communist manifesto|marx": [
+{
+"title": "Marx’s Concept of Man",
+"author": "Erich Fromm",
+"year": 1961,
+"ol": "/works/OL1185040W",
+"editions": 38,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/630847-M.jpg"
+},
+{
+"title": "Principles of Political Economy",
+"author": "John Stuart Mill",
+"year": 1848,
+"ol": "/works/OL1068184W",
+"editions": 133,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/862387-M.jpg"
+},
+{
+"title": "Monopoly Capital",
+"author": "Paul A. Baran",
+"year": 1966,
+"ol": "/works/OL4934275W",
+"editions": 14,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/4113215-M.jpg"
+},
+{
+"title": "The accumulation of capital",
+"author": "Rosa Luxemburg",
+"year": 1913,
+"ol": "/works/OL2365005W",
+"editions": 32,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/267277-M.jpg"
+},
+{
+"title": "The intelligent woman's guide to socialism and capitalism",
+"author": "George Bernard Shaw",
+"year": 1928,
+"ol": "/works/OL1066493W",
+"editions": 47,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/10516625-M.jpg"
+},
+{
+"title": "Plan and market under socialism",
+"author": "Ota Sik",
+"year": 1967,
+"ol": "/works/OL10513164W",
+"editions": 8,
+"pg": "",
+"cover": ""
+},
+{
+"title": "Karl Marx's Theory of Revolution",
+"author": "Hal Draper",
+"year": 1977,
+"ol": "/works/OL2968992W",
+"editions": 11,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/650101-M.jpg"
+},
+{
+"title": "Materialismo storico ed economia marxistica",
+"author": "Benedetto Croce",
+"year": 1914,
+"ol": "/works/OL1107918W",
+"editions": 20,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/4440817-M.jpg"
+},
+{
+"title": "The limits to capital",
+"author": "David Harvey",
+"year": 1982,
+"ol": "/works/OL3232635W",
+"editions": 8,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/4214243-M.jpg"
+},
+{
+"title": "A treatise on political economy, or, the production, distribution, and consumption of wealth",
+"author": "Jean Baptiste Say",
+"year": 1803,
+"ol": "/works/OL3279542W",
+"editions": 69,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5616256-M.jpg"
+},
+{
+"title": "Beyond Capital",
+"author": "Michael A. Lebowitz",
+"year": 1992,
+"ol": "/works/OL4613995W",
+"editions": 13,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/200470-M.jpg"
+},
+{
+"title": "Socialism and Marginalism in Economics 1870-1930",
+"author": "Ian Steedman",
+"year": 1995,
+"ol": "/works/OL6460030W",
+"editions": 8,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/1205887-M.jpg"
+},
+{
+"title": "The Road to Wigan Pier",
+"author": "George Orwell",
+"year": 1937,
+"ol": "/works/OL1168126W",
+"editions": 138,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/116484-M.jpg"
+},
+{
+"title": "An essay on Marxian economics",
+"author": "Robinson, Joan",
+"year": 1942,
+"ol": "/works/OL1197188W",
+"editions": 15,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/13950669-M.jpg"
+},
+{
+"title": "Collectivist economic planning",
+"author": "Friedrich A. von Hayek",
+"year": 1935,
+"ol": "/works/OL1164994W",
+"editions": 8,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/9735157-M.jpg"
+},
+{
+"title": "Socialism and the Market",
+"author": "Peter J. Boettke",
+"year": 2000,
+"ol": "/works/OL4290799W",
+"editions": 9,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5041132-M.jpg"
+}
+],
+"wealth of nations|smith": [
+{
+"title": "The museum experience revisited",
+"author": "John H. Falk",
+"year": 1992,
+"ol": "/works/OL16705133W",
+"editions": 219,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/13195762-M.jpg"
+},
+{
+"title": "Economics, an introductory analysis",
+"author": "Paul Anthony Samuelson",
+"year": 1948,
+"ol": "/works/OL2197894W",
+"editions": 72,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/10416536-M.jpg"
+},
+{
+"title": "The science of getting rich, or, financial success through creative thought",
+"author": "Wallace D. Wattles",
+"year": 1975,
+"ol": "/works/OL3792044W",
+"editions": 235,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/854989-M.jpg"
+},
+{
+"title": "The Richest Man in Babylon",
+"author": "George S. Clason",
+"year": 1926,
+"ol": "/works/OL8165007W",
+"editions": 262,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/10491331-M.jpg"
+},
+{
+"title": "The art of money getting, or, Golden rules for money getting",
+"author": "P. T. Barnum",
+"year": 1880,
+"ol": "/works/OL891636W",
+"editions": 297,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/756095-M.jpg"
+},
+{
+"title": "The Crime of the Congo",
+"author": "Arthur Conan Doyle",
+"year": 1996,
+"ol": "/works/OL262430W",
+"editions": 48,
+"pg": "37712",
+"cover": "https://covers.openlibrary.org/b/id/9988168-M.jpg"
+},
+{
+"title": "A treatise on political economy, or, the production, distribution, and consumption of wealth",
+"author": "Jean Baptiste Say",
+"year": 1803,
+"ol": "/works/OL3279542W",
+"editions": 69,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5616256-M.jpg"
+},
+{
+"title": "Philosophy of economics",
+"author": "Subroto Roy",
+"year": 1989,
+"ol": "/works/OL4459023W",
+"editions": 10,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/1203234-M.jpg"
+},
+{
+"title": "Acres of diamonds",
+"author": "Russell Herman Conwell",
+"year": 1901,
+"ol": "/works/OL3920712W",
+"editions": 275,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5833160-M.jpg"
+},
+{
+"title": "Bel-Ami",
+"author": "Guy de Maupassant",
+"year": 1893,
+"ol": "/works/OL93842W",
+"editions": 138,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/997432-M.jpg"
+},
+{
+"title": "Accounting Principles",
+"author": "Jerry J. Weygandt",
+"year": 1987,
+"ol": "/works/OL1881226W",
+"editions": 79,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/1241487-M.jpg"
+},
+{
+"title": "Personal sketches of his own times",
+"author": "Barrington, Jonah Sir",
+"year": 1827,
+"ol": "/works/OL184762W",
+"editions": 20,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5788059-M.jpg"
+},
+{
+"title": "Documents diplomatiques",
+"author": "Ministère des Affaires étrangères (France)",
+"year": 1872,
+"ol": "/works/OL1457927W",
+"editions": 50,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/9158833-M.jpg"
+},
+{
+"title": "Think and Grow Rich",
+"author": "Napoleon Hill",
+"year": 1937,
+"ol": "/works/OL527464W",
+"editions": 309,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/14542536-M.jpg"
+},
+{
+"title": "Piero Sraffa's political economy",
+"author": "Terenzio Cozzi",
+"year": 2000,
+"ol": "/works/OL19133172W",
+"editions": 9,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/1210712-M.jpg"
+},
+{
+"title": "Beatha Theobald Wolfe Tone",
+"author": "Theobald Wolfe Tone",
+"year": 1824,
+"ol": "/works/OL2186250W",
+"editions": 57,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5745688-M.jpg"
+}
+],
+"progress and poverty|george": [
+{
+"title": "Unto This Last",
+"author": "John Ruskin",
+"year": 1860,
+"ol": "/works/OL88634W",
+"editions": 125,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8244595-M.jpg"
+},
+{
+"title": "The Happy Prince and other tales",
+"author": "Oscar Wilde",
+"year": 1888,
+"ol": "/works/OL8269770W",
+"editions": 508,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/10608467-M.jpg"
+},
+{
+"title": "Principles of political economy and taxation",
+"author": "David Ricardo",
+"year": 1817,
+"ol": "/works/OL1097148W",
+"editions": 36,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/825714-M.jpg"
+},
+{
+"title": "An inquiry into the nature and causes of the wealth of nations",
+"author": "Adam Smith",
+"year": 1778,
+"ol": "/works/OL42516402W",
+"editions": 26,
+"pg": "",
+"cover": ""
+},
+{
+"title": "I Malavoglia di Giovanni Verga",
+"author": "Mario Principato",
+"year": 1873,
+"ol": "/works/OL141870W",
+"editions": 369,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5410364-M.jpg"
+},
+{
+"title": "Keep the Aspidistra Flying",
+"author": "George Orwell",
+"year": 1936,
+"ol": "/works/OL1168209W",
+"editions": 100,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/116258-M.jpg"
+},
+{
+"title": "The Story of the Treasure Seekers",
+"author": "Edith Nesbit",
+"year": 1899,
+"ol": "/works/OL99522W",
+"editions": 653,
+"pg": "770",
+"cover": "https://covers.openlibrary.org/b/id/13241364-M.jpg"
+},
+{
+"title": "The Richest Man in Babylon",
+"author": "George S. Clason",
+"year": 1926,
+"ol": "/works/OL8165007W",
+"editions": 262,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/10491331-M.jpg"
+},
+{
+"title": "The Wealth of Nations",
+"author": "Adam Smith",
+"year": 1776,
+"ol": "/works/OL76827W",
+"editions": 124,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/12816911-M.jpg"
+},
+{
+"title": "Through the Fray",
+"author": "G. A. Henty",
+"year": 1880,
+"ol": "/works/OL1794674W",
+"editions": 37,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/2839269-M.jpg"
+},
+{
+"title": "The economy of machinery and manufactures",
+"author": "Charles Babbage",
+"year": 1832,
+"ol": "/works/OL3013355W",
+"editions": 66,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/13236614-M.jpg"
+},
+{
+"title": "A treatise on political economy, or, the production, distribution, and consumption of wealth",
+"author": "Jean Baptiste Say",
+"year": 1803,
+"ol": "/works/OL3279542W",
+"editions": 69,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5616256-M.jpg"
+},
+{
+"title": "London Labour and the London Poor (Vol. I)",
+"author": "Henry Mayhew",
+"year": 1851,
+"ol": "/works/OL2789010W",
+"editions": 66,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6346265-M.jpg"
+}
+],
+"theory of the leisure class|veblen": [
+{
+"title": "The Richest Man in Babylon",
+"author": "George S. Clason",
+"year": 1926,
+"ol": "/works/OL8165007W",
+"editions": 262,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/10491331-M.jpg"
+},
+{
+"title": "The structure of sociological theory",
+"author": "Jonathan H. Turner",
+"year": 1974,
+"ol": "/works/OL2721911W",
+"editions": 12,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/4368253-M.jpg"
+},
+{
+"title": "The meaning of Marxism",
+"author": "G. D. H. (George Douglas Howard) Cole",
+"year": 1948,
+"ol": "/works/OL91958W",
+"editions": 19,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/9670885-M.jpg"
+},
+{
+"title": "Women and economics",
+"author": "Charlotte Perkins Gilman",
+"year": 1898,
+"ol": "/works/OL2772026W",
+"editions": 279,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/2978367-M.jpg"
+},
+{
+"title": "Ali Pacha",
+"author": "Alexandre Dumas",
+"year": 2001,
+"ol": "/works/OL259549W",
+"editions": 105,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/10330225-M.jpg"
+},
+{
+"title": "The new elites of tropical Africa",
+"author": "International African Institute.",
+"year": 1966,
+"ol": "/works/OL1393674W",
+"editions": 18,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/10790832-M.jpg"
+},
+{
+"title": "As a Man Thinketh",
+"author": "James Allen",
+"year": 1902,
+"ol": "/works/OL43024W",
+"editions": 658,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6268048-M.jpg"
+},
+{
+"title": "The Chimes",
+"author": "Charles Dickens",
+"year": 1800,
+"ol": "/works/OL14868619W",
+"editions": 441,
+"pg": "653",
+"cover": "https://covers.openlibrary.org/b/id/9284863-M.jpg"
+},
+{
+"title": "The Road to Wigan Pier",
+"author": "George Orwell",
+"year": 1937,
+"ol": "/works/OL1168126W",
+"editions": 138,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/116484-M.jpg"
+},
+{
+"title": "Whatever Happened to the Leisure Society?",
+"author": "A. J. Veal",
+"year": 2018,
+"ol": "/works/OL21321363W",
+"editions": 6,
+"pg": "",
+"cover": ""
+},
+{
+"title": "Structure of Indian Society",
+"author": "A. M. Shah",
+"year": 2010,
+"ol": "/works/OL21020738W",
+"editions": 14,
+"pg": "",
+"cover": ""
+},
+{
+"title": "Studies in class structure",
+"author": "G. D. H. (George Douglas Howard) Cole",
+"year": 1955,
+"ol": "/works/OL91979W",
+"editions": 19,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/10810609-M.jpg"
+},
+{
+"title": "The Golden Bough",
+"author": "James George Frazer",
+"year": 1890,
+"ol": "/works/OL1159648W",
+"editions": 374,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8876695-M.jpg"
+},
+{
+"title": "Principles of Political Economy",
+"author": "John Stuart Mill",
+"year": 1848,
+"ol": "/works/OL1068184W",
+"editions": 133,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/862387-M.jpg"
+},
+{
+"title": "Freakonomics",
+"author": "Steven D. Levitt",
+"year": 2005,
+"ol": "/works/OL278022W",
+"editions": 63,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/11172914-M.jpg"
+},
+{
+"title": "Our social world",
+"author": "Jeanne H. Ballantine",
+"year": 2006,
+"ol": "/works/OL3342070W",
+"editions": 14,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/1772113-M.jpg"
+}
+],
+"history of the decline and fall of the roman empire|gibbon": [
+{
+"title": "The fall of the Roman Empire",
+"author": "Michael Grant",
+"year": 1976,
+"ol": "/works/OL1236171W",
+"editions": 7,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/14186-M.jpg"
+},
+{
+"title": "The Secret History",
+"author": "Procopius",
+"year": 1623,
+"ol": "/works/OL136693W",
+"editions": 80,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/2324122-M.jpg"
+},
+{
+"title": "Historiae",
+"author": "P. Cornelius Tacitus",
+"year": 1852,
+"ol": "/works/OL16200776W",
+"editions": 51,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/4291873-M.jpg"
+},
+{
+"title": "The Story of Civilization II",
+"author": "Will Durant",
+"year": 1935,
+"ol": "/works/OL1073911W",
+"editions": 45,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/463315-M.jpg"
+},
+{
+"title": "Salammbô",
+"author": "Gustave Flaubert",
+"year": 1863,
+"ol": "/works/OL893958W",
+"editions": 240,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/3078356-M.jpg"
+},
+{
+"title": "The Story of Civilization III",
+"author": "Will Durant",
+"year": 1944,
+"ol": "/works/OL1073893W",
+"editions": 32,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/1365503-M.jpg"
+},
+{
+"title": "Dē vītā Caesarum",
+"author": "Suetonius",
+"year": 1470,
+"ol": "/works/OL812798W",
+"editions": 150,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8242755-M.jpg"
+},
+{
+"title": "Epitome rerum Romanarum",
+"author": "Lucius Annaeus Florus",
+"year": 1532,
+"ol": "/works/OL876922W",
+"editions": 33,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5755218-M.jpg"
+},
+{
+"title": "A history of New York",
+"author": "Washington Irving",
+"year": 1800,
+"ol": "/works/OL63871W",
+"editions": 472,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/1991009-M.jpg"
+},
+{
+"title": "The social & economic history of the Hellenistic world",
+"author": "Michael Ivanovitch Rostovtzeff",
+"year": 1941,
+"ol": "/works/OL256997W",
+"editions": 18,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/10807872-M.jpg"
+},
+{
+"title": "History",
+"author": "Herodian",
+"year": 1544,
+"ol": "/works/OL2150307W",
+"editions": 29,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/414738-M.jpg"
+},
+{
+"title": "The History of England from the accession of James the Second",
+"author": "Thomas Babington Macaulay",
+"year": 1800,
+"ol": "/works/OL1237783W",
+"editions": 214,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/14840238-M.jpg"
+},
+{
+"title": "Res gestae divi Augusti",
+"author": "Augustus Emperor of Rome",
+"year": 1845,
+"ol": "/works/OL495674W",
+"editions": 42,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/997461-M.jpg"
+},
+{
+"title": "The Alexiad",
+"author": "Anna Comnena",
+"year": 1610,
+"ol": "/works/OL4193739W",
+"editions": 71,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/104379-M.jpg"
+},
+{
+"title": "Michaelis Attaliotae historia",
+"author": "Michael Attaleiates",
+"year": 1853,
+"ol": "/works/OL11753502W",
+"editions": 10,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5972512-M.jpg"
+},
+{
+"title": "Ab urbe condita",
+"author": "Titus Livius",
+"year": 1481,
+"ol": "/works/OL1261147W",
+"editions": 559,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6657951-M.jpg"
+}
+],
+"history of the peloponnesian war|thucydides": [
+{
+"title": "De republica atheniensium",
+"author": "Pseudo-Xenophon",
+"year": 1968,
+"ol": "/works/OL10561448W",
+"editions": 7,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/12704250-M.jpg"
+},
+{
+"title": "Peace",
+"author": "Aristophanes",
+"year": 1873,
+"ol": "/works/OL20239W",
+"editions": 34,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6049832-M.jpg"
+},
+{
+"title": "Lysistrata",
+"author": "Aristophanes",
+"year": 1872,
+"ol": "/works/OL20248W",
+"editions": 86,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8243136-M.jpg"
+}
+],
+"histories|herodotus": [
+{
+"title": "A manual of ancient history, from the earliest times to the fall of the western empire",
+"author": "George Rawlinson",
+"year": 1869,
+"ol": "/works/OL5160411W",
+"editions": 25,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5818233-M.jpg"
+},
+{
+"title": "Bibliotheca historica",
+"author": "Diodorus Siculus",
+"year": 1472,
+"ol": "/works/OL824821W",
+"editions": 61,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5807556-M.jpg"
+},
+{
+"title": "A manual of ancient history",
+"author": "Leonhard Schmitz",
+"year": 1855,
+"ol": "/works/OL5760035W",
+"editions": 10,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5934123-M.jpg"
+},
+{
+"title": "The dawn of history",
+"author": "C. F. Keary",
+"year": 1870,
+"ol": "/works/OL6559295W",
+"editions": 17,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/7185340-M.jpg"
+},
+{
+"title": "A manual of ancient history",
+"author": "A. H. L. Heeren",
+"year": 1829,
+"ol": "/works/OL149549W",
+"editions": 8,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5908740-M.jpg"
+},
+{
+"title": "Man, State and Deity",
+"author": "Victor Ehrenberg",
+"year": 2011,
+"ol": "/works/OL20427591W",
+"editions": 9,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/9094233-M.jpg"
+},
+{
+"title": "The gold of the gods",
+"author": "Erich von Däniken",
+"year": 1972,
+"ol": "/works/OL7033561W",
+"editions": 22,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8620774-M.jpg"
+},
+{
+"title": "Age of God-Kings",
+"author": "Time-Life Books",
+"year": 1987,
+"ol": "/works/OL5909220W",
+"editions": 5,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/4701244-M.jpg"
+},
+{
+"title": "A Global History of the Ancient World",
+"author": "Eivind Heldaas Seland",
+"year": 2021,
+"ol": "/works/OL24362501W",
+"editions": 5,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/10890191-M.jpg"
+},
+{
+"title": "The history of the world",
+"author": "Maunder, Samuel",
+"year": 1980,
+"ol": "/works/OL7651657W",
+"editions": 8,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/7029950-M.jpg"
+},
+{
+"title": "Ancient history",
+"author": "Neville Morley",
+"year": 2000,
+"ol": "/works/OL449936W",
+"editions": 9,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/264791-M.jpg"
+},
+{
+"title": "Chronology of the ancient world",
+"author": "E. J. Bickerman",
+"year": 1968,
+"ol": "/works/OL4887302W",
+"editions": 6,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8347629-M.jpg"
+},
+{
+"title": "The Hittites",
+"author": "Campbell, John",
+"year": 1890,
+"ol": "/works/OL227848W",
+"editions": 7,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5622418-M.jpg"
+},
+{
+"title": "Human Venture, The",
+"author": "Anthony Esler",
+"year": 1995,
+"ol": "/works/OL15069W",
+"editions": 6,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/4958779-M.jpg"
+},
+{
+"title": "The Cambridge ancient history",
+"author": "D. M. Lewis",
+"year": 1994,
+"ol": "/works/OL16928762W",
+"editions": 6,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/331205-M.jpg"
+},
+{
+"title": "Herodotos the Historian",
+"author": "K. H. Waters",
+"year": 2013,
+"ol": "/works/OL21262421W",
+"editions": 6,
+"pg": "",
+"cover": ""
+}
+],
+"sartor resartus|carlyle": [
+{
+"title": "Meditations",
+"author": "Marcus Aurelius",
+"year": 1626,
+"ol": "/works/OL1317211W",
+"editions": 647,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/211529-M.jpg"
+},
+{
+"title": "The Story of Philosophy",
+"author": "Will Durant",
+"year": 1926,
+"ol": "/works/OL1073898W",
+"editions": 150,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/405360-M.jpg"
+},
+{
+"title": "Three Men in a Boat (to say nothing of the dog)",
+"author": "Jerome Klapka Jérôme",
+"year": 1889,
+"ol": "/works/OL1793164W",
+"editions": 1136,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8243006-M.jpg"
+},
+{
+"title": "The Yellow Fairy Book",
+"author": "Andrew Lang",
+"year": 1894,
+"ol": "/works/OL1088888W",
+"editions": 458,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5275099-M.jpg"
+},
+{
+"title": "Tanglewood Tales",
+"author": "Nathaniel Hawthorne",
+"year": 1853,
+"ol": "/works/OL455476W",
+"editions": 418,
+"pg": "51995",
+"cover": "https://covers.openlibrary.org/b/id/8243662-M.jpg"
+},
+{
+"title": "Through the Looking-Glass",
+"author": "Lewis Carroll",
+"year": 1865,
+"ol": "/works/OL151406W",
+"editions": 1379,
+"pg": "12",
+"cover": "https://covers.openlibrary.org/b/id/11272464-M.jpg"
+},
+{
+"title": "Nicomachean Ethics",
+"author": "Aristotle",
+"year": 1558,
+"ol": "/works/OL8273964W",
+"editions": 417,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/12593945-M.jpg"
+},
+{
+"title": "As a Man Thinketh",
+"author": "James Allen",
+"year": 1902,
+"ol": "/works/OL43024W",
+"editions": 658,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6268048-M.jpg"
+},
+{
+"title": "Rebecca of Sunnybrook Farm (Wordsworth Collection) (Wordsworth Collection)",
+"author": "Kate Douglas Smith Wiggin",
+"year": 1903,
+"ol": "/works/OL3468594W",
+"editions": 547,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/902103-M.jpg"
+},
+{
+"title": "Tom Sawyer Abroad",
+"author": "Mark Twain",
+"year": 1894,
+"ol": "/works/OL413674W",
+"editions": 333,
+"pg": "47411",
+"cover": "https://covers.openlibrary.org/b/id/9162125-M.jpg"
+},
+{
+"title": "The Pathfinder",
+"author": "James Fenimore Cooper",
+"year": 1800,
+"ol": "/works/OL78009W",
+"editions": 427,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8980913-M.jpg"
+},
+{
+"title": "Autobiography",
+"author": "John Stuart Mill",
+"year": 1873,
+"ol": "/works/OL1068072W",
+"editions": 94,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8982987-M.jpg"
+},
+{
+"title": "American notes",
+"author": "Charles Dickens",
+"year": 1800,
+"ol": "/works/OL8300173W",
+"editions": 233,
+"pg": "675",
+"cover": "https://covers.openlibrary.org/b/id/8236357-M.jpg"
+},
+{
+"title": "The Story of the Treasure Seekers",
+"author": "Edith Nesbit",
+"year": 1899,
+"ol": "/works/OL99522W",
+"editions": 653,
+"pg": "770",
+"cover": "https://covers.openlibrary.org/b/id/13241364-M.jpg"
+},
+{
+"title": "What Katy Did Next (Best Loved Stories)",
+"author": "Susan Coolidge",
+"year": 1886,
+"ol": "/works/OL5114588W",
+"editions": 167,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/1755209-M.jpg"
+},
+{
+"title": "The Story of Little Black Sambo",
+"author": "Helen Bannerman",
+"year": 1900,
+"ol": "/works/OL1521803W",
+"editions": 62,
+"pg": "17824",
+"cover": "https://covers.openlibrary.org/b/id/2974467-M.jpg"
+}
+],
+"eminent victorians|strachey": [
+{
+"title": "Florence Nightingale",
+"author": "Mark Bostridge",
+"year": 2008,
+"ol": "/works/OL8585129W",
+"editions": 6,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8359105-M.jpg"
+},
+{
+"title": "Nightingales",
+"author": "Gillian Gill",
+"year": 2004,
+"ol": "/works/OL2037118W",
+"editions": 7,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/210572-M.jpg"
+},
+{
+"title": "Letters from Egypt",
+"author": "Florence Nightingale",
+"year": 1987,
+"ol": "/works/OL65711W",
+"editions": 5,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/4683308-M.jpg"
+},
+{
+"title": "Adventures of Huckleberry Finn",
+"author": "Mark Twain",
+"year": 1876,
+"ol": "/works/OL53908W",
+"editions": 2626,
+"pg": "76",
+"cover": "https://covers.openlibrary.org/b/id/8157718-M.jpg"
+},
+{
+"title": "Middlemarch",
+"author": "George Eliot",
+"year": 1871,
+"ol": "/works/OL20867W",
+"editions": 332,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/252882-M.jpg"
+},
+{
+"title": "Notes on nursing",
+"author": "Florence Nightingale",
+"year": 1859,
+"ol": "/works/OL65713W",
+"editions": 54,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8245470-M.jpg"
+},
+{
+"title": "Florence Nightingale",
+"author": "Hugh Small",
+"year": 1998,
+"ol": "/works/OL1617712W",
+"editions": 5,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/176263-M.jpg"
+},
+{
+"title": "Florence Nightingale",
+"author": "Cecil Woodham Smith",
+"year": 1950,
+"ol": "/works/OL273138W",
+"editions": 8,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/70107-M.jpg"
+},
+{
+"title": "Florence Nightingale",
+"author": "Jeannette Covert Nolan",
+"year": 1946,
+"ol": "/works/OL4480979W",
+"editions": 6,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5807864-M.jpg"
+},
+{
+"title": "The parting of friends",
+"author": "David Hay Newsome",
+"year": 1966,
+"ol": "/works/OL2662606W",
+"editions": 10,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/572406-M.jpg"
+},
+{
+"title": "Florence Nightingale",
+"author": "Elspeth Huxley",
+"year": 1975,
+"ol": "/works/OL56144W",
+"editions": 6,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8401181-M.jpg"
+},
+{
+"title": "A picture book of Florence Nightingale",
+"author": "David A. Adler",
+"year": 1992,
+"ol": "/works/OL121638W",
+"editions": 7,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/3974027-M.jpg"
+},
+{
+"title": "This is going to hurt",
+"author": "Adam Kay",
+"year": 2017,
+"ol": "/works/OL19752167W",
+"editions": 27,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/9355118-M.jpg"
+},
+{
+"title": "Heart and soul",
+"author": "Gena K. Gorrell",
+"year": 2000,
+"ol": "/works/OL2014623W",
+"editions": 5,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/685319-M.jpg"
+}
+],
+"autobiography of benjamin franklin|franklin": [
+{
+"title": "Candide",
+"author": "Voltaire",
+"year": 1746,
+"ol": "/works/OL100672W",
+"editions": 1080,
+"pg": "4650",
+"cover": "https://covers.openlibrary.org/b/id/12736044-M.jpg"
+},
+{
+"title": "The education of Henry Adams",
+"author": "Henry Adams",
+"year": 1907,
+"ol": "/works/OL24220W",
+"editions": 181,
+"pg": "2044",
+"cover": "https://covers.openlibrary.org/b/id/8232012-M.jpg"
+},
+{
+"title": "Rights of Man",
+"author": "Thomas Paine",
+"year": 1791,
+"ol": "/works/OL60359W",
+"editions": 282,
+"pg": "3742",
+"cover": "https://covers.openlibrary.org/b/id/12726959-M.jpg"
+},
+{
+"title": "Macbeth",
+"author": "William Shakespeare",
+"year": 1687,
+"ol": "/works/OL258744W",
+"editions": 682,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/9146929-M.jpg"
+},
+{
+"title": "Autobiography",
+"author": "John Stuart Mill",
+"year": 1873,
+"ol": "/works/OL1068072W",
+"editions": 94,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8982987-M.jpg"
+},
+{
+"title": "Lives",
+"author": "Plutarch",
+"year": 1564,
+"ol": "/works/OL2521179W",
+"editions": 323,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/10679669-M.jpg"
+},
+{
+"title": "Walden",
+"author": "Henry David Thoreau",
+"year": 1854,
+"ol": "/works/OL55649W",
+"editions": 1140,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/11248037-M.jpg"
+},
+{
+"title": "The Time Machine",
+"author": "H. G. Wells",
+"year": 1895,
+"ol": "/works/OL52267W",
+"editions": 1149,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/9009316-M.jpg"
+},
+{
+"title": "Essais",
+"author": "Michel de Montaigne",
+"year": 1600,
+"ol": "/works/OL1086528W",
+"editions": 294,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/104154-M.jpg"
+},
+{
+"title": "Common Sense",
+"author": "Thomas Paine",
+"year": 1776,
+"ol": "/works/OL60358W",
+"editions": 172,
+"pg": "147",
+"cover": "https://covers.openlibrary.org/b/id/5921030-M.jpg"
+},
+{
+"title": "Letters to his son",
+"author": "Philip Dormer Stanhope, 4th Earl of Chesterfield",
+"year": 1774,
+"ol": "/works/OL671958W",
+"editions": 114,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5576267-M.jpg"
+},
+{
+"title": "Life on the Mississippi",
+"author": "Mark Twain",
+"year": 1883,
+"ol": "/works/OL53959W",
+"editions": 157,
+"pg": "245",
+"cover": "https://covers.openlibrary.org/b/id/9164717-M.jpg"
+},
+{
+"title": "L’étranger",
+"author": "Albert Camus",
+"year": 1942,
+"ol": "/works/OL1230613W",
+"editions": 472,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/13151269-M.jpg"
+},
+{
+"title": "Ab urbe condita",
+"author": "Titus Livius",
+"year": 1481,
+"ol": "/works/OL1261147W",
+"editions": 559,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6657951-M.jpg"
+},
+{
+"title": "Tom Sawyer Abroad",
+"author": "Mark Twain",
+"year": 1894,
+"ol": "/works/OL413674W",
+"editions": 333,
+"pg": "47411",
+"cover": "https://covers.openlibrary.org/b/id/9162125-M.jpg"
+},
+{
+"title": "Mary Erskine",
+"author": "Jacob Abbott",
+"year": 1850,
+"ol": "/works/OL4242238W",
+"editions": 36,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5772391-M.jpg"
+}
+],
+"narrative of the life of frederick douglass|douglass": [
+{
+"title": "Twelve years a slave",
+"author": "Solomon Northup",
+"year": 1853,
+"ol": "/works/OL78871W",
+"editions": 1029,
+"pg": "45631",
+"cover": "https://covers.openlibrary.org/b/id/14856045-M.jpg"
+},
+{
+"title": "The life of Olaudah Equiano, or Gustavus Vassa, the African",
+"author": "Olaudah Equiano",
+"year": 1789,
+"ol": "/works/OL743333W",
+"editions": 298,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/2074044-M.jpg"
+},
+{
+"title": "Incidents in the Life of a Slave Girl",
+"author": "Harriet A. Jacobs",
+"year": 1861,
+"ol": "/works/OL28623W",
+"editions": 386,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/411542-M.jpg"
+},
+{
+"title": "Up from Slavery",
+"author": "Booker T. Washington",
+"year": 1900,
+"ol": "/works/OL357501W",
+"editions": 430,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/119317-M.jpg"
+},
+{
+"title": "Thirty Years A Slave From Bondage To Freedom The Institution Of Slavery As Seen On The Plantation And In The Home Of The Planter",
+"author": "Louis Hughes",
+"year": 1887,
+"ol": "/works/OL4131180W",
+"editions": 70,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/1804093-M.jpg"
+},
+{
+"title": "Running a Thousand Miles for Freedom, or, The Escape of William and Ellen Craft from Slavery",
+"author": "William Craft",
+"year": 1969,
+"ol": "/works/OL1943957W",
+"editions": 72,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/847589-M.jpg"
+},
+{
+"title": "The Souls of Black Folk",
+"author": "W. E. B. Du Bois",
+"year": 1903,
+"ol": "/works/OL28577W",
+"editions": 413,
+"pg": "408",
+"cover": "https://covers.openlibrary.org/b/id/6564090-M.jpg"
+},
+{
+"title": "Adventures of Huckleberry Finn",
+"author": "Mark Twain",
+"year": 1876,
+"ol": "/works/OL53908W",
+"editions": 2626,
+"pg": "76",
+"cover": "https://covers.openlibrary.org/b/id/8157718-M.jpg"
+}
+],
+"education of henry adams|adams": [
+{
+"title": "The Souls of Black Folk",
+"author": "W. E. B. Du Bois",
+"year": 1903,
+"ol": "/works/OL28577W",
+"editions": 413,
+"pg": "408",
+"cover": "https://covers.openlibrary.org/b/id/6564090-M.jpg"
+},
+{
+"title": "The Autobiography of Benjamin Franklin",
+"author": "Benjamin Franklin",
+"year": 1791,
+"ol": "/works/OL26492W",
+"editions": 679,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5647361-M.jpg"
+},
+{
+"title": "This Side of Paradise",
+"author": "F. Scott Fitzgerald",
+"year": 1920,
+"ol": "/works/OL468488W",
+"editions": 631,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8243609-M.jpg"
+},
+{
+"title": "Little Women",
+"author": "Louisa May Alcott",
+"year": 1848,
+"ol": "/works/OL29983W",
+"editions": 1890,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8775559-M.jpg"
+},
+{
+"title": "Narrative of the life of Frederick Douglass",
+"author": "Frederick Douglass",
+"year": 1845,
+"ol": "/works/OL69178W",
+"editions": 1032,
+"pg": "23",
+"cover": "https://covers.openlibrary.org/b/id/8247724-M.jpg"
+},
+{
+"title": "Candide",
+"author": "Voltaire",
+"year": 1746,
+"ol": "/works/OL100672W",
+"editions": 1080,
+"pg": "4650",
+"cover": "https://covers.openlibrary.org/b/id/12736044-M.jpg"
+},
+{
+"title": "The Jungle",
+"author": "Upton Sinclair",
+"year": 1905,
+"ol": "/works/OL114967W",
+"editions": 673,
+"pg": "140",
+"cover": "https://covers.openlibrary.org/b/id/8231790-M.jpg"
+},
+{
+"title": "A Room with a View",
+"author": "E. M. Forster",
+"year": 1905,
+"ol": "/works/OL88813W",
+"editions": 755,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/1748132-M.jpg"
+},
+{
+"title": "John Brown",
+"author": "W. E. B. Du Bois",
+"year": 1909,
+"ol": "/works/OL28606W",
+"editions": 32,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/1589094-M.jpg"
+},
+{
+"title": "The Red Badge of Courage",
+"author": "Stephen Crane",
+"year": 1855,
+"ol": "/works/OL20844W",
+"editions": 639,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8236915-M.jpg"
+},
+{
+"title": "The Last American Aristocrat",
+"author": "David S. Brown",
+"year": 2020,
+"ol": "/works/OL22160509W",
+"editions": 5,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/10519527-M.jpg"
+},
+{
+"title": "The life of Washington",
+"author": "Mason Locke Weems",
+"year": 1800,
+"ol": "/works/OL2470915W",
+"editions": 100,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5903584-M.jpg"
+},
+{
+"title": "The Scarlet Letter",
+"author": "Nathaniel Hawthorne",
+"year": 1800,
+"ol": "/works/OL455305W",
+"editions": 2425,
+"pg": "36990",
+"cover": "https://covers.openlibrary.org/b/id/5654516-M.jpg"
+},
+{
+"title": "Dracula",
+"author": "Bram Stoker",
+"year": 1897,
+"ol": "/works/OL85892W",
+"editions": 1920,
+"pg": "345",
+"cover": "https://covers.openlibrary.org/b/id/12216503-M.jpg"
+},
+{
+"title": "Treasure Island",
+"author": "Robert Louis Stevenson",
+"year": 1880,
+"ol": "/works/OL24034W",
+"editions": 1997,
+"pg": "49424",
+"cover": "https://covers.openlibrary.org/b/id/13859660-M.jpg"
+},
+{
+"title": "Through the Looking-Glass",
+"author": "Lewis Carroll",
+"year": 1865,
+"ol": "/works/OL151406W",
+"editions": 1379,
+"pg": "12",
+"cover": "https://covers.openlibrary.org/b/id/11272464-M.jpg"
+}
+],
+"origin of species|darwin": [
+{
+"title": "History of Creation",
+"author": "Ernst Heinrich Philipp August Haeckel",
+"year": 2010,
+"ol": "/works/OL21025764W",
+"editions": 13,
+"pg": "",
+"cover": ""
+},
+{
+"title": "African Genesis",
+"author": "Robert Ardrey",
+"year": 1961,
+"ol": "/works/OL3345931W",
+"editions": 18,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6789812-M.jpg"
+},
+{
+"title": "Evidence as to man's place in nature",
+"author": "Thomas Henry Huxley",
+"year": 1863,
+"ol": "/works/OL1102961W",
+"editions": 26,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/314025-M.jpg"
+},
+{
+"title": "Darwinism",
+"author": "Alfred Russel Wallace",
+"year": 1889,
+"ol": "/works/OL1463200W",
+"editions": 15,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/2010293-M.jpg"
+},
+{
+"title": "Mankind evolving",
+"author": "Theodosius Grigorievich Dobzhansky",
+"year": 1962,
+"ol": "/works/OL5898467W",
+"editions": 23,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6535795-M.jpg"
+},
+{
+"title": "The Evolution of Man",
+"author": "Ernst Heinrich Philipp August Haeckel",
+"year": 1876,
+"ol": "/works/OL11672W",
+"editions": 30,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5907842-M.jpg"
+},
+{
+"title": "How the Mind Works",
+"author": "Steven Pinker",
+"year": 1997,
+"ol": "/works/OL477829W",
+"editions": 23,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/98977-M.jpg"
+},
+{
+"title": "The Phenomenon of Man",
+"author": "Pierre Teilhard de Chardin",
+"year": 1955,
+"ol": "/works/OL459280W",
+"editions": 28,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/39673-M.jpg"
+},
+{
+"title": "Climbing Mount Improbable",
+"author": "Richard Dawkins",
+"year": 1996,
+"ol": "/works/OL1966483W",
+"editions": 15,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/247000-M.jpg"
+},
+{
+"title": "The Panda's Thumb",
+"author": "Stephen Jay Gould",
+"year": 1980,
+"ol": "/works/OL473563W",
+"editions": 19,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/2560404-M.jpg"
+},
+{
+"title": "Darwinism to-day; a discussion of present-day scientific criticism of the Darwinian selection theories",
+"author": "Vernon L. Kellogg",
+"year": 1907,
+"ol": "/works/OL1472597W",
+"editions": 15,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5569736-M.jpg"
+},
+{
+"title": "The Ascent of Man",
+"author": "Henry Drummond",
+"year": 1894,
+"ol": "/works/OL1793928W",
+"editions": 34,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8619696-M.jpg"
+},
+{
+"title": "Sapiens",
+"author": "Yuval Noah Harari",
+"year": 2011,
+"ol": "/works/OL17075811W",
+"editions": 87,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8634250-M.jpg"
+},
+{
+"title": "Darwin's dangerous idea",
+"author": "Daniel C. Dennett",
+"year": 1995,
+"ol": "/works/OL2463712W",
+"editions": 13,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/3889800-M.jpg"
+},
+{
+"title": "The Selfish Gene",
+"author": "Richard Dawkins",
+"year": 1976,
+"ol": "/works/OL1966488W",
+"editions": 42,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/133936-M.jpg"
+},
+{
+"title": "Mendel's principles of heredity",
+"author": "William Bateson",
+"year": 1902,
+"ol": "/works/OL1111441W",
+"editions": 42,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/2978378-M.jpg"
+}
+],
+"flatland|abbott": [
+{
+"title": "The War of the Worlds",
+"author": "H. G. Wells",
+"year": 1898,
+"ol": "/works/OL52114W",
+"editions": 463,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/36314-M.jpg"
+},
+{
+"title": "Gulliver's Travels",
+"author": "Jonathan Swift",
+"year": 1726,
+"ol": "/works/OL20600W",
+"editions": 1810,
+"pg": "829",
+"cover": "https://covers.openlibrary.org/b/id/12717083-M.jpg"
+},
+{
+"title": "The Gods of Mars",
+"author": "Edgar Rice Burroughs",
+"year": 1918,
+"ol": "/works/OL1417942W",
+"editions": 315,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/207132-M.jpg"
+},
+{
+"title": "The Iron Heel",
+"author": "Jack London",
+"year": 1907,
+"ol": "/works/OL74502W",
+"editions": 597,
+"pg": "24848",
+"cover": "https://covers.openlibrary.org/b/id/8243314-M.jpg"
+},
+{
+"title": "Kindred",
+"author": "Octavia E. Butler",
+"year": 1979,
+"ol": "/works/OL35616W",
+"editions": 30,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8745330-M.jpg"
+},
+{
+"title": "Twelfth Night, or What You Will",
+"author": "William Shakespeare",
+"year": 1734,
+"ol": "/works/OL362694W",
+"editions": 687,
+"pg": "27708",
+"cover": "https://covers.openlibrary.org/b/id/9119932-M.jpg"
+},
+{
+"title": "Phantastes",
+"author": "George MacDonald",
+"year": 1850,
+"ol": "/works/OL15450W",
+"editions": 473,
+"pg": "325",
+"cover": "https://covers.openlibrary.org/b/id/14358814-M.jpg"
+},
+{
+"title": "The Wonderful Wizard of Oz",
+"author": "L. Frank Baum",
+"year": 1899,
+"ol": "/works/OL18417W",
+"editions": 2052,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/552443-M.jpg"
+},
+{
+"title": "The warlord of Mars #3",
+"author": "Edgar Rice Burroughs",
+"year": 1914,
+"ol": "/works/OL1418137W",
+"editions": 420,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/207141-M.jpg"
+},
+{
+"title": "Dracula",
+"author": "Bram Stoker",
+"year": 1897,
+"ol": "/works/OL85892W",
+"editions": 1920,
+"pg": "345",
+"cover": "https://covers.openlibrary.org/b/id/12216503-M.jpg"
+},
+{
+"title": "The Invisible Man",
+"author": "H. G. Wells",
+"year": 1897,
+"ol": "/works/OL52266W",
+"editions": 563,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6419199-M.jpg"
+},
+{
+"title": "Bolland",
+"author": "Dionys Burger",
+"year": 1957,
+"ol": "/works/OL5915881W",
+"editions": 10,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/9590520-M.jpg"
+},
+{
+"title": "The Poison Belt",
+"author": "Arthur Conan Doyle",
+"year": 1913,
+"ol": "/works/OL262596W",
+"editions": 345,
+"pg": "54158",
+"cover": "https://covers.openlibrary.org/b/id/5788361-M.jpg"
+},
+{
+"title": "King Lear",
+"author": "William Shakespeare",
+"year": 1608,
+"ol": "/works/OL259026W",
+"editions": 1707,
+"pg": "1532",
+"cover": "https://covers.openlibrary.org/b/id/7420452-M.jpg"
+},
+{
+"title": "The Last Man",
+"author": "Mary Shelley",
+"year": 1826,
+"ol": "/works/OL450124W",
+"editions": 430,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/882662-M.jpg"
+},
+{
+"title": "The Picture of Dorian Gray",
+"author": "Oscar Wilde",
+"year": 1890,
+"ol": "/works/OL8193416W",
+"editions": 3014,
+"pg": "4078",
+"cover": "https://covers.openlibrary.org/b/id/14314858-M.jpg"
+}
+],
+"essays|emerson": [
+{
+"title": "The Seven Lamps of Architecture",
+"author": "John Ruskin",
+"year": 1800,
+"ol": "/works/OL88638W",
+"editions": 245,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5790382-M.jpg"
+},
+{
+"title": "A week on the Concord and Merrimack Rivers",
+"author": "Henry David Thoreau",
+"year": 1849,
+"ol": "/works/OL55670W",
+"editions": 236,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8244612-M.jpg"
+},
+{
+"title": "De rerum natura",
+"author": "Titus Lucretius Carus",
+"year": 1486,
+"ol": "/works/OL1548597W",
+"editions": 537,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/566208-M.jpg"
+},
+{
+"title": "Meditations",
+"author": "Marcus Aurelius",
+"year": 1626,
+"ol": "/works/OL1317211W",
+"editions": 647,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/211529-M.jpg"
+},
+{
+"title": "Beau Sabreur",
+"author": "Percival Christopher Wren",
+"year": 1890,
+"ol": "/works/OL1836093W",
+"editions": 85,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/526839-M.jpg"
+},
+{
+"title": "The Pathfinder",
+"author": "James Fenimore Cooper",
+"year": 1800,
+"ol": "/works/OL78009W",
+"editions": 427,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8980913-M.jpg"
+},
+{
+"title": "Walden",
+"author": "Henry David Thoreau",
+"year": 1854,
+"ol": "/works/OL55649W",
+"editions": 1140,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/11248037-M.jpg"
+},
+{
+"title": "Candide",
+"author": "Voltaire",
+"year": 1746,
+"ol": "/works/OL100672W",
+"editions": 1080,
+"pg": "4650",
+"cover": "https://covers.openlibrary.org/b/id/12736044-M.jpg"
+},
+{
+"title": "Tennyson's The princess",
+"author": "Alfred Lord Tennyson",
+"year": 1847,
+"ol": "/works/OL490873W",
+"editions": 69,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6273750-M.jpg"
+},
+{
+"title": "Leaves of Grass",
+"author": "Walt Whitman",
+"year": 1855,
+"ol": "/works/OL16333W",
+"editions": 757,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/9000447-M.jpg"
+},
+{
+"title": "Hudibras",
+"author": "Samuel Butler",
+"year": 1662,
+"ol": "/works/OL3159983W",
+"editions": 283,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/9938523-M.jpg"
+},
+{
+"title": "Sesame and Lilies, three lectures",
+"author": "John Ruskin",
+"year": 1800,
+"ol": "/works/OL88547W",
+"editions": 187,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/526624-M.jpg"
+},
+{
+"title": "The Abbot",
+"author": "Sir Walter Scott",
+"year": 1800,
+"ol": "/works/OL863792W",
+"editions": 91,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/7168519-M.jpg"
+},
+{
+"title": "Roderick Hudson",
+"author": "Henry James",
+"year": 1876,
+"ol": "/works/OL276479W",
+"editions": 66,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/595034-M.jpg"
+},
+{
+"title": "Undine, eine Erzählung",
+"author": "Friedrich de la Motte-Fouqué",
+"year": 1845,
+"ol": "/works/OL35849W",
+"editions": 108,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5825705-M.jpg"
+},
+{
+"title": "As a Man Thinketh",
+"author": "James Allen",
+"year": 1902,
+"ol": "/works/OL43024W",
+"editions": 658,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6268048-M.jpg"
+}
+],
+"art of war|tzu": [
+{
+"title": "Tao te Ching",
+"author": "Yang Peng",
+"year": 1842,
+"ol": "/works/OL45499W",
+"editions": 716,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/662232-M.jpg"
+},
+{
+"title": "Vom Kriege",
+"author": "Carl von Clausewitz",
+"year": 1835,
+"ol": "/works/OL62744W",
+"editions": 194,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/9933109-M.jpg"
+},
+{
+"title": "Gorin no sho",
+"author": "Miyamoto Musashi",
+"year": 1963,
+"ol": "/works/OL3946622W",
+"editions": 237,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6621293-M.jpg"
+},
+{
+"title": "The Law of Success",
+"author": "Napoleon Hill",
+"year": 1969,
+"ol": "/works/OL527383W",
+"editions": 90,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/2292427-M.jpg"
+},
+{
+"title": "The State of the World Atlas",
+"author": "Michael Kidron",
+"year": 1981,
+"ol": "/works/OL5277529W",
+"editions": 41,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5094231-M.jpg"
+},
+{
+"title": "As a Man Thinketh",
+"author": "James Allen",
+"year": 1902,
+"ol": "/works/OL43024W",
+"editions": 658,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6268048-M.jpg"
+},
+{
+"title": "The art of money getting, or, Golden rules for money getting",
+"author": "P. T. Barnum",
+"year": 1880,
+"ol": "/works/OL891636W",
+"editions": 297,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/756095-M.jpg"
+},
+{
+"title": "The 48 Laws of Power",
+"author": "Robert Greene",
+"year": 1998,
+"ol": "/works/OL1968368W",
+"editions": 53,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6424160-M.jpg"
+},
+{
+"title": "Dell'Arte della Guerra",
+"author": "Niccolò Machiavelli",
+"year": 1540,
+"ol": "/works/OL15968W",
+"editions": 140,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5229470-M.jpg"
+},
+{
+"title": "Think and Grow Rich",
+"author": "Napoleon Hill",
+"year": 1937,
+"ol": "/works/OL527464W",
+"editions": 309,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/14542536-M.jpg"
+},
+{
+"title": "Tenth-Century Byzantine Military Manual",
+"author": "Georgios Chatzelis",
+"year": 2017,
+"ol": "/works/OL25194819W",
+"editions": 5,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/13712083-M.jpg"
+}
+],
+"souls of black folk|bois": [
+{
+"title": "Narrative of the life of Frederick Douglass",
+"author": "Frederick Douglass",
+"year": 1845,
+"ol": "/works/OL69178W",
+"editions": 1032,
+"pg": "23",
+"cover": "https://covers.openlibrary.org/b/id/8247724-M.jpg"
+},
+{
+"title": "The fire next time",
+"author": "James Baldwin",
+"year": 1962,
+"ol": "/works/OL2683364W",
+"editions": 54,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/2980395-M.jpg"
+},
+{
+"title": "Notes of a Native Son",
+"author": "James Baldwin",
+"year": 1955,
+"ol": "/works/OL2683365W",
+"editions": 36,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6545174-M.jpg"
+},
+{
+"title": "Everything But the Burden",
+"author": "Greg Tate",
+"year": 2003,
+"ol": "/works/OL4118673W",
+"editions": 16,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/528287-M.jpg"
+},
+{
+"title": "The education of Henry Adams",
+"author": "Henry Adams",
+"year": 1907,
+"ol": "/works/OL24220W",
+"editions": 181,
+"pg": "2044",
+"cover": "https://covers.openlibrary.org/b/id/8232012-M.jpg"
+},
+{
+"title": "Between the World and Me",
+"author": "Ta-Nehisi Coates",
+"year": 2015,
+"ol": "/works/OL17201654W",
+"editions": 19,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/11328078-M.jpg"
+},
+{
+"title": "Yearning",
+"author": "bell hooks",
+"year": 1990,
+"ol": "/works/OL31122W",
+"editions": 17,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/4767746-M.jpg"
+},
+{
+"title": "Negroes with Guns",
+"author": "Robert F. Williams",
+"year": 1962,
+"ol": "/works/OL1842333W",
+"editions": 22,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/14318842-M.jpg"
+},
+{
+"title": "The Maine Woods",
+"author": "Henry David Thoreau",
+"year": 1803,
+"ol": "/works/OL55721W",
+"editions": 112,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/10873097-M.jpg"
+},
+{
+"title": "Adonde vamos",
+"author": "Martin Luther King Jr.",
+"year": 1967,
+"ol": "/works/OL1945892W",
+"editions": 21,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8106154-M.jpg"
+},
+{
+"title": "Up from Slavery",
+"author": "Booker T. Washington",
+"year": 1900,
+"ol": "/works/OL357501W",
+"editions": 430,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/119317-M.jpg"
+},
+{
+"title": "Race, reform and rebellion",
+"author": "Manning Marable",
+"year": 1984,
+"ol": "/works/OL15856500W",
+"editions": 16,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/6819332-M.jpg"
+},
+{
+"title": "Before the Mayflower",
+"author": "Lerone Bennett",
+"year": 1960,
+"ol": "/works/OL71587W",
+"editions": 52,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/666562-M.jpg"
+},
+{
+"title": "How to Be an Antiracist",
+"author": "Ibram X. Kendi",
+"year": 2019,
+"ol": "/works/OL20086330W",
+"editions": 16,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/12355529-M.jpg"
+},
+{
+"title": "Autobiography of an Ex-Colored Man",
+"author": "James Weldon Johnson",
+"year": 1900,
+"ol": "/works/OL37208W",
+"editions": 191,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/419959-M.jpg"
+},
+{
+"title": "An American dilemma",
+"author": "Gunnar Myrdal",
+"year": 1944,
+"ol": "/works/OL1382845W",
+"editions": 24,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/788441-M.jpg"
+}
+],
+"ulysses|joyce": [
+{
+"title": "To the Lighthouse",
+"author": "Virginia Woolf",
+"year": 1927,
+"ol": "/works/OL39396W",
+"editions": 522,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8231846-M.jpg"
+},
+{
+"title": "Sons and Lovers",
+"author": "D. H. Lawrence",
+"year": 1913,
+"ol": "/works/OL81295W",
+"editions": 332,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8246175-M.jpg"
+},
+{
+"title": "The Beautiful and Damned",
+"author": "F. Scott Fitzgerald",
+"year": 1920,
+"ol": "/works/OL468362W",
+"editions": 495,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/7152019-M.jpg"
+},
+{
+"title": "The End of the Affair",
+"author": "Graham Greene",
+"year": 1951,
+"ol": "/works/OL106013W",
+"editions": 74,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/1002769-M.jpg"
+},
+{
+"title": "Middlemarch",
+"author": "George Eliot",
+"year": 1871,
+"ol": "/works/OL20867W",
+"editions": 332,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/252882-M.jpg"
+},
+{
+"title": "White Teeth",
+"author": "Zadie Smith",
+"year": 2000,
+"ol": "/works/OL481143W",
+"editions": 48,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/5276331-M.jpg"
+},
+{
+"title": "The Mill on the Floss",
+"author": "George Eliot",
+"year": 1800,
+"ol": "/works/OL20938W",
+"editions": 763,
+"pg": "6688",
+"cover": "https://covers.openlibrary.org/b/id/8236884-M.jpg"
+},
+{
+"title": "Hard Times",
+"author": "Charles Dickens",
+"year": 1854,
+"ol": "/works/OL8193387W",
+"editions": 1028,
+"pg": "50771",
+"cover": "https://covers.openlibrary.org/b/id/8236916-M.jpg"
+},
+{
+"title": "Pride and Prejudice",
+"author": "Jane Austen",
+"year": 1813,
+"ol": "/works/OL66554W",
+"editions": 4051,
+"pg": "1342",
+"cover": "https://covers.openlibrary.org/b/id/14348537-M.jpg"
+},
+{
+"title": "Three Men in a Boat (to say nothing of the dog)",
+"author": "Jerome Klapka Jérôme",
+"year": 1889,
+"ol": "/works/OL1793164W",
+"editions": 1136,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8243006-M.jpg"
+},
+{
+"title": "The Chosen",
+"author": "Chaim Potok",
+"year": 1966,
+"ol": "/works/OL1812090W",
+"editions": 68,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/257337-M.jpg"
+},
+{
+"title": "The Tenant of Wildfell Hall",
+"author": "Anne Brontë",
+"year": 1847,
+"ol": "/works/OL260101W",
+"editions": 558,
+"pg": "969",
+"cover": "https://covers.openlibrary.org/b/id/1023552-M.jpg"
+},
+{
+"title": "My Ántonia",
+"author": "Willa Cather",
+"year": 1918,
+"ol": "/works/OL12791W",
+"editions": 832,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8369013-M.jpg"
+},
+{
+"title": "Little Women",
+"author": "Louisa May Alcott",
+"year": 1848,
+"ol": "/works/OL29983W",
+"editions": 1890,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8775559-M.jpg"
+},
+{
+"title": "Between the Acts",
+"author": "Virginia Woolf",
+"year": 1941,
+"ol": "/works/OL39567W",
+"editions": 264,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/115990-M.jpg"
+},
+{
+"title": "A Lost Lady",
+"author": "Willa Cather",
+"year": 1923,
+"ol": "/works/OL12789W",
+"editions": 356,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/1513199-M.jpg"
+}
+],
+"mrs dalloway|woolf": [
+{
+"title": "Madame Bovary",
+"author": "Gustave Flaubert",
+"year": 1856,
+"ol": "/works/OL893707W",
+"editions": 1558,
+"pg": "48359",
+"cover": "https://covers.openlibrary.org/b/id/12993424-M.jpg"
+},
+{
+"title": "Lady Audley's secret",
+"author": "Mary Elizabeth Braddon",
+"year": 1862,
+"ol": "/works/OL1490133W",
+"editions": 221,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/4513421-M.jpg"
+},
+{
+"title": "My Ántonia",
+"author": "Willa Cather",
+"year": 1918,
+"ol": "/works/OL12791W",
+"editions": 832,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8369013-M.jpg"
+},
+{
+"title": "Lady Chatterley's Lover",
+"author": "D. H. Lawrence",
+"year": 1900,
+"ol": "/works/OL81180W",
+"editions": 515,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/12983362-M.jpg"
+},
+{
+"title": "The Tenant of Wildfell Hall",
+"author": "Anne Brontë",
+"year": 1847,
+"ol": "/works/OL260101W",
+"editions": 558,
+"pg": "969",
+"cover": "https://covers.openlibrary.org/b/id/1023552-M.jpg"
+},
+{
+"title": "The Great Gatsby",
+"author": "F. Scott Fitzgerald",
+"year": 1920,
+"ol": "/works/OL468431W",
+"editions": 1192,
+"pg": "64317",
+"cover": "https://covers.openlibrary.org/b/id/10590366-M.jpg"
+},
+{
+"title": "A Lost Lady",
+"author": "Willa Cather",
+"year": 1923,
+"ol": "/works/OL12789W",
+"editions": 356,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/1513199-M.jpg"
+},
+{
+"title": "Man and Wife",
+"author": "Wilkie Collins",
+"year": 1870,
+"ol": "/works/OL176080W",
+"editions": 122,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/118940-M.jpg"
+},
+{
+"title": "The Scarlet Letter",
+"author": "Nathaniel Hawthorne",
+"year": 1800,
+"ol": "/works/OL455305W",
+"editions": 2425,
+"pg": "36990",
+"cover": "https://covers.openlibrary.org/b/id/5654516-M.jpg"
+},
+{
+"title": "Middlemarch",
+"author": "George Eliot",
+"year": 1871,
+"ol": "/works/OL20867W",
+"editions": 332,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/252882-M.jpg"
+},
+{
+"title": "The little girls",
+"author": "Elizabeth Bowen",
+"year": 1964,
+"ol": "/works/OL724081W",
+"editions": 15,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/4962220-M.jpg"
+},
+{
+"title": "The Awakening",
+"author": "Kate Chopin",
+"year": 1899,
+"ol": "/works/OL65430W",
+"editions": 347,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8750241-M.jpg"
+},
+{
+"title": "Losing the moon",
+"author": "Patti Callahan Henry",
+"year": 2004,
+"ol": "/works/OL5712273W",
+"editions": 6,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/1952844-M.jpg"
+},
+{
+"title": "Little Women",
+"author": "Louisa May Alcott",
+"year": 1848,
+"ol": "/works/OL29983W",
+"editions": 1890,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8775559-M.jpg"
+},
+{
+"title": "Susannah's Garden",
+"author": "Debbie Macomber",
+"year": 2006,
+"ol": "/works/OL1911502W",
+"editions": 31,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/531936-M.jpg"
+},
+{
+"title": "Sons and Lovers",
+"author": "D. H. Lawrence",
+"year": 1913,
+"ol": "/works/OL81295W",
+"editions": 332,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8246175-M.jpg"
+}
+],
+"to the lighthouse|woolf": [
+{
+"title": "The Red Pony",
+"author": "John Steinbeck",
+"year": 1933,
+"ol": "/works/OL23197W",
+"editions": 109,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/9278181-M.jpg"
+},
+{
+"title": "Ulysses",
+"author": "James Joyce",
+"year": 1914,
+"ol": "/works/OL86318W",
+"editions": 612,
+"pg": "4300",
+"cover": "https://covers.openlibrary.org/b/id/13136548-M.jpg"
+},
+{
+"title": "The Beautiful and Damned",
+"author": "F. Scott Fitzgerald",
+"year": 1920,
+"ol": "/works/OL468362W",
+"editions": 495,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/7152019-M.jpg"
+},
+{
+"title": "Madame Bovary",
+"author": "Gustave Flaubert",
+"year": 1856,
+"ol": "/works/OL893707W",
+"editions": 1558,
+"pg": "48359",
+"cover": "https://covers.openlibrary.org/b/id/12993424-M.jpg"
+},
+{
+"title": "The Old Curiosity Shop",
+"author": "Charles Dickens",
+"year": 1800,
+"ol": "/works/OL14869167W",
+"editions": 827,
+"pg": "700",
+"cover": "https://covers.openlibrary.org/b/id/13119794-M.jpg"
+},
+{
+"title": "Lady Susan",
+"author": "Jane Austen",
+"year": 1925,
+"ol": "/works/OL66614W",
+"editions": 600,
+"pg": "946",
+"cover": "https://covers.openlibrary.org/b/id/12641526-M.jpg"
+},
+{
+"title": "Ethan Frome",
+"author": "Edith Wharton",
+"year": 1910,
+"ol": "/works/OL98501W",
+"editions": 1000,
+"pg": "37990",
+"cover": "https://covers.openlibrary.org/b/id/8303480-M.jpg"
+},
+{
+"title": "Sons and Lovers",
+"author": "D. H. Lawrence",
+"year": 1913,
+"ol": "/works/OL81295W",
+"editions": 332,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8246175-M.jpg"
+},
+{
+"title": "The master of Ballantrae",
+"author": "Robert Louis Stevenson",
+"year": 1888,
+"ol": "/works/OL24164W",
+"editions": 205,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8230370-M.jpg"
+},
+{
+"title": "The Return of the Native",
+"author": "Thomas Hardy",
+"year": 1878,
+"ol": "/works/OL44994W",
+"editions": 205,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8162989-M.jpg"
+},
+{
+"title": "Pride and Prejudice",
+"author": "Jane Austen",
+"year": 1813,
+"ol": "/works/OL66554W",
+"editions": 4051,
+"pg": "1342",
+"cover": "https://covers.openlibrary.org/b/id/14348537-M.jpg"
+},
+{
+"title": "Jude the Obscure",
+"author": "Thomas Hardy",
+"year": 1895,
+"ol": "/works/OL44986W",
+"editions": 425,
+"pg": "153",
+"cover": "https://covers.openlibrary.org/b/id/12973053-M.jpg"
+},
+{
+"title": "My Ántonia",
+"author": "Willa Cather",
+"year": 1918,
+"ol": "/works/OL12791W",
+"editions": 832,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/8369013-M.jpg"
+},
+{
+"title": "Harry Heathcote of Gangoil",
+"author": "Anthony Trollope",
+"year": 1963,
+"ol": "/works/OL109866W",
+"editions": 129,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/118788-M.jpg"
+},
+{
+"title": "Man and Wife",
+"author": "Wilkie Collins",
+"year": 1870,
+"ol": "/works/OL176080W",
+"editions": 122,
+"pg": "",
+"cover": "https://covers.openlibrary.org/b/id/118940-M.jpg"
+},
+{
+"title": "The Mill on the Floss",
+"author": "George Eliot",
+"year": 1800,
+"ol": "/works/OL20938W",
+"editions": 763,
+"pg": "6688",
+"cover": "https://covers.openlibrary.org/b/id/8236884-M.jpg"
+}
+]
+}

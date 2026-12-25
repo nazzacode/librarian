@@ -1,0 +1,156 @@
+# Approved vocabulary for tools/autotag.py. Names follow Goodreads genre slugs where one
+# exists: lowercase, dashes, no spaces. Goodreads has far more genres than this; anything
+# not listed under [tags] is dropped, so the list only grows when I add a line here.
+
+# Mine to apply by hand: reading status, projects, people. Never written by the tagger
+# (except through an [implies] rule). Your own list: copy this file to data/tags.toml (not in git) and add to it there.
+personal = [
+  "revolution", "shortlist", "fave", "todo", "to-highlight",
+]
+
+# tag = [Goodreads genre slugs folded into it]. [] = no Goodreads source; only Claude assigns it.
+[tags]
+# form
+fiction = ["fiction", "novels", "literary-fiction"]
+classics = ["classics", "classic-literature"]
+science-fiction = ["science-fiction", "space-opera", "hard-science-fiction"]
+fantasy = ["high-fantasy", "epic-fantasy", "urban-fantasy"]  # bare "fantasy" is shelved on too much sci-fi
+dystopia = ["dystopia"]
+utopia = ["utopia"]
+satire = ["satire"]
+poetry = ["poetry"]
+essays = ["essays"]
+biography = ["biography", "biography-memoir"]
+memoir = ["memoir", "autobiography"]
+textbooks = ["textbooks"]
+reference = ["reference"]
+# topic
+history = ["history", "world-history", "european-history", "american-history", "british-history",
+           "japanese-history", "ancient-history", "medieval-history", "military-history"]
+philosophy = ["philosophy", "theory"]
+politics = ["politics"]  # the shelf; governance etc imply it
+governance = ["government"]
+political-theory = ["political-science"]
+economics = ["economics"]
+finance = ["finance", "money"]
+business = ["business"]
+management = ["management"]
+leadership = ["leadership"]
+startups = ["entrepreneurship"]
+productivity = ["productivity"]
+psychology = ["psychology"]
+society = ["sociology", "society", "social-science"]
+culture = ["pop-culture", "cultural-studies"]
+religion = ["religion", "theology", "spirituality", "christianity"]
+judaism = ["judaism"]
+buddhism = ["buddhism"]
+jewish = ["jewish"]
+science = ["science", "popular-science", "physics", "biology"]
+technology = ["technology"]
+artificial-intelligence = ["artificial-intelligence"]
+computing = ["computer-science", "programming", "computers"]
+engineering = ["engineering"]
+design = ["design"]
+architecture = ["architecture"]
+urbanism = ["urbanism", "urban-planning", "cities", "urban-studies"]
+music = ["music"]
+war = ["war", "military-history"]
+world-war-ii = ["world-war-ii"]
+world-war-i = ["world-war-i"]
+socialism = ["socialism"]
+communism = ["communism"]
+libertarianism = ["libertarianism"]
+ancient = ["ancient", "ancient-history", "antiquity"]
+renaissance = ["renaissance"]
+# topic, no Goodreads genre
+aesthetics = []
+housing = []
+planning = []
+infrastructure = []
+energy = []
+strategy = []
+power = []
+democracy = []
+liberalism = []
+ideology = []
+reactionary = []
+elite-theory = []
+managerialism = []
+civilisation = []
+bureaucracy = []
+immigration = []
+network-state = []
+accelerationism = []
+israel-palestine = []
+ergonomics = []
+keyboard = []
+ui = []
+# about a place
+britain = ["british-history", "united-kingdom"]
+america = ["american-history", "united-states"]
+france = ["france"]
+japan = ["japan", "japanese-history"]
+scotland = ["scotland"]
+italy = ["italy"]
+china = ["china"]
+middle-east = ["middle-east"]
+# from a place (author or tradition)
+british = ["british-literature"]
+american = ["american", "american-fiction"]
+french = ["french-literature"]
+german = ["german-literature"]
+russian = ["russian-literature"]
+italian = ["italian-literature"]
+scottish = []
+greek = []
+
+# Shown to Claude where a name alone is ambiguous.
+[notes]
+britain = "about Britain: its politics, economy, history, places"
+british = "by a British author or in the British tradition; use britain for the subject"
+america = "about the United States"
+american = "by an American author or in the American tradition"
+france = "about France"
+french = "by a French author or in the French tradition"
+governance = "how states and institutions are actually run: policy, state capacity, reform"
+political-theory = "ideas about politics, the state and who rules"
+elite-theory = "Mosca, Pareto, Michels, Burnham: rule by organised minorities"
+managerialism = "the managerial class and regime (Burnham, Francis)"
+reactionary = "reactionary, neoreactionary or dissident-right thought"
+aesthetics = "beauty, taste and style, especially of buildings and places"
+culture = "mass culture, taste, status, the arts as a social fact"
+society = "sociology, class, social structure"
+urbanism = "cities, streets, housing form, urban planning"
+planning = "the planning system and land-use regulation"
+ui = "software interface design"
+keyboard = "keyboards and input devices"
+classics = "canonical older books; not articles"
+essays = "book-length essay collections; not a single article"
+memoir = "first-person life writing, books only"
+textbooks = "textbooks"
+reference = "works to consult, not read through: dictionaries, anthologies, handbooks"
+politics = "anything political: umbrella over governance, political-theory, ideologies"
+strategy = "military, political or business strategy"
+
+# tag ⇒ tags it always carries. Applies to tags I add by hand too.
+[implies]
+science-fiction = ["fiction"]
+governance = ["politics"]
+political-theory = ["politics"]
+elite-theory = ["politics"]
+managerialism = ["politics"]
+liberalism = ["politics"]
+democracy = ["politics"]
+reactionary = ["politics"]
+leftism = ["politics"]
+communism = ["politics"]
+socialism = ["politics"]
+libertarianism = ["politics"]
+fantasy = ["fiction"]
+world-war-ii = ["war"]
+world-war-i = ["war"]
+judaism = ["religion"]
+buddhism = ["religion"]
+karaism = ["religion"]
+mysticism = ["religion"]
+rastafari = ["religion"]

@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Names and marks</title>
+<!-- Fonts load from Google Fonts as the app does; offline the page falls back to Georgia. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --page:#fcfaf5; --ink:#2a2722; --ink2:#6f675a; --ink3:#9a9183; --rule:rgba(42,39,34,.12);
+  --body:"EB Garamond",Garamond,Georgia,serif; --display:"Cormorant Garamond","EB Garamond",Garamond,Georgia,serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--page:#1d1a16; --ink:#ebe5d9; --ink2:#a89f90; --ink3:#7d7568; --rule:rgba(235,229,217,.14)}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:18px/26px var(--body)}
+main{max-width:1040px;margin:0 auto;padding:72px 32px 120px}
+p{max-width:620px;margin:0 0 12px}
+a{color:inherit;text-decoration-color:var(--rule);text-underline-offset:3px}
+.label{font-size:15px;color:var(--ink2);font-variant:small-caps;letter-spacing:.06em}
+h1{font:400 64px/1 var(--display);margin:8px 0 24px;letter-spacing:-.01em}
+.lede{color:var(--ink2)}
+section{margin-top:96px}
+.head{display:flex;align-items:baseline;gap:20px;flex-wrap:wrap}
+.head .n{font-size:15px;color:var(--ink3);font-variant:small-caps;letter-spacing:.06em}
+h2{font:400 56px/1 var(--display);margin:0}
+.why{color:var(--ink2);margin-top:12px}
+.mark{margin-top:40px}
+.mark figcaption{font-size:15px;color:var(--ink2);margin-bottom:12px}
+.mark figcaption b{font-weight:500;color:var(--ink)}
+figure{margin:0}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.sw{background:#fff;color:#14171a;padding:32px;display:flex;align-items:center;gap:40px;flex-wrap:wrap;border:1px solid var(--rule)}
+.sw.dark{background:#17150f;color:#ebe8e5;border-color:transparent}
+.sw.dark img{filter:invert(1)}
+.lock{display:flex;align-items:center;font-family:var(--body);white-space:nowrap}
+.lock img{display:block;flex:none}
+.l120{gap:24px;font:400 56px/1 var(--display)}
+.l32{gap:10px;font-size:26px}
+.l16{gap:7px;font-size:16px}
+.small{display:flex;flex-direction:column;gap:22px}
+.rejected{margin-top:40px;color:var(--ink2);font-size:16px}
+.rejected .row{display:flex;gap:24px;align-items:center;margin-top:12px;flex-wrap:wrap}
+.rejected img{background:#fff;padding:6px}
+table{border-collapse:collapse;width:100%;font-size:16px;line-height:22px;margin-top:24px}
+th{font-weight:500;color:var(--ink2);text-align:left;border-bottom:1px solid var(--rule);padding:10px 12px 10px 0;vertical-align:bottom}
+td{padding:12px 12px 12px 0;vertical-align:top;color:var(--ink2)}
+td.name{font:400 26px/26px var(--display);color:var(--ink);white-space:nowrap}
+td.wm{white-space:nowrap;color:var(--ink);font-size:16px}
+tr.group td{padding-top:32px;font-variant:small-caps;letter-spacing:.06em;font-size:15px;color:var(--ink3)}
+.pick{color:var(--ink)}
+h3{font:400 34px/1.1 var(--display);margin:0 0 8px}
+ol.src{font-size:15px;line-height:22px;color:var(--ink2);padding-left:20px;max-width:760px}
+@media (max-width:760px){.pair{grid-template-columns:1fr} h1{font-size:44px} h2{font-size:42px} .l120{font-size:40px} table{display:block;overflow-x:auto}}
+</style>
+</head>
+<body>
+<main>
+<div class="label">Naming, round two · 23 December 2026</div>
+<h1>A lost library, and a book that is a door</h1>
+<p class="lede">Twelve names taken from real libraries, most of them destroyed, and from novels. Three recommended, each set beside three marks on one idea: an open book that is also a way through. Sizes are 120, 32 and 16 pixels, on white and on dark.</p>
+<p class="lede">My order: <span class="pick">Alexandria</span>, then <span class="pick">Babel</span>, then <span class="pick">Nineveh</span>. Round one (Librarian, Stacks, Carrel) is kept at <a href="round-1.html">round-1.html</a>; the latest is <a href="index.html">index.html</a>.</p>
+<p class="lede">On the mark: I could not find or confirm the Slate Star Codex book-and-portal image by searching, so these are drawn fresh from your description, not after theirs.</p>
+<section>
+<div class="head"><span class="n">First</span><h2>Alexandria</h2></div>
+<p class="why">Your own suggestion, and the one everybody knows: the library that held everything and was lost. Ten letters, but plain to read and to say.</p>
+<figure class="mark"><figcaption><b>Doorway.</b> The gutter of the book opens into an arched door. Two shapes; holds at 16px. My pick. <span style="color:var(--ink3)">portal-1-doorway.png</span></figcaption>
+<div class="pair">
+<div class="sw">
+<div class="lock l120"><img src="portal-1-doorway.png" width="120" height="120" alt="">Alexandria</div>
+<div class="small"><div class="lock l32"><img src="portal-1-doorway.png" width="32" height="32" alt="">Alexandria</div>
+<div class="lock l16"><img src="portal-1-doorway.png" width="16" height="16" alt="">Alexandria</div></div>
+</div>
+<div class="sw dark">
+<div class="lock l120"><img src="portal-1-doorway.png" width="120" height="120" alt="">Alexandria</div>
+<div class="small"><div class="lock l32"><img src="portal-1-doorway.png" width="32" height="32" alt="">Alexandria</div>
+<div class="lock l16"><img src="portal-1-doorway.png" width="16" height="16" alt="">Alexandria</div></div>
+</div>
+</div></figure>
+<figure class="mark"><figcaption><b>Keyhole.</b> The book as a lock. Clear at 16px; a little closer to a security logo. <span style="color:var(--ink3)">portal-2-keyhole.png</span></figcaption>
+<div class="pair">
+<div class="sw">
+<div class="lock l120"><img src="portal-2-keyhole.png" width="120" height="120" alt="">Alexandria</div>
+<div class="small"><div class="lock l32"><img src="portal-2-keyhole.png" width="32" height="32" alt="">Alexandria</div>
+<div class="lock l16"><img src="portal-2-keyhole.png" width="16" height="16" alt="">Alexandria</div></div>
+</div>
+<div class="sw dark">
+<div class="lock l120"><img src="portal-2-keyhole.png" width="120" height="120" alt="">Alexandria</div>
+<div class="small"><div class="lock l32"><img src="portal-2-keyhole.png" width="32" height="32" alt="">Alexandria</div>
+<div class="lock l16"><img src="portal-2-keyhole.png" width="16" height="16" alt="">Alexandria</div></div>
+</div>
+</div></figure>
+<figure class="mark"><figcaption><b>Gateway.</b> Arcs rising from the open pages. Good at 32px; the arcs begin to close up at 16px. <span style="color:var(--ink3)">portal-3-arcs.png</span></figcaption>
+<div class="pair">
+<div class="sw">
+<div class="lock l120"><img src="portal-3-arcs.png" width="120" height="120" alt="">Alexandria</div>
+<div class="small"><div class="lock l32"><img src="portal-3-arcs.png" width="32" height="32" alt="">Alexandria</div>
+<div class="lock l16"><img src="portal-3-arcs.png" width="16" height="16" alt="">Alexandria</div></div>
+</div>
+<div class="sw dark">
+<div class="lock l120"><img src="portal-3-arcs.png" width="120" height="120" alt="">Alexandria</div>
+<div class="small"><div class="lock l32"><img src="portal-3-arcs.png" width="32" height="32" alt="">Alexandria</div>
+<div class="lock l16"><img src="portal-3-arcs.png" width="16" height="16" alt="">Alexandria</div></div>
+</div>
+</div></figure>
+</section>
+<section>
+<div class="head"><span class="n">Second</span><h2>Babel</h2></div>
+<p class="why">Borges's library that contains every possible book, with rooms you wander for ever. Five letters. The nearest name here to the game you describe.</p>
+<figure class="mark"><figcaption><b>Doorway.</b> The gutter of the book opens into an arched door. Two shapes; holds at 16px. My pick. <span style="color:var(--ink3)">portal-1-doorway.png</span></figcaption>
+<div class="pair">
+<div class="sw">
+<div class="lock l120"><img src="portal-1-doorway.png" width="120" height="120" alt="">Babel</div>
+<div class="small"><div class="lock l32"><img src="portal-1-doorway.png" width="32" height="32" alt="">Babel</div>
+<div class="lock l16"><img src="portal-1-doorway.png" width="16" height="16" alt="">Babel</div></div>
+</div>
+<div class="sw dark">
+<div class="lock l120"><img src="portal-1-doorway.png" width="120" height="120" alt="">Babel</div>
+<div class="small"><div class="lock l32"><img src="portal-1-doorway.png" width="32" height="32" alt="">Babel</div>
+<div class="lock l16"><img src="portal-1-doorway.png" width="16" height="16" alt="">Babel</div></div>
+</div>
+</div></figure>
+<figure class="mark"><figcaption><b>Keyhole.</b> The book as a lock. Clear at 16px; a little closer to a security logo. <span style="color:var(--ink3)">portal-2-keyhole.png</span></figcaption>
+<div class="pair">
+<div class="sw">
+<div class="lock l120"><img src="portal-2-keyhole.png" width="120" height="120" alt="">Babel</div>
+<div class="small"><div class="lock l32"><img src="portal-2-keyhole.png" width="32" height="32" alt="">Babel</div>
+<div class="lock l16"><img src="portal-2-keyhole.png" width="16" height="16" alt="">Babel</div></div>
+</div>
+<div class="sw dark">
+<div class="lock l120"><img src="portal-2-keyhole.png" width="120" height="120" alt="">Babel</div>
+<div class="small"><div class="lock l32"><img src="portal-2-keyhole.png" width="32" height="32" alt="">Babel</div>
+<div class="lock l16"><img src="portal-2-keyhole.png" width="16" height="16" alt="">Babel</div></div>
+</div>
+</div></figure>
+<figure class="mark"><figcaption><b>Gateway.</b> Arcs rising from the open pages. Good at 32px; the arcs begin to close up at 16px. <span style="color:var(--ink3)">portal-3-arcs.png</span></figcaption>
+<div class="pair">
+<div class="sw">
+<div class="lock l120"><img src="portal-3-arcs.png" width="120" height="120" alt="">Babel</div>
+<div class="small"><div class="lock l32"><img src="portal-3-arcs.png" width="32" height="32" alt="">Babel</div>
+<div class="lock l16"><img src="portal-3-arcs.png" width="16" height="16" alt="">Babel</div></div>
+</div>
+<div class="sw dark">
+<div class="lock l120"><img src="portal-3-arcs.png" width="120" height="120" alt="">Babel</div>
+<div class="small"><div class="lock l32"><img src="portal-3-arcs.png" width="32" height="32" alt="">Babel</div>
+<div class="lock l16"><img src="portal-3-arcs.png" width="16" height="16" alt="">Babel</div></div>
+</div>
+</div></figure>
+</section>
+<section>
+<div class="head"><span class="n">Third</span><h2>Nineveh</h2></div>
+<p class="why">Ashurbanipal's library. When the city was burned in 612 BC the fire baked the clay tablets hard, which is why we can still read them. A library that survived its own destruction.</p>
+<figure class="mark"><figcaption><b>Doorway.</b> The gutter of the book opens into an arched door. Two shapes; holds at 16px. My pick. <span style="color:var(--ink3)">portal-1-doorway.png</span></figcaption>
+<div class="pair">
+<div class="sw">
+<div class="lock l120"><img src="portal-1-doorway.png" width="120" height="120" alt="">Nineveh</div>
+<div class="small"><div class="lock l32"><img src="portal-1-doorway.png" width="32" height="32" alt="">Nineveh</div>
+<div class="lock l16"><img src="portal-1-doorway.png" width="16" height="16" alt="">Nineveh</div></div>
+</div>
+<div class="sw dark">
+<div class="lock l120"><img src="portal-1-doorway.png" width="120" height="120" alt="">Nineveh</div>
+<div class="small"><div class="lock l32"><img src="portal-1-doorway.png" width="32" height="32" alt="">Nineveh</div>
+<div class="lock l16"><img src="portal-1-doorway.png" width="16" height="16" alt="">Nineveh</div></div>
+</div>
+</div></figure>
+<figure class="mark"><figcaption><b>Keyhole.</b> The book as a lock. Clear at 16px; a little closer to a security logo. <span style="color:var(--ink3)">portal-2-keyhole.png</span></figcaption>
+<div class="pair">
+<div class="sw">
+<div class="lock l120"><img src="portal-2-keyhole.png" width="120" height="120" alt="">Nineveh</div>
+<div class="small"><div class="lock l32"><img src="portal-2-keyhole.png" width="32" height="32" alt="">Nineveh</div>
+<div class="lock l16"><img src="portal-2-keyhole.png" width="16" height="16" alt="">Nineveh</div></div>
+</div>
+<div class="sw dark">
+<div class="lock l120"><img src="portal-2-keyhole.png" width="120" height="120" alt="">Nineveh</div>
+<div class="small"><div class="lock l32"><img src="portal-2-keyhole.png" width="32" height="32" alt="">Nineveh</div>
+<div class="lock l16"><img src="portal-2-keyhole.png" width="16" height="16" alt="">Nineveh</div></div>
+</div>
+</div></figure>
+<figure class="mark"><figcaption><b>Gateway.</b> Arcs rising from the open pages. Good at 32px; the arcs begin to close up at 16px. <span style="color:var(--ink3)">portal-3-arcs.png</span></figcaption>
+<div class="pair">
+<div class="sw">
+<div class="lock l120"><img src="portal-3-arcs.png" width="120" height="120" alt="">Nineveh</div>
+<div class="small"><div class="lock l32"><img src="portal-3-arcs.png" width="32" height="32" alt="">Nineveh</div>
+<div class="lock l16"><img src="portal-3-arcs.png" width="16" height="16" alt="">Nineveh</div></div>
+</div>
+<div class="sw dark">
+<div class="lock l120"><img src="portal-3-arcs.png" width="120" height="120" alt="">Nineveh</div>
+<div class="small"><div class="lock l32"><img src="portal-3-arcs.png" width="32" height="32" alt="">Nineveh</div>
+<div class="lock l16"><img src="portal-3-arcs.png" width="16" height="16" alt="">Nineveh</div></div>
+</div>
+</div></figure>
+</section>
+<section><h3>Generated and rejected</h3><div class="rejected"><div class="row"><img src="portal-4-sun.png" width="48" height="48" alt=""><img src="portal-4-sun.png" width="16" height="16" alt=""><span>Circle rising from the book: the thin pages break up at 16px</span></div><div class="row"><img src="portal-5-doors-star.png" width="48" height="48" alt=""><img src="portal-5-doors-star.png" width="16" height="16" alt=""><span>Pages as door leaves with a star: thin lines; at 16px it looks like a ghost</span></div><div class="row"><img src="portal-6-ring.png" width="48" height="48" alt=""><img src="portal-6-ring.png" width="16" height="16" alt=""><span>Ring in the book: reads as a camera</span></div></div></section>
+<section>
+<h3>All twelve</h3>
+<p class="lede">"Already used" means a product for books or reading turned up under that name in one web search on 23 December 2026. "None found" is that one search, not a trademark check. Numbers point to the sources below.</p>
+<table><thead><tr><th>Name</th><th>At 16px</th><th>As a small serif wordmark</th><th>Fits, or risks</th><th>Already used for books?</th></tr></thead><tbody>
+<tr class="group"><td colspan="5">Lost libraries</td></tr>
+<tr><td class="name">Alexandria</td><td class="wm">Alexandria</td><td>Ten letters, even rhythm, the x in the middle gives it a centre.</td><td>The lost library. Simple because everyone already knows it. Risk: it is the first name anyone reaches for, so it is crowded.</td><td>Yes, several: Alexandria e-book reader (open source, no longer developed); Alexandria, The Media Library; Alexandria: Craft a Worldview <sup>1</sup></td></tr>
+<tr><td class="name">Serapeum</td><td class="wm">Serapeum</td><td>Eight letters, round and low, one p below the line.</td><td>The daughter library of Alexandria, destroyed in 391. For those who find Alexandria too obvious. Risk: hard to spell, and few know it.</td><td>None found <sup>2</sup></td></tr>
+<tr><td class="name">Nineveh</td><td class="wm">Nineveh</td><td>Seven letters, N and h as posts, v in the middle. Handsome and compact.</td><td>Ashurbanipal's tablets, baked hard by the fire that destroyed the city. Risk: also a biblical city of sin, and a place in modern Iraq.</td><td>None found <sup>3</sup></td></tr>
+<tr><td class="name">Nalanda</td><td class="wm">Nalanda</td><td>Seven letters, three a's, soft and regular.</td><td>The great Buddhist university library, burned about 1193. Risk: a living university and a sacred site carry the name.</td><td>Small: an open-source web e-reader on GitHub <sup>4</sup></td></tr>
+<tr><td class="name">Pergamum</td><td class="wm">Pergamum</td><td>Eight letters, two descenders, heavy in the middle.</td><td>Alexandria's rival, and the origin of the word parchment. Risk: sounds like a publisher, and there was one (Pergamon Press).</td><td>Yes: Pergamum, a library-system app; Pergamon Codex makes the Tabook reading app <sup>5</sup></td></tr>
+<tr><td class="name">Hikma</td><td class="wm">Hikma</td><td>Five letters, tall H and k. Very short.</td><td>From Bayt al-Hikma, the House of Wisdom in Baghdad, lost in 1258. Risk: the word is in wide use for Islamic books and apps.</td><td>Yes: Hikma, an Islamic book shop app; a Quran app under Hikma Library <sup>6</sup></td></tr>
+<tr class="group"><td colspan="5">Still standing</td></tr>
+<tr><td class="name">Celsus</td><td class="wm">Celsus</td><td>Six letters, all lower-case height but the C. Plain.</td><td>The library at Ephesus whose front still stands. Risk: also a Roman medical writer; says little to most people.</td><td>None found <sup>7</sup></td></tr>
+<tr><td class="name">Bodley</td><td class="wm">Bodley</td><td>Six letters, B, d and l rising, y falling. Friendly.</td><td>Oxford's library, by its founder's name. English and bookish. Risk: belongs to a living institution.</td><td>No product of that name found; the Bodleian itself once issued a Treasures app <sup>8</sup></td></tr>
+<tr class="group"><td colspan="5">From novels and stories</td></tr>
+<tr><td class="name">Babel</td><td class="wm">Babel</td><td>Five letters, three ascenders. The shortest strong word here.</td><td>Borges, The Library of Babel: every book, endless rooms. Risk: most people think of the tower first, and of confusion.</td><td>Yes: Babel Reader (an EPUB reader with translation); Library of Babel apps after Borges <sup>9</sup></td></tr>
+<tr><td class="name">Tlön</td><td class="wm">Tlön</td><td>Four letters and a diaeresis. Striking, but people will not know how to say it.</td><td>Borges again: the invented world that leaks into ours through an encyclopaedia. Risk: unpronounceable; the diaeresis is lost in file names.</td><td>None found for books. Not checked for uses outside reading <sup>10</sup></td></tr>
+<tr><td class="name">Aedificium</td><td class="wm">Aedificium</td><td>Ten letters, Latin, a run of i's. Too long for the header.</td><td>The labyrinth library in The Name of the Rose, which burns. Risk: nobody can spell it.</td><td>None found <sup>11</sup></td></tr>
+<tr><td class="name">Lucien</td><td class="wm">Lucien</td><td>Six letters, light, one tall L.</td><td>The librarian of the Dreaming in The Sandman, who keeps the books that were never written. A character, so it joins with your librarians. Risk: reads as simply a man's name.</td><td>None found <sup>11</sup></td></tr>
+</tbody></table></section>
+<section>
+<h3>Why this order</h3>
+<p><span class="pick">1. Alexandria.</span> It was your first thought and it is the simplest of the twelve: no explaining, and it already means "every book, in one place, and precious". Other reading apps use it, which matters only if this is ever published.</p>
+<p><span class="pick">2. Babel.</span> The shortest, and the one that most suggests a place you walk through. It pairs best with a door for a mark. It is second because the tower comes to mind before the library.</p>
+<p><span class="pick">3. Nineveh.</span> The best story (the fire kept the books), a fine-looking word, and nobody in books is using it. Third because it needs the story told once.</p>
+<p class="lede">If you want a character instead of a place, Lucien is the one to look at.</p>
+</section>
+<section>
+<h3>Sources</h3>
+<ol class="src">
+<li>Alexandria: <a href="https://github.com/btpf/Alexandria">btpf/Alexandria</a>; <a href="https://apps.apple.com/app/id6756271770">Alexandria, The Media Library</a>; <a href="https://apps.apple.com/app/id6748355104">Alexandria: Craft a Worldview</a>.</li>
+<li>Serapeum: search returned no app or software of that name.</li>
+<li>Nineveh: search returned books and history pages only.</li>
+<li>Nalanda: <a href="https://github.com/the-sinner/nalanda">the-sinner/nalanda</a>.</li>
+<li>Pergamum: <a href="https://apps.apple.com/bf/app/pergamum/id6737863130">Pergamum app</a>; <a href="https://apps.apple.com/app/id1660083809">Tabook, by Pergamon Codex</a>.</li>
+<li>Hikma: <a href="https://apps.apple.com/vc/app/hikma-%D0%B8%D1%81%D0%BB%D0%B0%D0%BC%D1%81%D0%BA%D0%B8%D0%B5-%D0%BA%D0%BD%D0%B8%D0%B3%D0%B8/id1539906666">Hikma, Islamic books</a>; <a href="https://apps.apple.com/us/app/id1500153222">The Quran, Alheekmah Library</a>.</li>
+<li>Celsus: search returned no app of that name.</li>
+<li>Bodley: <a href="https://www.infodocket.com/2011/11/04/new-app-bodleian-libraries-treasures-now-available-on-mobile/">Bodleian Libraries Treasures app, 2011</a>.</li>
+<li>Babel: <a href="https://apps.apple.com/app/id6760454895">Babel Reader</a>; <a href="https://apps.apple.com/app/id1180198611">Library of Babel</a>.</li>
+<li>Tlön: search returned no book or reading app of that name.</li>
+<li>Aedificium, Lucien: one combined search returned no app under either name.</li>
+</ol>
+</section>
+</main>
+</body>
+</html>

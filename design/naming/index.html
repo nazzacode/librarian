@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Names and marks</title>
+<!-- Fonts load from Google Fonts as the app does; offline the page falls back to Georgia. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --page:#fcfaf5; --ink:#2a2722; --ink2:#6f675a; --ink3:#9a9183; --rule:rgba(42,39,34,.12);
+  --body:"EB Garamond",Garamond,Georgia,serif; --display:"Cormorant Garamond","EB Garamond",Garamond,Georgia,serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--page:#1d1a16; --ink:#ebe5d9; --ink2:#a89f90; --ink3:#7d7568; --rule:rgba(235,229,217,.14)}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:18px/26px var(--body)}
+main{max-width:1040px;margin:0 auto;padding:72px 32px 120px}
+p{max-width:620px;margin:0 0 12px}
+a{color:inherit;text-decoration-color:var(--rule);text-underline-offset:3px}
+.label{font-size:15px;color:var(--ink2);font-variant:small-caps;letter-spacing:.06em}
+h1{font:400 64px/1 var(--display);margin:8px 0 24px;letter-spacing:-.01em}
+.lede{color:var(--ink2)}
+section{margin-top:96px}
+.head{display:flex;align-items:baseline;gap:20px;flex-wrap:wrap}
+.head .n{font-size:15px;color:var(--ink3);font-variant:small-caps;letter-spacing:.06em}
+h2{font:400 56px/1 var(--display);margin:0}
+.why{color:var(--ink2);margin-top:12px}
+.mark{margin-top:40px}
+.mark figcaption{font-size:15px;color:var(--ink2);margin-bottom:12px}
+.mark figcaption b{font-weight:500;color:var(--ink)}
+figure{margin:0}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.sw{background:#fff;color:#14171a;padding:32px;display:flex;align-items:center;gap:40px;flex-wrap:wrap;border:1px solid var(--rule)}
+.sw.dark{background:#17150f;color:#ebe8e5;border-color:transparent}
+.sw.dark img{filter:invert(1)}
+.sw.dark img.col{filter:none}
+.lock{display:flex;align-items:center;font-family:var(--body);white-space:nowrap}
+.lock img{display:block;flex:none}
+.l120{gap:24px;font:400 56px/1 var(--display)}
+.l32{gap:10px;font-size:26px}
+.l16{gap:7px;font-size:16px}
+.small{display:flex;flex-direction:column;gap:22px}
+.rejected{margin-top:40px;color:var(--ink2);font-size:16px}
+.rejected .row{display:flex;gap:24px;align-items:center;margin-top:12px;flex-wrap:wrap}
+.rejected img{background:#fff;padding:6px}
+table{border-collapse:collapse;width:100%;font-size:16px;line-height:22px;margin-top:24px}
+th{font-weight:500;color:var(--ink2);text-align:left;border-bottom:1px solid var(--rule);padding:10px 12px 10px 0;vertical-align:bottom}
+td{padding:12px 12px 12px 0;vertical-align:top;color:var(--ink2)}
+td.name{font:400 26px/26px var(--display);color:var(--ink);white-space:nowrap}
+td.wm{white-space:nowrap;color:var(--ink);font-size:16px}
+tr.group td{padding-top:32px;font-variant:small-caps;letter-spacing:.06em;font-size:15px;color:var(--ink3)}
+.pick{color:var(--ink)}
+h3{font:400 34px/1.1 var(--display);margin:0 0 8px}
+ol.src{font-size:15px;line-height:22px;color:var(--ink2);padding-left:20px;max-width:760px}
+@media (max-width:760px){.pair{grid-template-columns:1fr} h1{font-size:44px} h2{font-size:42px} .l120{font-size:40px} table{display:block;overflow-x:auto}}
+</style>
+</head>
+<body>
+<main>
+<div class="label">Naming, round three · 23 December 2026</div>
+<h1>Alexandria</h1>
+<p class="lede">The name as you leaned: Alexandria, with an old-world mark. Nothing is settled. These follow the two books you pointed to. Slate Star Codex has a small open codex with a star and a spiral on one page and writing on the other; Astral Codex Ten has the same book with gold covers on a field of stars. The marks below are new drawings on that idea, not copies.</p>
+<p class="lede">One thing to know before choosing: a book with pictures on its pages cannot survive at 16 pixels, and theirs does not either. So the choice is really two marks, a detailed one for the header and Home, and a plain one for the browser tab. Each is shown at 120, 32 and 16 pixels on white and on dark.</p>
+<p class="lede">Earlier rounds: <a href="round-2.html">round two</a> (lost libraries, the book as a door), <a href="round-1.html">round one</a> (Librarian, Stacks, Carrel).</p>
+<section>
+<figure class="mark"><figcaption><b>Codex with spiral, ink and gold.</b> Closest to the Astral Codex Ten book: gold covers behind white pages, a spiral, an initial and lines of writing. Beautiful at 120px, good at 32px. At 16px only a gold-edged book is left. My pick for the large mark. <span style="color:var(--ink3)">alexandria-6-codex-spiral-gold.png</span></figcaption>
+<div class="pair">
+<div class="sw">
+<div class="lock l120"><img class="col" src="alexandria-6-codex-spiral-gold.png" width="120" height="120" alt="">Alexandria</div>
+<div class="small"><div class="lock l32"><img class="col" src="alexandria-6-codex-spiral-gold.png" width="32" height="32" alt="">Alexandria</div>
+<div class="lock l16"><img class="col" src="alexandria-6-codex-spiral-gold.png" width="16" height="16" alt="">Alexandria</div></div>
+</div>
+<div class="sw dark">
+<div class="lock l120"><img class="col" src="alexandria-6-codex-spiral-gold.png" width="120" height="120" alt="">Alexandria</div>
+<div class="small"><div class="lock l32"><img class="col" src="alexandria-6-codex-spiral-gold.png" width="32" height="32" alt="">Alexandria</div>
+<div class="lock l16"><img class="col" src="alexandria-6-codex-spiral-gold.png" width="16" height="16" alt="">Alexandria</div></div>
+</div>
+</div></figure>
+<figure class="mark"><figcaption><b>Codex with spiral, ink only.</b> The same book in one ink, which suits the present page better. Same limit at 16px. <span style="color:var(--ink3)">alexandria-1-codex-spiral.png</span></figcaption>
+<div class="pair">
+<div class="sw">
+<div class="lock l120"><img src="alexandria-1-codex-spiral.png" width="120" height="120" alt="">Alexandria</div>
+<div class="small"><div class="lock l32"><img src="alexandria-1-codex-spiral.png" width="32" height="32" alt="">Alexandria</div>
+<div class="lock l16"><img src="alexandria-1-codex-spiral.png" width="16" height="16" alt="">Alexandria</div></div>
+</div>
+<div class="sw dark">
+<div class="lock l120"><img src="alexandria-1-codex-spiral.png" width="120" height="120" alt="">Alexandria</div>
+<div class="small"><div class="lock l32"><img src="alexandria-1-codex-spiral.png" width="32" height="32" alt="">Alexandria</div>
+<div class="lock l16"><img src="alexandria-1-codex-spiral.png" width="16" height="16" alt="">Alexandria</div></div>
+</div>
+</div></figure>
+<figure class="mark"><figcaption><b>Codex with the Pharos, ink and gold.</b> The lighthouse of Alexandria on the left page with a gold flame. Says Alexandria outright. The tower is fine at 32px and gone at 16px. <span style="color:var(--ink3)">alexandria-7-codex-pharos-gold.png</span></figcaption>
+<div class="pair">
+<div class="sw">
+<div class="lock l120"><img class="col" src="alexandria-7-codex-pharos-gold.png" width="120" height="120" alt="">Alexandria</div>
+<div class="small"><div class="lock l32"><img class="col" src="alexandria-7-codex-pharos-gold.png" width="32" height="32" alt="">Alexandria</div>
+<div class="lock l16"><img class="col" src="alexandria-7-codex-pharos-gold.png" width="16" height="16" alt="">Alexandria</div></div>
+</div>
+<div class="sw dark">
+<div class="lock l120"><img class="col" src="alexandria-7-codex-pharos-gold.png" width="120" height="120" alt="">Alexandria</div>
+<div class="small"><div class="lock l32"><img class="col" src="alexandria-7-codex-pharos-gold.png" width="32" height="32" alt="">Alexandria</div>
+<div class="lock l16"><img class="col" src="alexandria-7-codex-pharos-gold.png" width="16" height="16" alt="">Alexandria</div></div>
+</div>
+</div></figure>
+<figure class="mark"><figcaption><b>Codex with the Pharos, ink only.</b> One ink. The rays help it read as a lighthouse. <span style="color:var(--ink3)">alexandria-2-codex-pharos.png</span></figcaption>
+<div class="pair">
+<div class="sw">
+<div class="lock l120"><img src="alexandria-2-codex-pharos.png" width="120" height="120" alt="">Alexandria</div>
+<div class="small"><div class="lock l32"><img src="alexandria-2-codex-pharos.png" width="32" height="32" alt="">Alexandria</div>
+<div class="lock l16"><img src="alexandria-2-codex-pharos.png" width="16" height="16" alt="">Alexandria</div></div>
+</div>
+<div class="sw dark">
+<div class="lock l120"><img src="alexandria-2-codex-pharos.png" width="120" height="120" alt="">Alexandria</div>
+<div class="small"><div class="lock l32"><img src="alexandria-2-codex-pharos.png" width="32" height="32" alt="">Alexandria</div>
+<div class="lock l16"><img src="alexandria-2-codex-pharos.png" width="16" height="16" alt="">Alexandria</div></div>
+</div>
+</div></figure>
+<figure class="mark"><figcaption><b>Temple of spines.</b> A temple front whose columns are books. The one that holds best at 16px, and the most plainly a library. My pick for the small mark if you want a different one at favicon size. <span style="color:var(--ink3)">alexandria-3-temple-spines.png</span></figcaption>
+<div class="pair">
+<div class="sw">
+<div class="lock l120"><img src="alexandria-3-temple-spines.png" width="120" height="120" alt="">Alexandria</div>
+<div class="small"><div class="lock l32"><img src="alexandria-3-temple-spines.png" width="32" height="32" alt="">Alexandria</div>
+<div class="lock l16"><img src="alexandria-3-temple-spines.png" width="16" height="16" alt="">Alexandria</div></div>
+</div>
+<div class="sw dark">
+<div class="lock l120"><img src="alexandria-3-temple-spines.png" width="120" height="120" alt="">Alexandria</div>
+<div class="small"><div class="lock l32"><img src="alexandria-3-temple-spines.png" width="32" height="32" alt="">Alexandria</div>
+<div class="lock l16"><img src="alexandria-3-temple-spines.png" width="16" height="16" alt="">Alexandria</div></div>
+</div>
+</div></figure>
+<figure class="mark"><figcaption><b>The Pharos alone.</b> Just the lighthouse. Strong silhouette, but without a book it could be a harbour app. <span style="color:var(--ink3)">alexandria-4-pharos.png</span></figcaption>
+<div class="pair">
+<div class="sw">
+<div class="lock l120"><img src="alexandria-4-pharos.png" width="120" height="120" alt="">Alexandria</div>
+<div class="small"><div class="lock l32"><img src="alexandria-4-pharos.png" width="32" height="32" alt="">Alexandria</div>
+<div class="lock l16"><img src="alexandria-4-pharos.png" width="16" height="16" alt="">Alexandria</div></div>
+</div>
+<div class="sw dark">
+<div class="lock l120"><img src="alexandria-4-pharos.png" width="120" height="120" alt="">Alexandria</div>
+<div class="small"><div class="lock l32"><img src="alexandria-4-pharos.png" width="32" height="32" alt="">Alexandria</div>
+<div class="lock l16"><img src="alexandria-4-pharos.png" width="16" height="16" alt="">Alexandria</div></div>
+</div>
+</div></figure>
+<figure class="mark"><figcaption><b>Papyrus scroll.</b> What the library actually held. Good at 32px; at 16px it is two posts and a dot. <span style="color:var(--ink3)">alexandria-5-scroll.png</span></figcaption>
+<div class="pair">
+<div class="sw">
+<div class="lock l120"><img src="alexandria-5-scroll.png" width="120" height="120" alt="">Alexandria</div>
+<div class="small"><div class="lock l32"><img src="alexandria-5-scroll.png" width="32" height="32" alt="">Alexandria</div>
+<div class="lock l16"><img src="alexandria-5-scroll.png" width="16" height="16" alt="">Alexandria</div></div>
+</div>
+<div class="sw dark">
+<div class="lock l120"><img src="alexandria-5-scroll.png" width="120" height="120" alt="">Alexandria</div>
+<div class="small"><div class="lock l32"><img src="alexandria-5-scroll.png" width="32" height="32" alt="">Alexandria</div>
+<div class="lock l16"><img src="alexandria-5-scroll.png" width="16" height="16" alt="">Alexandria</div></div>
+</div>
+</div></figure>
+</section>
+<section><h3>Generated and rejected</h3><div class="rejected"><div class="row"><img src="alexandria-8-codex-star-frond.png" width="48" height="48" alt=""><img src="alexandria-8-codex-star-frond.png" width="16" height="16" alt=""><span>Codex with star and frond: the frond is mush at 32px</span></div><div class="row"><img src="alexandria-9-scroll-gold.png" width="48" height="48" alt=""><img src="alexandria-9-scroll-gold.png" width="16" height="16" alt=""><span>Gold scroll: reads as a flag on a pole</span></div></div></section>
+<section>
+<h3>What I would do</h3>
+<p>Codex with spiral in ink and gold as the mark, shown large on Home and at about 28 pixels in the header. For the browser tab, the temple of spines, or the doorway book from round two, which was made for that size.</p>
+<p class="lede">Gold would be the first colour in the chrome, which the design rules so far forbid. Used once, on the mark only, I think it earns its place; the ink-only version is there if you disagree.</p>
+</section>
+<section>
+<h3>Nineveh, since you asked</h3>
+<p class="lede">Your memory is right. In the Bible it is the wicked city Jonah is sent to warn, and Nahum calls it the city of blood. In history it was the capital of Assyria, an empire known for deportations and for reliefs of flayed captives. Its library was King Ashurbanipal's; when the city was sacked in 612 BC the fire baked the clay tablets hard, which is why some 30,000 survive, the Epic of Gilgamesh among them. A fine library inside an ugly story. Alexandria is the reference people will get.</p>
+</section>
+</main>
+</body>
+</html>

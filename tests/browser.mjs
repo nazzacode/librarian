@@ -4,7 +4,7 @@
 import { spawn, spawnSync } from 'node:child_process';
 import { createServer } from 'node:net';
 import { createServer as web } from 'node:http';
-import { mkdirSync, mkdtempSync, rmSync, writeFileSync, readFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, rmSync, utimesSync, writeFileSync, readFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -20,7 +20,7 @@ const port = () => new Promise(ok => { const s = createServer().listen(0, '127.0
 async function serve(dir, o = {}) {
   const p = o.port || await port(), env = { ...process.env, LIBRARY_DEMO_DATA: join(TMP, dir), LIBRARIAN_CLAUDE: o.claude || join(TMP, 'claude'), LIBRARIAN_OPENLIBRARY: `http://127.0.0.1:${shop.address().port}`, no_proxy: '127.0.0.1,localhost', https_proxy: o.proxy || 'http://127.0.0.1:9', http_proxy: o.proxy || 'http://127.0.0.1:9' };
   for (const k of ['LIBRARIAN_LIVE', 'LIBRARIAN_UPLOAD', 'LIBRARIAN_PROVIDER', 'LIBRARIAN_FETCH_CMD', 'NO_PROXY', 'HTTPS_PROXY', 'HTTP_PROXY']) delete env[k];
-  const kid = spawn('python3', ['app/server.py', '--demo', String(p)], { cwd: ROOT, env, stdio: 'ignore' }); kids.push(kid);
+  const kid = spawn('python3', ['app/server.py', '--demo', ...(o.flags || []), String(p)], { cwd: ROOT, env, stdio: 'ignore' }); kids.push(kid);
   const url = `http://127.0.0.1:${p}/`; await until(async () => (await fetch(url + 'api/health')).ok, 'the server', 15000);
   return { url, port: p, stop: () => new Promise(r => { kid.on('exit', r); kid.kill() }), post: (path, body) => fetch(url + path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }).then(r => r.json()), get: path => fetch(url + path).then(r => r.json()) };
 }
@@ -205,9 +205,25 @@ const tests = {
     await p.click('#peek .lookup'); await until(() => p.js("document.querySelectorAll('#peek .nrow').length > 2"), 'the books near it'); assert.deepEqual(p.asked.filter(u => !u.startsWith(sv.url)), []); await p.reload(); await until(() => p.js("document.querySelectorAll('#peek .nrow').length > 2"), 'kept: shown at once'); await sv.stop(); return p;
   },
   async 'experiments are off until asked for; one search box'() {
-    const p = await open(site.url), menu = async t => { await p.key('Escape'); await p.click('.ctl button', 0, t); return p.text('#menu') }; assert.ok(!/Graph/.test(await menu('View Carousel'))); await p.key('4'); assert.equal(await p.js('S.view'), 'shelves');
-    await p.click('#typeBtn'); assert.ok(!/Titles in/.test(await p.text('#menu'))); await p.click('#menu button', 0, 'Experiments'); assert.match(await p.text('#menu'), /Titles in/); await p.click('#main'); assert.match(await menu('View Carousel'), /Graph/);
+    const p = await open(site.url), menu = async t => { await p.key('Escape'); await p.click('.ctl button', 0, t); return p.text('#menu') }; assert.ok(!/Graph/.test(await p.text('.vsw'))); await p.key('5'); assert.equal(await p.js('S.view'), 'shelves');
+    await p.click('#typeBtn'); assert.ok(!/Titles in/.test(await p.text('#menu'))); await p.click('#menu button', 0, 'Experiments'); assert.match(await p.text('#menu'), /Titles in/); await p.click('#main'); assert.match(await p.text('.vsw'), /Graph/);
     await p.js('go({ sec: "find" })'); assert.equal(await p.js("document.querySelectorAll('input[type=text],textarea').length"), 1); return p;
+  },
+  async 'the views stand there by name, with the controls hidden too; on a phone in one menu'() {
+    const p = await open(site.url), on = () => p.text('.vsw [aria-pressed="true"]'); assert.equal(await p.text('.vsw button'), 'Carousel\nShelves\nGrid\nTable'); assert.equal(await on(), 'Carousel');
+    for (const [k, name] of [['2', 'Shelves'], ['3', 'Grid'], ['4', 'Table'], ['1', 'Carousel']]) { await p.key(k); assert.equal(await on(), name) }
+    await p.click('.vsw button', 0, 'Table'); assert.equal(await p.js('S.view'), 'table'); await p.click('.ctl button', 0, 'Columns'); assert.match(await p.text('#menu'), /Author/); await p.key('Escape');
+    await p.click('.ctltog'); assert.equal(await p.text('.vsw button'), 'Carousel\nShelves\nGrid\nTable'); assert.ok(!/Sort/.test(await p.text('.ctl')));
+    await p.js("go({ view: 'grid' })"); assert.ok(await p.js('document.documentElement.scrollWidth <= document.documentElement.clientWidth'), 'no sideways scroll');
+    const q = await open(site.url, { w: 390, h: 844, phone: true }); assert.equal(await q.js("!!document.querySelector('.vsw')"), false); await q.click('.ctl button', 0, 'View Carousel'); await q.has('#menu', 'Table'); await q.close(); return p;
+  },
+  async 'the dark page is soft; pure black is a setting that stays'() {
+    const p = await open(site.url), bg = async () => (await p.js('getComputedStyle(document.body).backgroundColor')).match(/\d+/g).map(Number); await p.click('#typeBtn'); assert.ok(!/Pure black/.test(await p.text('#menu'))); await p.click('#menu button', 0, 'Dark');
+    let c = await bg(); assert.ok(Math.min(...c) >= 24 && Math.max(...c) <= 48, c.join()); await p.click('#menu button', 0, 'Pure black'); assert.deepEqual(await bg(), [0, 0, 0]); await p.reload(); assert.deepEqual(await bg(), [0, 0, 0]); return p;
+  },
+  async '--dev: a saved file is on the screen at once'() {
+    const sv = await serve('dev', { flags: ['--dev'] }), p = await open(sv.url), f = join(ROOT, 'app/app.css'); await sleep(1700); await p.js('window.old = true'); const t = Date.now(); utimesSync(f, new Date(), new Date());
+    await until(() => p.js('window.old === undefined && document.readyState === "complete"'), 'the page to load again', 3000); assert.ok(Date.now() - t < 2500); await sv.stop(); return p;
   },
 };
 /* a small epub with enough text in it to be taken for a book */

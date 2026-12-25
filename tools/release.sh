@@ -14,6 +14,11 @@ if [ "${1:-}" = --to ]; then v=$2; else
   git rev-parse -q --verify "refs/tags/v$v" >/dev/null || git tag -a "v$v" -m "Library $v"
   git push -q origin HEAD "refs/tags/v$v"
 fi
+# your own lists (data/, never in git): put there once, if the server has none
+mine=$(dirname "$(git rev-parse --path-format=absolute --git-common-dir)")/data
+for f in local.json tags.toml; do
+  if [ -f "$mine/$f" ]; then ssh "$host" "mkdir -p ~/library/data; [ -e ~/library/data/$f ] || cat > ~/library/data/$f" < "$mine/$f"; fi
+done
 ssh "$host" "set -e
   [ -d ~/library/.git ] || git clone -q https://github.com/nazzacode/librarian.git ~/library
   cd ~/library && git fetch -q --tags origin && git checkout -q 'v$v'

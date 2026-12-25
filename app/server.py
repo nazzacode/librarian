@@ -26,8 +26,30 @@ def demo():
         os.environ.pop(k, None)
 
 
+DEV = "--dev" in sys.argv
 if __name__ == "__main__" and "--demo" in sys.argv:
     demo()
+if __name__ == "__main__" and DEV:                       # for working on it: reads and sends nothing by itself, starts again when a .py is saved
+    os.environ["LIBRARY_SYNC_MIN"] = "0"
+    for k in ("LIBRARIAN_LIVE", "LIBRARIAN_UPLOAD"):
+        os.environ.pop(k, None)
+
+
+def again_when_saved():
+    stamp = lambda: max(f.stat().st_mtime for f in APP.glob("*.py"))
+    was = stamp()
+    while True:
+        time.sleep(.5)
+        if stamp() == was:
+            continue
+        was = stamp()
+        try:
+            for f in APP.glob("*.py"):
+                compile(f.read_text(), str(f), "exec")
+        except SyntaxError as e:
+            print(f"{e}: still running what was there", flush=True)
+            continue
+        os.execv(sys.executable, [sys.executable, *sys.argv])
 import catalogue  # noqa: E402
 import changes  # noqa: E402
 import images  # noqa: E402
@@ -233,8 +255,8 @@ def get_book(item):
 
 ROUTES = {
     ("GET", "/api/health"): lambda q, b: {"ok": True, "mode": "live" if LIVE else "dry-run", "upload": "live" if upload.live() else "off", "provider": providers.active().name, "inbox": str(wanted.INBOX).replace(str(pathlib.Path.home()), "~", 1),
-                                             "demo": paths.DEMO, "librarian": librarian(), "library": int(sync.BUILT.stat().st_mtime) if sync.BUILT.exists() else 0, "synced": int(sync.state().get("since", 0)), "version": VERSION,
-                                             "build": int(max((APP / f).stat().st_mtime for f in ("index.html", "app.css", "app.js", "box.js", "search.js", "window.js", "pick.js", "edits.js", "address.js")))},
+                                             "demo": paths.DEMO, "dev": DEV, "librarian": librarian(), "library": int(sync.BUILT.stat().st_mtime) if sync.BUILT.exists() else 0, "synced": int(sync.state().get("since", 0)), "version": VERSION,
+                                             "build": round(max((APP / f).stat().st_mtime for f in ("index.html", "app.css", "app.js", "box.js", "search.js", "window.js", "pick.js", "edits.js", "address.js")), 2)},
     ("GET", "/api/catalogue"): lambda q, b: providers.active().search(q.get("q", [""])[0]),
     ("GET", "/api/outbox"): lambda q, b: [json.loads(l) for l in OUTBOX.read_text().splitlines()][-50:] if OUTBOX.exists() else [],
     ("POST", "/api/write"): lambda q, b: write(b),
@@ -399,7 +421,7 @@ class Handler(BaseHTTPRequestHandler):
 
 
 if __name__ == "__main__":
-    port = next((int(a) for a in sys.argv[1:] if a.isdigit()), 8824 if paths.DEMO else 8823)
+    port = next((int(a) for a in sys.argv[1:] if a.isdigit()), 8831 if DEV else 8824 if paths.DEMO else 8823)
     if paths.OWN and not paths.BUILT.exists() and not TOKEN.exists():
         print(f"No library yet. Put your Readwise access token (https://readwise.io/access_token) in {TOKEN} and start again, or try: python3 app/server.py --demo", flush=True)
     print(f"Librarian on http://127.0.0.1:{port} · {'sample library' if paths.DEMO else 'writes: ' + ('LIVE' if LIVE else 'dry run')} · books from: {providers.active().name}", flush=True)
@@ -409,4 +431,6 @@ if __name__ == "__main__":
         changes.start(send)
     threading.Thread(target=catalogue.start, daemon=True).start()
     threading.Thread(target=sync.loop, args=(lambda: images.MAGICK and images.warm(list(pictures().values())),), daemon=True).start()
+    if DEV:
+        threading.Thread(target=again_when_saved, daemon=True).start()
     ThreadingHTTPServer(("127.0.0.1", port), Handler).serve_forever()

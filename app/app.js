@@ -714,6 +714,7 @@ function showMenu(e) {
   if (S.view === 'grid') return menuOf(e, '', [...[['t', 'Title'], ['a', 'Author'], ['year', 'Year']].map(under), sw('Quote', 'quote'), ...(S.exp ? [sw('Titles on articles', 'gt')] : []), ...progress]);
   menuOf(e, '', [sw('Quote', 'fq'), sw('Subjects', 'ft'), ...(S.exp ? [sw('Blurb', 'fb'), sw('Highlights', 'fh'), sw('Title above', 'tabove'), sw('Titles on articles', 'gt')] : []), ...progress]);
 }
+const VKEY = { shelves: '1', stack: '2', grid: '3', table: '4', map: '5' };   // in the order they are named
 const VICON = {
   shelves: '<svg viewBox="0 0 16 16"><rect x="5.500" y="3" width="5" height="10" rx="1"/><path d="M3 4.500v7M13 4.500v7M1 6v4M15 6v4"/></svg>',
   stack: '<svg viewBox="0 0 16 16"><path d="M2 4h12M2 8h12M2 12h12"/><path d="M4 2v2M7 2v2M5 6v2M9 6v2M11 6v2M4 10v2M8 10v2"/></svg>',
@@ -733,17 +734,18 @@ function controls() {
   const sortBtn = ctl('Sort', std ? '' : `${SORTS[S.sort][0]} ${S.dir < 0 ? '↑' : '↓'}`, e => menuOf(e, '', [{ head: own ? 'This shelf only' : 'Every shelf' }, ...Object.entries(SORTS).filter(([k]) => k !== 'rel' || S.q).map(([k, [name]]) => ({ label: name, on: S.sort === k, right: S.sort === k && S.dir < 0 ? 'reversed' : '', do: () => go({ sort: k, dir: S.sort === k ? -S.dir : 1 }) })), '-',
     ...(S.q ? [] : [{ label: 'Only this shelf', on: own, do: () => { if (own) delete S.sorts[sortKey()]; else S.sorts[sortKey()] = [S.sort, S.dir]; store.set('sorts', S.sorts); sortFor(); render() } }])]));
   const groupBtn = ctl('Group', S.group !== 'none' && GROUPS[S.group] ? GROUPS[S.group][0] : '', e => menuOf(e, '', Object.entries(GROUPS).map(([k, [name]]) => ({ label: name, on: S.group === k, do: () => go({ group: k }) }))));
-  const show = el('button', { className: 'quiet' }, 'Show'); show.onclick = showMenu;
+  const show = el('button', { className: 'quiet', title: S.view === 'table' ? 'Which columns' : 'What is shown with the books' }, S.view === 'table' ? 'Columns' : 'Show'); show.onclick = showMenu;
   const STAT = { '': 'Everything', unread: 'Unread', reading: 'Started', finished: 'Finished' };
   const filterBtn = ctl('Filter', [S.kind && KIND[S.kind], S.stat && STAT[S.stat]].filter(Boolean).join(', '), e => menuOf(e, '', [
     { label: 'All kinds', on: !S.kind, do: () => go({ kind: '' }) }, ...Object.keys(KIND).filter(k => LIB.docs.some(d => d.kind === k)).map(k => ({ label: KIND[k], on: S.kind === k, do: () => go({ kind: k }) })), '-',
     ...Object.entries(STAT).map(([k, name]) => ({ label: name, on: S.stat === k, do: () => go({ stat: k }) }))]));
   const VIEWS = { shelves: 'Carousel', stack: 'Shelves', grid: 'Grid', table: 'Table', ...(S.exp && { map: 'Graph' }) };
-  const viewBtn = ctl('View', VIEWS[S.view], e => menuOf(e, '', Object.entries(VIEWS).map(([v, name]) => ({ label: name, icon: VICON[v], on: S.view === v, do: () => go({ view: v }) }))));
+  const names = Object.entries(VIEWS), views = el('div', { className: 'vsw', role: 'group', 'aria-label': 'View' }, names.map(([v, name], i) => { const b = el('button', { className: 'quiet', 'aria-pressed': String(S.view === v), title: `${name} · ${VKEY[v]}` }, name); b.onclick = () => go({ view: v }); return b }));
+  const viewBtn = innerWidth > 900 ? views : ctl('View', VIEWS[S.view], e => menuOf(e, '', Object.entries(VIEWS).map(([v, name]) => ({ label: name, icon: VICON[v], on: S.view === v, do: () => go({ view: v }) }))));
   const BR = { l: '<svg viewBox="0 0 8 22" aria-hidden="true"><path d="M6 4 2 11l4 7"/></svg>', r: '<svg viewBox="0 0 8 22" aria-hidden="true"><path d="M2 4l4 7-4 7"/></svg>' };
   const tog = side => { const b = el('button', { className: 'quiet ctltog', 'aria-expanded': String(S.ctl), 'aria-label': S.ctl ? 'Hide the controls' : 'Show the controls', innerHTML: BR[side] });
     b.onclick = () => { S.ctl = !S.ctl; store.set('ctl', S.ctl); controls.opening = S.ctl; head(current(), isHome()); controls.opening = false }; return b };
-  return el('div', { className: 'ctl' + (controls.opening ? ' opening' : '') + (S.ctl ? '' : ' shut') }, tog('l'), S.ctl && [viewBtn, filterBtn, (S.view === 'grid' || S.view === 'table') && groupBtn, S.view !== 'map' && sortBtn, S.view !== 'map' && show, S.view !== 'map' && slider()], S.ctl && tog('r'));
+  return el('div', { className: 'ctl' + (controls.opening ? ' opening' : '') + (S.ctl ? '' : ' shut') }, viewBtn, tog('l'), S.ctl && [filterBtn, (S.view === 'grid' || S.view === 'table') && groupBtn, S.view !== 'map' && sortBtn, S.view !== 'map' && show, S.view !== 'map' && slider()], S.ctl && tog('r'));
 }
 function head(list, home) {
   const crumb = !S.q && S.sec !== 'all' && el('button', { className: 'crumb' }, 'Library', el('i', {}, '/')); if (crumb) crumb.onclick = () => go({ sec: 'all', tagf: null, view: 'shelves' });
@@ -1041,6 +1043,7 @@ $('#mic').onclick = () => {
 };
 const SUN = '<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3.500"/><path d="M10 2.500v2M10 15.500v2M2.500 10h2M15.500 10h2M4.700 4.700l1.400 1.400M13.900 13.900l1.400 1.400M4.700 15.300l1.400-1.400M13.900 6.100l1.400-1.400"/></svg>', MOON = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16 11.500A6.500 6.500 0 0 1 8.500 4a6.500 6.500 0 1 0 7.500 7.500z"/></svg>';
 const paper = p => { document.documentElement.dataset.labpaper = p; store.set('paper', p) };   // tone: 'warm' (cream by day, deep brown by night) or 'white' (neutral)
+const black = on => { document.documentElement.toggleAttribute('data-black', on); store.set('black', on) };   // the dark page: a soft dark, or pure black
 const AUTO = '<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="6.500"/><path d="M10 3.500a6.500 6.500 0 0 1 0 13z" fill="currentColor" stroke="none"/></svg>';
 const mode = () => store.get('theme2', null) || 'system';
 const dark = () => (mode() === 'system' ? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : mode()) === 'dark';
@@ -1058,7 +1061,7 @@ function face(name) {
 const settings = e => {
   const on = (label, is, fn, keep) => ({ label, on: is, keep, do: () => { fn(); if (keep) settings({}) } }), tone = store.get('paper', 'warm');
   menuOf(e, '', [on('Light', mode() === 'light', () => setTheme('light'), true), on('Dark', mode() === 'dark', () => setTheme('dark'), true), on('As the system', mode() === 'system', () => setTheme('system'), true), '-',
-    on('Warm paper', tone === 'warm', () => paper(tone === 'warm' ? 'white' : 'warm'), true), on('Look up other books by itself', S.auto, () => { S.auto = !S.auto; store.set('auto', S.auto) }, true), on('Experiments', S.exp, () => { S.exp = !S.exp; store.set('exp', S.exp); render() }, true),
+    on('Warm paper', tone === 'warm', () => paper(tone === 'warm' ? 'white' : 'warm'), true), ...(dark() ? [on('Pure black', !!store.get('black', false), () => black(!store.get('black', false)), true)] : []), on('Look up other books by itself', S.auto, () => { S.auto = !S.auto; store.set('auto', S.auto) }, true), on('Experiments', S.exp, () => { S.exp = !S.exp; store.set('exp', S.exp); render() }, true),
     ...(S.exp ? ['-', { label: 'Titles in', do: () => faceMenu() }, { label: 'More to try', do: () => labMenu() }] : []),
     ...(S.server && !clerk() ? ['-', { head: 'The librarian is off' }, { label: 'How to turn it on', do: () => window.open('https://github.com/nazzacode/librarian#your-own-library', '_blank', 'noopener') }] : [])]);
 };
@@ -1112,7 +1115,7 @@ addEventListener('keydown', e => {
   if (typing || Box.open || e.metaKey || e.ctrlKey || e.altKey) return;
   if ((e.key === 'Enter' || e.key === ' ') && document.activeElement === document.body && !S.peek && !S.fresh && !special() && $('#content .stage') && flow.open) { e.preventDefault(); return flow.open() }
   if (e.key === '/') { e.preventDefault(); boxOpen() }
-  if (e.key === '1') go({ view: 'shelves' }); if (e.key === '2') go({ view: 'grid' }); if (e.key === '3') go({ view: 'table' }); if (e.key === '4' && S.exp) go({ view: 'map' }); if (e.key === '5') go({ view: 'stack' });
+  const view = Object.keys(VKEY).find(v => VKEY[v] === e.key); if (view && (view !== 'map' || S.exp)) go({ view });
   if (e.key === 'f') { e.preventDefault(); go({ sec: 'find', q: '', tagf: null, peek: null }) }
   if (e.key === '[') railToggle();
   if (e.key === '=' || e.key === '+') zoomStep(1); if (e.key === '-') zoomStep(-1);
@@ -1155,6 +1158,9 @@ async function check(back) {
   } catch {} finally { checking = false }
 }
 setInterval(check, 10000);
+/* python3 app/server.py --dev: a saved file is on the screen within a second */
+const dev = async () => { try { const h = await api('/api/health'); if (!h.dev) return; if (h.build !== S.server.build) return again() } catch {} setTimeout(dev, 500) };
+setTimeout(dev, 1500);
 document.addEventListener('visibilitychange', () => { if (!document.hidden) check(true) });
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(() => {});
 const sampleLine = () => put($('#sample'), sample());
@@ -1172,6 +1178,6 @@ function arrive(to, y) {
 }
 let top0 = (history.state || {}).y || 0; try { const p = JSON.parse(sessionStorage.getItem('lib.place')); sessionStorage.removeItem('lib.place'); if (p) { flow.at = p.at; top0 = p.y } } catch {}
 const first = Address.read(location.hash); if (first && location.hash) { Object.assign(S, first); if (!byId[S.peek]) S.peek = null }
-boxStart(); theme(); face(store.get('face', 'Newsreader')); applyLab(); paper(store.get('paper', 'warm')); if (!(first && first.sort)) sortFor();
+boxStart(); theme(); face(store.get('face', 'Newsreader')); applyLab(); paper(store.get('paper', 'warm')); black(!!store.get('black', false)); if (!(first && first.sort)) sortFor();
 Address.start(S, arrive); render(); if (top0) requestAnimationFrame(() => scrollTo({ top: top0, behavior: 'instant' }));
 addEventListener('pagehide', () => { if (history.state) history.replaceState({ ...history.state, y: scrollY }, '') });

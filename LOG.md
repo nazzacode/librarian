@@ -1,6 +1,9 @@
 What shipped, newest first.
 
 ## 2026-12-25
+- The views stand in the toolbar by name, also with the other controls hidden; keys `1` to `4` follow their order. In the table, Show is called Columns
+- The dark page is a softer dark; pure black is under Aa
+- `python3 app/server.py --dev`: a saved file is on the screen within a second
 - Changes last: kept in `data/waiting.json`, shown over the library after a reload or a restart, listed in plain words with Undo
 - Every shelf, view, filter and open book has an address; Back closes a book. Keyboard alone reaches a book from every view and comes back
 - Ticks in the grid as in the table. A fetched book is on the shelves and opens. Get can be stopped, and tells "nobody has it" from "nobody answered"

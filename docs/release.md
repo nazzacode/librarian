@@ -3,7 +3,7 @@ How the author runs it: on a home server, reached only by his own devices over T
 ## Use it
 Open the server's address (Tailscale gives it one with https, which installing needs).
 - **iPhone**: Tailscale on → open in Safari → Share → Add to Home Screen
-- **Laptop or desktop**: open it; Chrome, Edge or Vivaldi also offer Install in the address bar
+- **Laptop or desktop**: open it and bookmark it; Chrome, Edge or Vivaldi also offer Install in the address bar
 - Without a connection it still opens, with the books and the covers already seen on that device
 - If you had it on your own machine first: `app/moved.py` answers at the old address, leads to the new one and hands over the settings, once
 - Settings (view, typeface, shelves you made) are kept per device
@@ -17,6 +17,8 @@ Open the server's address (Tailscale gives it one with https, which installing n
 tools/release.sh 0.2.0        # tests, tag, push, move the server to it, restart, health check
 tools/release.sh --to 0.1.0   # go back
 ```
+The first time, your `local.json` and `tags.toml` are copied to the server if it has none. To see a change before releasing it: `python3 app/server.py --dev`.
+
 Server: code in `~/library` (a checkout at a tag), state in `~/library/data`, copied nightly to `~/Documents/.backups/library/<weekday>`. Service: `ssh homeserver journalctl -u library`.
 
 ## Syncing with Reader

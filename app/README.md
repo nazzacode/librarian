@@ -3,7 +3,8 @@ How the app is put together, for whoever changes it.
 ## Run
 ```bash
 python3 app/server.py --demo     # the sample library → :8824, its state in data/demo
-LIBRARY_SYNC_MIN=0 python3 app/server.py 8831   # your own, not syncing; writes = dry run
+python3 app/server.py --dev      # your own books → :8831, to work on it: a saved file is on the screen within a second; nothing is sent, nothing re-read
+python3 app/server.py --dev --demo   # the same with the sample library
 python3 app/build_data.py        # rebuild app/data/library.js from data/library.json
 python3 tools/fetch_library.py   # re-read Readwise (read-only) → data/library.json
 ```
@@ -44,7 +45,7 @@ node tests/browser.mjs                      # the app in headless Chrome, by key
 Fetcher: `LIBRARIAN_FETCH_CMD="<cmd>"` → free sources first, then `<cmd> search "<q>"` → JSON list of books and `<cmd> get '<the book, as JSON>' --out <dir>` → `{"path": ...}` (full contract: `../docs/backend.md`). `tools/fake_fetcher.py` = stand-in with invented results. Without it: the four free sources (public domain only; the rest → `wish`, with links to buy or borrow).
 
 ## Keys
-`/` or `Ctrl K` the box: your shelves as you type, then books you do not have, then the librarian; `↑` `↓` `Enter`, `Ctrl Enter` asks the librarian · `1` shelves · `2` grid · `3` table · `4` map · `5` flow · `F` find books · `[` sidebar · `L` librarian · `+` `−` or Ctrl+scroll cover size · `←` `→` turn the flow (Shelves, Flow), else the quote · `↑` `↓` switch shelf on Home · `Esc` close. In Highlights: `←` `→` · `C` cloze · `Space` reveal.
+`/` or `Ctrl K` the box: your shelves as you type, then books you do not have, then the librarian; `↑` `↓` `Enter`, `Ctrl Enter` asks the librarian · `1` carousel · `2` shelves · `3` grid · `4` table · `5` graph (when Experiments is on) · `F` find books · `[` sidebar · `L` librarian · `+` `−` or Ctrl+scroll cover size · `←` `→` turn the flow (Shelves, Flow), else the quote · `↑` `↓` switch shelf on Home · `Esc` close. In Highlights: `←` `→` · `C` cloze · `Space` reveal.
 
 ## Data
 - `tools/enrich.py` → `data/enrich.json` (first-publication year, author birth year; from Claude's memory, 13 hand-corrected 2026-12-23)

@@ -5,7 +5,7 @@
   --ink:#14171a; --on-ink:#fff;
   --paper1:#f4f2ed; --paper2:#eef1f4; --paper3:#f2eff4; --paper4:#eef3ef;
   --shadow:0 1px 2px rgba(20,23,26,.08),0 10px 28px -14px rgba(20,23,26,.3);
-  --ui:"Inter",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
+  --ui:"Hanken Grotesk","Inter",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
   --serif:Newsreader,"Source Serif 4",Georgia,serif;
   --cw:140px; --r:4px; --rail:250px; --top:68px; --ease:cubic-bezier(.2,.7,.2,1);
 }

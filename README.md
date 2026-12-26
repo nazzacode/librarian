@@ -41,7 +41,7 @@ You can add a source of your own: [docs/backend.md](docs/backend.md).
 - Opening a book sends nothing. "Near this, not on your shelves" and an author's other books are looked up at Open Library when you click the line, or by themselves if you say so under Aa
 - To the four sources above: the title and author of a book you ask for
 - To Claude, only when you ask the librarian: your question and a list of your books
-- To Google Fonts: the page loads its typefaces from there
+- To Google Fonts: the page loads its typefaces from there (Hanken Grotesk, by the Norwegian foundry Hanken, and Newsreader)
 
 Everything kept is in `data/` and `app/data/`, which git ignores. The server answers only on this machine unless you say otherwise.
 

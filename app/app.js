@@ -380,7 +380,7 @@ function flow(list, o = {}) {
   const stage = el('div', { className: 'stage', tabIndex: 0, role: 'group', 'aria-label': 'Covers. Left and right to move, Enter to open' });
   /* size: the slider, but never taller than the window allows or so wide that fewer than about seven books show */
   const gap = n <= 10 ? .56 : n <= 22 ? .38 : small ? .3 : .25;   // few books: spread them out
-  const fit = () => { const w = stage.clientWidth || innerWidth; W = small ? Math.round(S.cw * .9) : Math.round(Math.max(80, Math.min(S.cw * 1.75, (innerHeight - 520) / 1.5, w / (w < 600 ? 2 : w < 1100 ? 3.6 : 5.4)))); reach = Math.ceil((w / 2 - W * .86) / (W * gap)) + 2; stage.style.height = W * 1.5 + 30 + 'px'; stage.style.setProperty('--fw', W + 'px') };
+  const fit = () => { const w = stage.clientWidth || innerWidth; W = small ? Math.round(S.cw * .9) : Math.round(Math.max(80, Math.min(S.cw * 2.2, (innerHeight - 440) / 1.5, w / (w < 600 ? 2 : w < 1100 ? 3.6 : 5.4)))); reach = Math.ceil((w / 2 - W * .86) / (W * gap)) + 2; stage.style.height = W * 1.5 + 30 + 'px'; stage.style.setProperty('--fw', W + 'px') };
   fit();
   let cur = Math.min((flow.at || {})[key] ?? (o.start === 0 ? 0 : Math.min(reach - 1, Math.floor((n - 1) / 2))), n - 1), target = cur, raf = 0, shown = -1, over = false, swiped = false;
   /* a cover is made when it comes near and taken away when it is far off: the shelf may hold thousands */
@@ -515,7 +515,7 @@ function map(list) {
     for (const n of N) {   // every book is its title; the one in hand and its neighbours are darker
       const main = n === focus, on = !near || near.has(n), t = n.d.t.replace(/\s*[:(].*/, '');
       c.globalAlpha = on ? (main ? 1 : near ? .9 : .6) : .1;
-      c.font = main ? '500 16px Newsreader, Georgia, serif' : `${Math.max(9, Math.min(13, 11 * Math.sqrt(k / .7)))}px Inter, sans-serif`;
+      c.font = main ? '500 16px Newsreader, Georgia, serif' : `${Math.max(9, Math.min(13, 11 * Math.sqrt(k / .7)))}px "Hanken Grotesk", Inter, sans-serif`;
       c.fillText(t.length > 26 && !main ? t.slice(0, 24) + '…' : t, sx(n), sy(n));
     }
     c.globalAlpha = 1;

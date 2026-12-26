@@ -53,17 +53,19 @@ create trigger if not exists pieces_au after update of title, by, text on pieces
 create virtual table if not exists vocab using fts5vocab(fts, 'row');
 create table if not exists met(key text primary key, at real, piece text);
 """
-_open, busy = threading.local(), threading.Lock()
+_open, busy, opening = threading.local(), threading.Lock(), threading.Lock()
 
 
 def db():
     held = _open.__dict__.setdefault("dbs", {})
     if str(DB) not in held:
         DB.parent.mkdir(parents=True, exist_ok=True)
-        held[str(DB)] = c = sqlite3.connect(DB, timeout=30)
-        c.row_factory = sqlite3.Row
-        c.execute("pragma journal_mode=wal")
-        c.executescript(SCHEMA)
+        with opening:   # several threads at once, on the first day: only one may turn on the log and make the tables
+            c = sqlite3.connect(DB, timeout=30)
+            c.row_factory = sqlite3.Row
+            c.execute("pragma journal_mode=wal")
+            c.executescript(SCHEMA)
+        held[str(DB)] = c
     return held[str(DB)]
 
 

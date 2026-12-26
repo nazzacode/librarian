@@ -1,0 +1,26 @@
+[
+{
+"title": "Lord Jim",
+"author": "Joseph Conrad",
+"ask": "More sea",
+"cover": "/api/cover?k=lord%20jim%7Cconrad"
+},
+{
+"title": "The Sea-Wolf",
+"author": "Jack London",
+"ask": "More sea",
+"cover": "/api/cover?k=sea%20wolf%7Clondon"
+},
+{
+"title": "Kidnapped",
+"author": "Robert Louis Stevenson",
+"ask": "",
+"cover": "/api/cover?k=kidnapped%7Cstevenson"
+},
+{
+"title": "A Room with a View",
+"author": "E. M. Forster",
+"ask": "",
+"cover": "/api/cover?k=room%20with%20a%20view%7Cforster"
+}
+]

@@ -1,0 +1,252 @@
+[
+{
+"id": "onfoot",
+"name": "On foot",
+"note": "For the week in the hills. Short things first.",
+"rev": 0,
+"made": "2026-11-02",
+"items": [
+{
+"key": "e-c8b49d9064b9f6",
+"kind": "essay",
+"title": "Walking Tours",
+"by": "Robert Louis Stevenson",
+"source": "Virginibus Puerisque, 1881",
+"url": "https://en.wikisource.org/wiki/Virginibus_Puerisque_and_Other_Papers/Walking_Tours",
+"date": "1881",
+"note": "Go alone, he says, and I agree with him.",
+"added": "2026-11-02"
+},
+{
+"key": "doc:demo-walden-henry-david-thoreau",
+"doc": "demo-walden-henry-david-thoreau",
+"kind": "book",
+"title": "Walden",
+"by": "Henry David Thoreau",
+"note": "",
+"added": "2026-11-02"
+},
+{
+"key": "p-bdd0b4aa66773b",
+"kind": "picture",
+"title": "Mountain Brook",
+"by": "Albert Bierstadt",
+"source": "Art Institute of Chicago",
+"url": "https://www.artic.edu/artworks/146701",
+"img": "demo:artic-146701",
+"date": "1863",
+"licence": "Public domain",
+"shape": 0.814,
+"note": "",
+"added": "2026-11-02"
+},
+{
+"key": "e-9d0b639322b315",
+"kind": "essay",
+"title": "A Piece of Chalk",
+"by": "G. K. Chesterton",
+"source": "Tremendous Trifles, 1909",
+"url": "https://en.wikisource.org/wiki/Tremendous_Trifles/A_Piece_of_Chalk",
+"date": "1909",
+"note": "He runs out of white and finds he is sitting on it.",
+"added": "2026-11-02"
+},
+{
+"key": "e-d86eb182a4b109",
+"kind": "essay",
+"title": "On Running after One’s Hat",
+"by": "G. K. Chesterton",
+"source": "All Things Considered, 1908",
+"url": "https://en.wikisource.org/wiki/All_Things_Considered/On_Running_after_One%27s_Hat",
+"date": "1908",
+"note": "",
+"added": "2026-11-02"
+},
+{
+"key": "doc:demo-leaves-of-grass-walt-whitman",
+"doc": "demo-leaves-of-grass-walt-whitman",
+"kind": "book",
+"title": "Leaves of Grass",
+"by": "Walt Whitman",
+"note": "Song of the Open Road, out loud.",
+"added": "2026-11-02"
+}
+]
+},
+{
+"id": "thesea",
+"name": "The sea",
+"note": "",
+"rev": 0,
+"made": "2026-11-02",
+"items": [
+{
+"key": "doc:demo-moby-dick-herman-melville",
+"doc": "demo-moby-dick-herman-melville",
+"kind": "book",
+"title": "Moby Dick",
+"by": "Herman Melville",
+"note": "The chapter on whiteness again.",
+"added": "2026-11-02"
+},
+{
+"key": "p-420cdb76654ccb",
+"kind": "picture",
+"title": "Under the Wave off Kanagawa, also known as The Great Wave",
+"by": "Katsushika Hokusai",
+"source": "Art Institute of Chicago",
+"url": "https://www.artic.edu/artworks/24645",
+"img": "demo:artic-24645",
+"date": "1830/33",
+"licence": "Public domain",
+"shape": 1.459,
+"note": "Count the boats: there are three.",
+"added": "2026-11-02"
+},
+{
+"key": "e-3f93606c840117",
+"kind": "essay",
+"title": "Joseph Conrad",
+"by": "Virginia Woolf",
+"source": "The Common Reader, 1925",
+"url": "https://en.wikisource.org/wiki/The_Common_Reader/Joseph_Conrad",
+"date": "1925",
+"note": "Woolf, written the month he died.",
+"added": "2026-11-02"
+},
+{
+"key": "doc:demo-nostromo-joseph-conrad",
+"doc": "demo-nostromo-joseph-conrad",
+"kind": "book",
+"title": "Nostromo",
+"by": "Joseph Conrad",
+"note": "",
+"added": "2026-11-02"
+},
+{
+"key": "p-5ca8384784027e",
+"kind": "picture",
+"title": "Whaling Ships and Small Boats with Whale",
+"by": "Cornelis Ouboter van der Grient",
+"source": "Art Institute of Chicago",
+"url": "https://www.artic.edu/artworks/83773",
+"img": "demo:artic-83773",
+"date": "1769",
+"licence": "Public domain",
+"shape": 0.891,
+"note": "",
+"added": "2026-11-02"
+},
+{
+"key": "p-000ae0cd35e91c",
+"kind": "paper",
+"title": "Power-law distributions in empirical data",
+"by": "Aaron Clauset, Cosma Rohilla Shalizi, M. E. J. Newman",
+"source": "arXiv",
+"url": "https://arxiv.org/abs/0706.1062",
+"date": "2007-06-07",
+"note": "One of its tests is how often each word comes in Moby Dick.",
+"added": "2026-11-02"
+},
+{
+"key": "p-110ae0fed408b3",
+"kind": "picture",
+"title": "Nocturne: Blue and Gold—Southampton Water",
+"by": "James McNeill Whistler",
+"source": "Art Institute of Chicago",
+"url": "https://www.artic.edu/artworks/56905",
+"img": "demo:artic-56905",
+"date": "1872",
+"licence": "Public domain",
+"shape": 1.514,
+"note": "",
+"added": "2026-11-02"
+}
+]
+},
+{
+"id": "whatreadingisfor",
+"name": "What reading is for",
+"note": "Notes towards a talk.",
+"rev": 0,
+"made": "2026-11-02",
+"items": [
+{
+"key": "e-e784536d6e125e",
+"kind": "essay",
+"title": "The Common Reader",
+"by": "Virginia Woolf",
+"source": "The Common Reader, 1925",
+"url": "https://en.wikisource.org/wiki/The_Common_Reader/The_Common_Reader",
+"date": "1925",
+"note": "Two pages. Start here.",
+"added": "2026-11-02"
+},
+{
+"key": "p-60edb1997856a9",
+"kind": "picture",
+"title": "Woman Reading",
+"by": "Édouard Manet",
+"source": "Art Institute of Chicago",
+"url": "https://www.artic.edu/artworks/14591",
+"img": "demo:artic-14591",
+"date": "1880–82",
+"licence": "Public domain",
+"shape": 0.809,
+"note": "",
+"added": "2026-11-02"
+},
+{
+"key": "e-15adf2b253ad80",
+"kind": "essay",
+"title": "An Apology for Idlers",
+"by": "Robert Louis Stevenson",
+"source": "Virginibus Puerisque, 1881",
+"url": "https://en.wikisource.org/wiki/Virginibus_Puerisque_and_Other_Papers/An_Apology_for_Idlers",
+"date": "1881",
+"note": "",
+"added": "2026-11-02"
+},
+{
+"key": "e-82a4617036d864",
+"kind": "essay",
+"title": "On the Ignorance of the Learned",
+"by": "William Hazlitt",
+"source": "Table-Talk, 1821",
+"url": "https://en.wikisource.org/wiki/Table-Talk/Volume_1/Essay_8",
+"date": "1821",
+"note": "The case against.",
+"added": "2026-11-02"
+},
+{
+"key": "doc:demo-middlemarch-george-eliot",
+"doc": "demo-middlemarch-george-eliot",
+"kind": "book",
+"title": "Middlemarch",
+"by": "George Eliot",
+"note": "Casaubon.",
+"added": "2026-11-02"
+},
+{
+"key": "e-69c205cc7d80fc",
+"kind": "essay",
+"title": "George Eliot",
+"by": "Virginia Woolf",
+"source": "The Common Reader, 1925",
+"url": "https://en.wikisource.org/wiki/The_Common_Reader/George_Eliot",
+"date": "1925",
+"note": "",
+"added": "2026-11-02"
+},
+{
+"key": "doc:demo-don-quixote-miguel-de-cervantes-saavedra",
+"doc": "demo-don-quixote-miguel-de-cervantes-saavedra",
+"kind": "book",
+"title": "Don Quixote",
+"by": "Miguel de Cervantes Saavedra",
+"note": "",
+"added": "2026-11-02"
+}
+]
+}
+]

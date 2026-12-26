@@ -25,12 +25,23 @@ const pass = p => row => { const b = p.kind === 'book' && asBook(p), gone = d =>
   const was = D.data; D.data = gone(was); render();
   if (b) { PASSED.add(bookKey(b)); wantPost({ reject: [{ title: b.title, author: b.author }] }) } else api('/api/discover', { pass: p.key }).catch(() => {});
   toastDo('You will not be shown that again', b ? [] : [['Undo', () => { api('/api/discover', { unpass: p.key }).then(discoverLoad) }]]) };
+/* the picture of the day */
+function dayPlate({ picture: pic }) {
+  const plate = pic && el('figure', { className: 'plate day', tabIndex: 0 }, el('img', { src: picOf(pic, 800), alt: pic.title, className: 'in' }), el('figcaption', {}, el('b', {}, pic.title), el('span', {}, [pic.by, pic.date].filter(Boolean).join(', ')), listBtn(pic)));
+  if (plate) { plate.onclick = () => openPiece(pic); plate.onkeydown = e => { if (e.target === plate && e.key === 'Enter') openPiece(pic) }; plate.querySelector('img').onerror = () => plate.remove(); holds(plate, pic) }
+  return plate;
+}
+/* three books of yours that were never opened, another three each day; the shortlist first */
+function unopened() {
+  const all = LIB.docs.filter(b => b.kind === 'book' && !b.last && !b.p && b.loc !== 'archive'), first = all.filter(b => b.loc === 'shortlist'), from = first.length > 2 ? first : all, n = from.length, at = Math.floor(Date.now() / DAYMS) * 3;
+  const some = [...new Set([0, 1, 2].map(i => from[(at + i) % n]))].filter(Boolean); if (!some.length) return null;
+  return el('section', { className: 'own' }, el('h3', {}, 'On your shelves, not opened yet'), el('div', { className: 'trio' }, some.map(d => { const b = el('button', { type: 'button', title: `${d.t} · ${d.a}` }, likeness(docPiece(d), 320), el('b', {}, d.t), el('span', {}, d.a)); b.onclick = () => openPeek(d.id); return holds(b, d) })));
+}
 function todayPage(d) {
-  if (!d.sources.length) return [el('p', { className: 'lead' }, 'Follow a few places and each day brings a handful of what is new. Then it stops.'), followBox(), suggestedRows(d)];
+  const plate = dayPlate(d);
+  if (!d.sources.length) return el('div', { className: 'two' }, el('div', { className: 'main' }, el('p', { className: 'lead' }, 'Follow a few places and each day brings a handful of what is new. Then it stops.'), followBox(), S.server.missing ? nothing('') : unopened(), suggestedRows(d)), plate && el('aside', {}, plate));
   const near = d.near.map(x => x.book ? { p: bookPiece(x.book), why: x.why } : { p: x, why: x.why }), group = (name, rows) => rows.length ? el('section', {}, el('h3', {}, name), rows) : null;
   const ask = !d.books && LIB.docs.some(b => b.kind === 'book') && quietBtn('Look for books near yours', e => { e.currentTarget.textContent = 'Asking Open Library'; discoverDo({ ask: true }) }), all = [...d.new, ...near];
-  const pic = d.picture, plate = pic && el('figure', { className: 'plate day', tabIndex: 0 }, el('img', { src: picOf(pic, 800), alt: pic.title, className: 'in' }), el('figcaption', {}, el('b', {}, pic.title), el('span', {}, [pic.by, pic.date].filter(Boolean).join(', ')), listBtn(pic)));
-  if (plate) { plate.onclick = () => openPiece(pic); plate.onkeydown = e => { if (e.target === plate && e.key === 'Enter') openPiece(pic) }; plate.querySelector('img').onerror = () => plate.remove(); holds(plate, pic) }
   return el('div', { className: 'two' }, el('div', { className: 'main' },
     group('New', d.new.map(p => pieceRow(p, { pass: pass(p), sum: true }))), group('Because of what you liked', near.map(({ p, why }) => pieceRow(p, { why: why[0].toUpperCase() + why.slice(1), pass: pass(p) }))),
     el('p', { className: 'end' }, all.length ? 'That is all for today. ' : 'Nothing new today. ', quietBtn('A few more', () => { const n = D.data.new.length + D.data.near.length; discoverDo({ more: true }).then(() => { if (D.data.new.length + D.data.near.length <= n) toast('There is nothing more that you have not seen') }) }), ask)), plate && el('aside', {}, plate));

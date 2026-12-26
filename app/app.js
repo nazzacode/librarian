@@ -874,14 +874,16 @@ const tkey = t => titleKey({ t: String(t).replace(/\s*[:(\[].*/, '') }).replace(
 const W = { rows: [], sel: new Set(), filter: 'all', busy: '', say: '', open: null, poll: 0 };
 const WSTAT = { listed: '', queued: 'Queued', searching: 'Searching', fetching: 'Fetching', sending: 'Sending to Reader', inbox: 'In the inbox', sent: 'In Reader', wish: 'No free copy', unreached: 'Could not reach the libraries', missing: 'Not found', failed: 'Failed' };
 const wActive = r => ['queued', 'searching', 'fetching', 'sending'].includes(r.status);
+/* a cover comes through the server, which keeps it: the browser asks nobody */
+const keptCover = u => /^https:\/\/covers\.openlibrary\.org\/b\/id\/\d+-[SML]\.jpg$/.test(u || '') ? '/api/cover?u=' + encodeURIComponent(u) : u || '';
 const wantSet = rows => {
   rows = Array.isArray(rows) ? rows : [];
   for (const r of rows) { const was = W.rows.find(o => o.id === r.id); if (was && was.status !== r.status && ['inbox', 'sent', 'wish', 'unreached', 'missing', 'failed'].includes(r.status)) toast(r.status === 'inbox' ? `${r.title} is on your shelves` : `${r.title}: ${WSTAT[r.status].toLowerCase()}`) }
-  W.rows = rows; if (shelve(rows) && !special()) { render(); if (Box.open) boxPaint(true) } else if (S.sec === 'lists' && !S.q) render(); wantPaint(); liveGets(); wantPoll(); chrome();
+  rows = rows.map(r => ({ ...r, cover: keptCover(r.cover) })); W.rows = rows; if (shelve(rows) && !special()) { render(); if (Box.open) boxPaint(true) } else if (S.sec === 'lists' && !S.q) render(); wantPaint(); liveGets(); wantPoll(); chrome();
 };
 const wantPost = body => api('/api/wanted', body).then(wantSet).catch(e => toast('The wanted list could not be saved: ' + e.message));
-const wantLoad = () => S.server ? api('/api/wanted').then(wantSet).catch(() => {}) : wantPaint();
-function wantPoll() { clearTimeout(W.poll); if (W.rows.some(r => wActive(r) || (S.sec === 'find' && !r.looked))) W.poll = setTimeout(wantLoad, W.rows.some(wActive) ? 700 : 1300) }
+const wantLoad = opened => S.server ? api('/api/wanted' + (opened === true ? '?open=1' : '')).then(wantSet).catch(() => {}) : wantPaint();
+function wantPoll() { clearTimeout(W.poll); if (W.rows.some(r => wActive(r) || (S.sec === 'find' && (r.looking || !r.looked)))) W.poll = setTimeout(wantLoad, W.rows.some(wActive) ? 700 : 1300) }
 async function findAsk(q) {
   if (S.sec !== 'find' || S.q) go({ sec: 'find', q: '', tagf: null, peek: null });
   if (!S.server) { W.say = 'Start the server to look for books: python3 app/server.py'; return wantPaint() }
@@ -891,7 +893,7 @@ async function findAsk(q) {
   catch (e) { W.busy = ''; W.say = 'I could not put a list together just now. ' + e.message; wantPaint() }
 }
 const FIND_IDEAS = ['The fifty novels every shelf should have', 'Short, readable histories of Japan', 'More like the books I rated five stars', 'The best three books on bureaucracy'];
-const find = () => { setTimeout(wantLoad, 0); const crumb = el('button', { className: 'crumb' }, 'Lists', el('i', {}, '/')); crumb.onclick = () => go({ sec: 'lists' }); return el('section', { className: 'findpage' }, el('div', { className: 'bhead' }, el('h1', {}, crumb, 'Wanted')), el('div', { id: 'want' })) };
+const find = () => { setTimeout(() => wantLoad(true), 0); const crumb = el('button', { className: 'crumb' }, 'Lists', el('i', {}, '/')); crumb.onclick = () => go({ sec: 'lists' }); return el('section', { className: 'findpage' }, el('div', { className: 'bhead' }, el('h1', {}, crumb, 'Wanted')), el('div', { id: 'want' })) };
 function wantPaint() {
   const box = $('#want'); if (!box) return;
   const rows = W.rows.map(r => ({ ...r, have: owned(r) }));
@@ -907,7 +909,7 @@ function wantPaint() {
   const line = r => {
     const tr = el('tr', { className: (r.have ? 'have' : '') + (wActive(r) ? ' going' : '') + (W.open === r.id ? ' open' : '') },
       el('td', { className: 'c' }, can(r) && tickbox(W.sel.has(r.id), () => pick([r.id], !W.sel.has(r.id)), 'Select')),
-      el('td', { className: 'thumb' }, el('div', { className: 'cover' }, ((r.have && r.have.img) || r.cover) && el('img', { src: r.have && r.have.img ? pic(r.have, 100) : r.cover, alt: '', loading: 'lazy', className: 'in' }))),
+      el('td', { className: 'thumb' }, likeness(bookPiece({ ...r, author: r.author || '' }), 100)),
       el('td', { className: 't' }, el('b', {}, r.title), el('span', {}, r.author)),
       el('td', { className: 'num' }, r.year === '' || r.year == null ? '' : fmtYear(+r.year)),
       el('td', { className: 'why' }, r.why),
@@ -1008,12 +1010,15 @@ function render() {
   const list = current(), view = S.q && S.view === 'shelves' ? 'grid' : S.view, home = isHome();
   head(list, home); guide(home); quote(list);
   VIEW = null; refresh.ids = list.map(d => d.id).join();
-  put($('#content'), !list.length ? S.q && S.server ? null : el('p', { className: 'empty' }, S.q ? 'Nothing on your shelves matches.' : 'Nothing here yet.') : view === 'grid' ? grid(list) : view === 'shelves' ? shelves(list) : view === 'map' ? map(list) : view === 'stack' ? stack(list) : table(list));
+  put($('#content'), !list.length ? S.q && S.server ? null : nothing(S.q ? 'Nothing on your shelves matches.' : 'Nothing here yet.') : view === 'grid' ? grid(list) : view === 'shelves' ? shelves(list) : view === 'map' ? map(list) : view === 'stack' ? stack(list) : table(list));
+  if (list.length && !S.q && S.server && S.server.missing) $('#content').prepend(nothing(''));   // a few fetched books are not the library
   if (VIEW) VIEW.ready();
   if (S.q) searchTail(list, view); else { const more = elsewhere(); if (more) $('#content').append(more) }
   scrub(list);
   peek();
 }
+/* an empty page says why, when the server knows: no library yet, and what to do about it */
+const nothing = text => el('p', { className: 'empty' + (S.server && S.server.missing ? ' lost' : '') }, (S.server && S.server.missing) || text);
 /* under a search: two lines of your own books, then what else there is, by kind (look.js) */
 function searchTail(list, view) {
   const box = $('#content'), books = kindOn('book') && elsewhere(), more = further(S.q.trim());
@@ -1148,7 +1153,7 @@ const wake = () => { document.documentElement.classList.remove('idle'); clearTim
 ['pointermove', 'keydown', 'wheel', 'pointerdown'].forEach(ev => addEventListener(ev, wake, { passive: true })); wake();
 let wide0 = innerWidth;   // a phone changes its height as you scroll; only a change of width redraws there
 addEventListener('resize', () => { if (matchMedia('(pointer:coarse)').matches && innerWidth === wide0) return; wide0 = innerWidth; clearTimeout(render.t); render.t = setTimeout(render, 150) });
-api('/api/health').then(h => { S.server = h; chrome(); rail(); sampleLine(); wantLoad(); hand(); listsLoad(); discoverLoad(); if (special()) render(); if (S.peek) { kinRow.of = null; peek() } if (S.fresh) { $('#peek').dataset.id = ''; peek() } if (elsewhere.about() && $('#content') && !special()) render() }).catch(() => { S.server = null });
+api('/api/health').then(h => { S.server = h; chrome(); rail(); sampleLine(); wantLoad(S.sec === 'find'); hand(); listsLoad(); discoverLoad(); if (special() || h.missing) render(); if (S.peek) { kinRow.of = null; peek() } if (S.fresh) { $('#peek').dataset.id = ''; peek() } if (elsewhere.about() && $('#content') && !special()) render() }).catch(() => { S.server = null });
 /* new app files or new books: reload, holding your place. Only when you are not in the middle of something: new files must have stopped
    changing (two checks running); new books wait until you have been still for a minute, or have just come back to the page */
 let pending = 0, stirred = Date.now(), checking = false;

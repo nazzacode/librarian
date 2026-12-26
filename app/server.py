@@ -79,6 +79,8 @@ FIELDS = {"tags": "tags", "location": "location", "title": "title", "author": "a
 
 
 def library():
+    if not paths.BUILT.exists():   # the rest still works; the page says what to do (missing)
+        return {"docs": [], "hl": {}, "shelves": []}
     lib = paths.books()
     return {**lib, "docs": changes.over(lib["docs"])}
 
@@ -232,7 +234,9 @@ PICS = {"at": 0, "url": {}}
 
 def pictures():
     """id → cover address, from the library itself: the image route fetches nothing else."""
-    at = paths.BUILT.stat().st_mtime
+    at = paths.BUILT.stat().st_mtime if paths.BUILT.exists() else 0
+    if not at:
+        return {}
     if at != PICS["at"]:
         PICS.update(at=at, url={d["id"]: d["img"] for d in paths.books()["docs"] if d["img"]})
     return PICS["url"]
@@ -298,10 +302,27 @@ def piece_picture(p, w):
         name = re.sub(r"[^a-z0-9-]", "", url[5:]) + ".webp"
         return next((f for d in ("covers", "pictures") if (f := ROOT / "demo" / d / name).is_file()), None)
     if url.startswith("/api/cover?"):
-        return catalogue.cover_file(urllib.parse.parse_qs(urllib.parse.urlsplit(url).query).get("k", [""])[0])
+        return asked_cover(urllib.parse.parse_qs(urllib.parse.urlsplit(url).query))
     if p.get("doc") and not url:
         return piece_picture({"img": pictures().get(p["doc"], "")}, w)
     return look.picture(url, w) if url.startswith("http") else None
+
+
+def asked_cover(q):
+    """?k=<work in the store> or ?u=<address of an Open Library cover> → the file; kept=1 = only if it is here"""
+    ask = not q.get("kept")
+    return catalogue.cover_from(q["u"][0], ask) if q.get("u") else catalogue.cover_file(q.get("k", [""])[0], ask)
+
+
+def missing():
+    """No shelves to show: what is wrong and what to do, or '' when all is well."""
+    if paths.BUILT.exists():
+        return ""
+    if (paths.DATA / "library.json").exists():
+        return "Your library is here, but its shelves have not been built. In the folder of the app run: python3 app/build_data.py. Then load this page again."
+    if TOKEN.exists():
+        return "Your library has not been read from Readwise yet. It is fetched while the server runs and takes a minute or so; then load this page again. If nothing comes, run: python3 tools/fetch_library.py and then python3 app/build_data.py."
+    return "There is no library here yet. Put your Readwise access token (readwise.io/access_token) in ~/.config/readwise/token and start the server again. To look around first: python3 app/server.py --demo"
 
 
 def item_met(key):
@@ -311,7 +332,7 @@ def item_met(key):
 
 ROUTES = {
     ("GET", "/api/health"): lambda q, b: {"ok": True, "mode": "live" if LIVE else "dry-run", "upload": "live" if upload.live() else "off", "provider": providers.active().name, "inbox": str(wanted.INBOX).replace(str(pathlib.Path.home()), "~", 1),
-                                             "demo": paths.DEMO, "dev": DEV, "librarian": librarian(), "library": int(sync.BUILT.stat().st_mtime) if sync.BUILT.exists() else 0, "synced": int(sync.state().get("since", 0)), "version": VERSION,
+                                             "missing": missing(), "demo": paths.DEMO, "dev": DEV, "librarian": librarian(), "library": int(sync.BUILT.stat().st_mtime) if sync.BUILT.exists() else 0, "synced": int(sync.state().get("since", 0)), "version": VERSION,
                                              "build": round(max((APP / f).stat().st_mtime for f in ("index.html", "app.css", "beyond.css", "app.js", "box.js", "search.js", "window.js", "pick.js", "edits.js", "address.js", "piece.js", "look.js", "discover.js", "lists.js", "bring.js", "keys.js")), 2)},
     ("GET", "/api/catalogue"): lambda q, b: providers.active().search(q.get("q", [""])[0]),
     ("GET", "/api/outbox"): lambda q, b: [json.loads(l) for l in OUTBOX.read_text().splitlines()][-50:] if OUTBOX.exists() else [],
@@ -322,7 +343,7 @@ ROUTES = {
     ("POST", "/api/get"): lambda q, b: get_book(b),
     ("POST", "/api/sync"): lambda q, b: sync.now(full=bool(b.get("full"))),
     ("POST", "/api/suggest"): lambda q, b: suggest(b["q"]),
-    ("GET", "/api/wanted"): lambda q, b: wanted.load() if q.get("all") else wanted.visible(wanted.load()),
+    ("GET", "/api/wanted"): lambda q, b: wanted.load() if q.get("all") else (q.get("open") and wanted.covers()) or wanted.visible(wanted.load()),
     # the local catalogue: fast, marked owned / wanted / inbox / rejected / none. remote=0 → never ask Open Library (as-you-type)
     ("GET", "/api/search"): lambda q, b: catalogue.search(q.get("q", [""])[0], remote=q.get("remote", ["1"])[0] != "0", limit=min(int(q.get("limit", ["20"])[0]), 60)),
     ("GET", "/api/author"): lambda q, b: catalogue.author(q.get("name", [""])[0], fresh=bool(q.get("fresh")), ask=not q.get("kept")),
@@ -424,6 +445,9 @@ class Handler(BaseHTTPRequestHandler):
             code, out = 200, route(urllib.parse.parse_qs(url.query), body)
         except follow.Quiet as e:   # something to say, not a fault
             code, out = 422, {"error": str(e)}
+        except FileNotFoundError as e:
+            name = pathlib.Path(e.filename or "").name
+            code, out = 500, {"error": (missing() if name in ("library.js", "library.json") else "") or f"The file {name or 'it needs'} is missing. If it came with the app, get the app again; if you moved it out of data/, put it back"}
         except Exception as e:  # report to the UI rather than drop the connection
             code, out = 500, {"error": str(e)[:300] if isinstance(e, RuntimeError) else f"{type(e).__name__}: {e}"[:300]}
         data = json.dumps(out, ensure_ascii=False).encode()
@@ -438,7 +462,7 @@ class Handler(BaseHTTPRequestHandler):
         """GET /api/cover?k=<work key> → the image, from data/covers/ (fetched once; with kept=1, only if it is there)."""
         try:
             q = urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query)
-            path = catalogue.cover_file(q.get("k", [""])[0], ask=not q.get("kept"))
+            path = asked_cover(q)
             data = path.read_bytes() if path else None
         except Exception:
             data = None

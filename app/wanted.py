@@ -29,6 +29,8 @@ FILE = pathlib.Path(os.environ.get("LIBRARIAN_WANTED") or paths.DATA / "wanted.j
 INBOX = pathlib.Path(os.environ.get("LIBRARIAN_INBOX") or paths.DATA / "inbox")
 ACTIVE = ("queued", "searching", "fetching", "sending")
 RUN = {}   # row id → the run that is fetching it; a run that is no longer named here has been stopped and changes nothing
+LOOKING = set()   # rows whose cover is being looked for
+AGAIN = 30 * 86400   # nobody had a cover: ask again in a month
 NOW = {}   # row id → {at, pct}: changes many times a second, so it stays in memory
 STATUS = {"listed": "on the list, nothing asked of it yet", "queued": "waiting its turn to be fetched", "searching": "looking for an edition",
           "fetching": "downloading", "sending": "on its way to Reader", "inbox": "file is in the inbox folder, not yet in Reader", "sent": "in Reader (and tagged)", "wish": "no free source has it; kept as a wish", "unreached": "the free sources could not be asked",
@@ -69,7 +71,7 @@ def parse_line(line):
 
 def visible(rows):
     """What the app shows: everything except what was marked not interested."""
-    return [{**r, **NOW.get(r["id"], {})} for r in rows if r.get("interested") is not False]
+    return [{**r, **NOW.get(r["id"], {}), **({"looking": True} if r["id"] in LOOKING else {})} for r in rows if r.get("interested") is not False]
 
 
 def add(items, interested=None):
@@ -243,6 +245,32 @@ def look_up(row):
         patch(row["id"], looked=True, cover=row.get("cover") or hit.get("cover", ""), author=row.get("author") or hit.get("author", ""))
     except Exception:
         patch(row["id"], looked=True)
+
+
+def covers():
+    """The list was opened: books without a cover are looked up at Open Library, title and author and nothing else, one after another.
+    What nobody has is asked for again in a month; when nobody answers, the rest wait until the list is next opened."""
+    with lock:
+        bare = [r for r in visible(load()) if r.get("looked") and not r.get("cover") and time.time() - r.get("asked", 0) > AGAIN]
+        if LOOKING or not bare:
+            return
+        LOOKING.update(r["id"] for r in bare)
+    threading.Thread(target=look_for, args=(bare,), daemon=True).start()
+
+
+def look_for(rows):
+    import catalogue
+    try:
+        for r in rows:
+            known = catalogue.cover_for(r["title"], r.get("author", "")).get("cover")
+            patch(r["id"], cover=known or catalogue.cover_of(r["title"], r.get("author", "")), asked=int(time.time()))
+            LOOKING.discard(r["id"])
+            if not known:
+                time.sleep(.5)
+    except Exception as e:   # offline, or asked to wait
+        print("covers:", type(e).__name__, flush=True)
+    finally:
+        LOOKING.clear()
 
 
 def work():

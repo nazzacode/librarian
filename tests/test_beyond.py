@@ -390,5 +390,78 @@ class Sample(unittest.TestCase):
             follow.DB = was
 
 
+class Covers(unittest.TestCase):
+    """The wanted list, opened: covers for the books that have none, asked for by title and author only."""
+    def setUp(self):
+        import catalogue, wanted
+        self.c, self.w, self.asked, self.was = catalogue, wanted, [], (catalogue.fetch, time.sleep)
+        time.sleep = lambda s: None
+        books = [("A Quiet Harbour: a tale", "Ann Example", ""), ("Nobody Has This", "Bo Sample", ""), ("Dressed", "Cy Model", "https://covers.openlibrary.org/b/id/5-M.jpg")]
+        wanted.save([dict(id=str(i), title=t, author=a, cover=c, status="listed", looked=True, note="mine") for i, (t, a, c) in enumerate(books)])
+
+    def tearDown(self):
+        self.c.fetch, time.sleep = self.was
+        self.w.LOOKING.clear()
+        self.w.FILE.unlink(missing_ok=True)
+
+    def answer(self, url, timeout=20):
+        self.asked.append(url)
+        return json.dumps({"docs": [dict(title="A Quiet Harbour", author_name=["Someone Else"], cover_i=1, edition_count=90), dict(title="A Quiet Harbour", author_name=["Ann Example"], cover_i=7, edition_count=3)] if "Harbour" in url else []}).encode()
+
+    def opened(self):
+        self.w.covers()
+        for t in threading.enumerate():
+            if t is not threading.current_thread() and getattr(t, "_target", None) is self.w.look_for:
+                t.join(5)
+        return {r["title"]: r for r in self.w.load()}
+
+    def test_asked_once(self):
+        self.c.fetch = self.answer
+        got = self.opened()
+        self.assertEqual(got["A Quiet Harbour: a tale"]["cover"], "https://covers.openlibrary.org/b/id/7-M.jpg")   # hers, not the other one
+        self.assertEqual(got["Nobody Has This"]["cover"], "")
+        self.assertEqual(len(self.asked), 2)
+        self.assertFalse([u for u in self.asked if "mine" in u or "tale" in u])
+        self.opened()
+        self.assertEqual(len(self.asked), 2)   # nobody had it: not asked again today
+        self.assertFalse(self.w.LOOKING)
+
+    def test_offline_is_asked_again(self):
+        def down(url, timeout=20):
+            self.asked.append(url)
+            raise OSError("down")
+        self.c.fetch = down
+        self.assertNotIn("asked", self.opened()["Nobody Has This"])
+        self.assertEqual(len(self.asked), 1)   # one refusal is enough
+        self.opened()
+        self.assertEqual(len(self.asked), 2)
+
+    def test_only_covers_by_address(self):
+        self.c.fetch = self.answer
+        for bad in ("https://covers.openlibrary.org.example/b/id/1-M.jpg", "http://127.0.0.1/b/id/1-M.jpg", "https://covers.openlibrary.org/b/id/1-M.jpg?x=1", "file:///etc/passwd", ""):
+            self.assertIsNone(self.c.cover_from(bad))
+        self.assertEqual(self.asked, [])
+
+
+class Missing(unittest.TestCase):
+    def test_says_what_to_do(self):
+        import paths, server
+        was = server.TOKEN, paths.BUILT, paths.DATA
+        with tempfile.TemporaryDirectory() as d:
+            d = pathlib.Path(d)
+            server.TOKEN, paths.BUILT, paths.DATA = d / "token", d / "library.js", d
+            try:
+                self.assertIn("--demo", server.missing())
+                self.assertEqual((server.library()["docs"], server.pictures()), ([], {}))
+                (d / "token").write_text("x")
+                self.assertIn("has not been read", server.missing())
+                (d / "library.json").write_text("[]")
+                self.assertIn("app/build_data.py", server.missing())
+                (d / "library.js").write_text("window.LIB = {};\n")
+                self.assertEqual(server.missing(), "")
+            finally:
+                server.TOKEN, paths.BUILT, paths.DATA = was
+
+
 if __name__ == "__main__":
     unittest.main()

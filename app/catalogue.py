@@ -473,23 +473,39 @@ def cover_for(title, author=""):
     return dict(row) if row else {}
 
 
+def cover_of(title, author=""):
+    """Open Library's cover for a book by its title and author; '' when it has none. A subtitle is left out: editions differ in it."""
+    short = re.sub(r"\s*[:;(\[].*", "", title).strip() or title
+    q = urllib.parse.urlencode({"title": short, **({"author": wanted.providers.surname(author)} if author else {}), "limit": 20, "fields": "title,author_name,cover_i,edition_count"})
+    fits = [b for b in json.loads(fetch(f"{OL}/search.json?{q}"))["docs"] if b.get("cover_i") and wanted.providers.same_book(title, author, b["title"], b.get("author_name") or "")]
+    return f"https://covers.openlibrary.org/b/id/{max(fits, key=lambda b: b.get('edition_count') or 0)['cover_i']}-M.jpg" if fits else ""
+
+
 COVERS = DB.parent / "covers"
+OL_COVER = re.compile(r"https://covers\.openlibrary\.org/b/id/\d+-[SML]\.jpg")
 
 
 def cover_file(key, ask=True):
     """A cover kept on disk (data/covers/), fetched once; with ask=False only if it is there. All covers go through here, so the page
     itself asks nobody; only addresses already in the store are ever fetched."""
     row = connect().execute("select cover from works where key = ?", (key,)).fetchone()
-    if not row or not row["cover"].startswith(COVERS_FROM):
-        return None
+    return kept_cover(row["cover"], ask) if row and row["cover"].startswith(COVERS_FROM) else None
+
+
+def cover_from(address, ask=True):
+    """The same for a book on the wanted list, which the store may not have: by address, and only one of Open Library's covers."""
+    return kept_cover(address, ask) if OL_COVER.fullmatch(address) else None
+
+
+def kept_cover(address, ask):
     import hashlib
-    path = COVERS / (hashlib.sha1(row["cover"].encode()).hexdigest()[:20] + ".jpg")
+    path = COVERS / (hashlib.sha1(address.encode()).hexdigest()[:20] + ".jpg")
     if not path.exists() and not ask:
         return None
     if not path.exists():
         COVERS.mkdir(parents=True, exist_ok=True)
         tmp = path.with_suffix(".part")
-        tmp.write_bytes(fetch(row["cover"], timeout=30))
+        tmp.write_bytes(fetch(address, timeout=30))
         tmp.replace(path)
     return path
 

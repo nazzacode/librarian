@@ -8,6 +8,9 @@ What shipped, newest first.
 - Paste or drop anything: it says what it is and where it would go first. A pasted list used to go straight onto the wanted list
 - `?` shows the keys. `j` `k`, `g` then a letter. `l` was the librarian; that is `a` now
 - `tests/test_beyond.py`, four more browser tests
+- Wanted: books without a cover are looked up when the list is opened, one after another; what has none is a bound book with its title
+- Discover with nothing followed yet: the picture of the day and three of your own you have not opened
+- No library file: the page says so and what to run
 
 ## 2026-12-25
 - The views stand in the toolbar by name, also with the other controls hidden; keys `1` to `4` follow their order. In the table, Show is called Columns

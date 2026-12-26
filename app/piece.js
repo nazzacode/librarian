@@ -31,9 +31,10 @@ function under(p) {
     : p.kind === 'book' ? [by, p.date] : [by, p.source, minutes(p), (p.source || '').includes(p.date || '-') ? '' : when(p.date), p.note && /subscribers/.test(p.note) ? p.note : '']).filter(Boolean).filter((x, i, a) => a.indexOf(x) === i).join(' · ');
 }
 const picOf = (p, w = 320) => { const d = docOf(p); return d && d.img ? pic(d, w) : /^\/api\/(cover|img|pic)\?/.test(p.img || '') ? p.img : p.img ? `/api/pic?k=${encodeURIComponent(p.key)}&w=${w > 400 ? 800 : 320}` : '' };
+const CLOTH = ['#8c7a58', '#6f7f6c', '#64768a', '#94695a', '#7b6f86'];   // sand, sage, slate, clay, heather: a book without a cover is bound in one of them, always the same
 /* its picture; without one, a small page with its title. A picture that will not load becomes the page */
 function likeness(p, w) {
-  const c = el('span', { className: 'face is-' + p.kind }), blank = () => { c.classList.add('bare'); put(c, el('b', {}, p.title), el('i', {}, p.by || p.source || '')) }, src = picOf(p, w);
+  const c = el('span', { className: 'face is-' + p.kind }), blank = () => { c.classList.add('bare'); c.style.setProperty('--cloth', CLOTH[[...p.title].reduce((n, x) => n + x.charCodeAt(0), 0) % CLOTH.length]); put(c, el('b', {}, p.title), el('i', {}, p.by || p.source || '')) }, src = picOf(p, w);
   if (!src) return blank(), c;
   const im = el('img', { src, alt: '', loading: 'lazy', decoding: 'async' }); im.onload = () => { if (im.naturalWidth < 5) blank(); else c.classList.add('in') }; im.onerror = blank; c.append(im); return c;
 }

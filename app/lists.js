@@ -48,7 +48,7 @@ function pickList(things, from) {
 const listCover = items => el('span', { className: 'lcover' }, items.length ? items.slice(0, 5).map(p => likeness(p, 200)) : el('i', {}, 'Nothing yet'));
 function card(name, items, n, open) { const c = el('button', { className: 'lcard', type: 'button' }, listCover(items), el('b', {}, name), el('span', {}, n)); c.onclick = open; return c }
 function listsIndex() {
-  const wants = W.rows.filter(r => !owned(r)), going = W.rows.filter(wActive).length, make = quietBtn('New list', e => nameList(e.currentTarget));
+  const wants = W.rows.filter(r => !owned(r)).sort((a, b) => !a.cover - !b.cover), going = W.rows.filter(wActive).length, make = quietBtn('New list', e => nameList(e.currentTarget));
   const firstPictures = l => [...l.items.filter(p => picOf(p)), ...l.items.filter(p => !picOf(p))];
   return el('section', { className: 'beyond lists' }, el('div', { className: 'bhead' }, el('h1', {}, 'Lists'), el('span', { className: 'sp' }), make, quietBtn('Bring something in', () => bringOpen())),
     el('div', { className: 'lgrid' }, card('Wanted', wants.map(r => bookPiece({ ...r, author: r.author || '' })), going ? `fetching ${going}` : wants.length ? `${wants.length} ${wants.length === 1 ? 'book' : 'books'} to get` : 'Books you want go here', () => go({ sec: 'find', q: '', tagf: null, peek: null })),

@@ -25,13 +25,17 @@ def paths(url):
     return {w: DIR / f"{name}-{w}.webp" for w in SIZES}, DIR / f"{name}.bad"
 
 
-def make(url):
+def original(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return r.read(25_000_000)
+
+
+def make(url, get=original):
     files, bad = paths(url)
     DIR.mkdir(parents=True, exist_ok=True)
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-        with urllib.request.urlopen(req, timeout=20) as r:
-            data = r.read(25_000_000)
+        data = get(url)
     except urllib.error.HTTPError as e:
         if e.code in (403, 404, 410):
             bad.write_text(str(e.code))
@@ -52,8 +56,8 @@ def make(url):
         tmp.replace(f)
 
 
-def get(url, w):
-    """→ path of the small copy, or None when there is no usable picture."""
+def get(url, w, get=original):
+    """→ path of the small copy, or None when there is no usable picture. get(url) → bytes fetches one that is not here yet."""
     if not MAGICK or not url.startswith(("https://", "http://")):
         return None
     w = min(SIZES, key=lambda s: abs(s - w))
@@ -61,7 +65,7 @@ def get(url, w):
     if not files[w].exists() and not bad.exists():
         with busy:
             if not files[w].exists() and not bad.exists():
-                make(url)
+                make(url, get)
     return files[w] if files[w].exists() else None
 
 

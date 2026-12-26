@@ -43,9 +43,9 @@ const fileLink = (href, text) => { const a = el('a', { href, target: '_blank', r
 /* a book that is not on the shelves, on one line. free = offer Get only where a free copy is known */
 function newRow(b, free) {
   const row = el('div', { className: 'nrow', tabIndex: 0 }, thumb(b), el('span', { className: 'tx' }, el('b', {}, b.title), el('span', {}, [b.author, b.year !== '' && b.year != null && fmtYear(+b.year)].filter(Boolean).join(' · '))),
-    el('span', { className: 'src' }, owned(b) || rowOf(b) ? '' : HAS[b.file] || ''), !free || b.file || rowOf(b) ? getBtn(b) : null);
+    el('span', { className: 'src' }, owned(b) || rowOf(b) ? '' : HAS[b.file] || ''), el('span', { className: 'pdo' }, listBtn(bookPiece(b)), !free || b.file || rowOf(b) ? getBtn(b) : null));
   row.onclick = () => openNew(b); row.onkeydown = e => { if (e.key === 'Enter' && e.target === row) openNew(b) };
-  return row;
+  return holds(row, b);
 }
 const thumb = b => { const c = el('span', { className: 'cover thumbc' }); if (b.cover) { const im = el('img', { src: b.cover, alt: '', loading: 'lazy', className: 'in' }); im.onerror = () => im.remove(); im.onload = () => { if (im.naturalWidth < 5) im.remove() }; c.append(im) } return c };
 
@@ -73,7 +73,7 @@ function newBook(p, b) {
   };
   paint(); LIVE.add([state, paint, false]);
   put(p, el('div', { className: 'tools' }, close), el('div', { className: 'hero' }, b.cover ? thumb(b) : el('div', { className: 'cover thumbc ghost' }), el('div', {}, el('h2', {}, b.title), el('div', { className: 'by' }, by), el('p', { className: 'when' }, [b.year !== '' && b.year != null && fmtYear(+b.year), HAS[b.file]].filter(Boolean).join(' · ')))),
-    el('div', { className: 'do' }, getBtn(b, { still: true })), b.why && el('p', { className: 'sum' }, b.why), state, more);
+    el('div', { className: 'do' }, getBtn(b, { still: true }), el('span', { className: 'sp' }), listBtn(bookPiece(b))), b.why && el('p', { className: 'sum' }, b.why), state, more);
   p.hidden = false; p.scrollTop = 0;
   if (b.author) quietly(more, 'Also by ' + b.author, '/api/author?name=' + encodeURIComponent(b.author), got => got.results.filter(o => o.key !== b.key && bookKey(o) !== bookKey(b) && o.mark !== 'rejected').slice(0, 60).sort((x, y) => !!y.file - !!x.file).slice(0, 8).map(b => newRow(b)));
 }
@@ -94,7 +94,7 @@ function elsewhere() {
 }
 
 /* ---------- the box ---------- */
-const clerkAsk = q => S.sec === 'find' && !S.q ? findAsk(q) : ask(q);   // in the Bookshop the librarian drafts a list; elsewhere it answers
+const clerkAsk = q => S.sec === 'find' && !S.q ? findAsk(q) : ask(q);   // on the wanted list the librarian drafts a list; elsewhere it answers
 const tokensOf = q => Search.parse(q).rest.filter(w => w.length > 2);
 /* the sentence of a highlight that was matched, with the words marked */
 function passage(x, q) {
@@ -119,20 +119,22 @@ function boxRows(q) {
       ...(clerk() ? [{ head: 'Ask the librarian' }, ...[`What should I read next in ${t}?`, `What is missing from ${t}?`, 'Something short for a train journey'].map(x => ({ kind: 'ask', q: x }))] : [])].filter(Boolean);
   }
   const r = engine().query(q, { typing: true }), there = clerk(), asked = r.ask || (Search.isAsk(q) && !r.hits.length), max = innerWidth < 900 ? 5 : 6, strong = r.highlights ? [] : asked ? r.hits.filter(h => h.strong) : r.hits, at = r.highlights ? [] : places(q, r);
-  const known = Box.farFor === q ? Box.far.filter(b => !owned(b) && b.mark !== 'owned' && b.mark !== 'rejected') : [], sure = Box.farFor === q && !Box.busy, guess = r.filters.length > 0 && r.thin;
+  const known = kindOn('book') && Box.farFor === q ? Box.far.filter(b => !owned(b) && b.mark !== 'owned' && b.mark !== 'rejected') : [], sure = Box.farFor === q && !Box.busy, guess = r.filters.length > 0 && r.thin;
   const shown = strong.slice(0, max), said = new Set(shown.map(h => h.quote)), quotes = r.quotes.filter(h => !said.has(h.x)).slice(0, r.highlights ? 12 : 3);
+  const essays = kindOn('essay') && Box.saidFor === q ? Box.said : [], wide = S.server && !r.filters.length && q.length > 1 ? Object.keys(FROM).filter(kindOn).map(k => KNAME[k].toLowerCase()).join(', ') : '';
   const askRow = { kind: 'ask', q }, far = known.slice(0, strong.length > 3 ? 3 : 5), beyond = [far.length ? { head: 'Not on your shelves' } : null, ...far.map(b => ({ kind: 'new', b }))];
   return [asked && there && { head: 'The librarian' }, asked && there && askRow, asked && !there && { note: 'That is a question for the librarian, who is off: see Aa above.' },
     ...(guess ? beyond : []),
     (strong.length || at.length) ? { head: r.filters.length ? `On your shelves: ${r.filters.join(', ')}` : 'On your shelves' } : null, ...at, ...shown.map(h => ({ kind: 'doc', d: h.d, quote: h.quote, q })),
-    strong.length > max && { kind: 'all', q, n: r.hits.length },
+    strong.length > max && { kind: 'all', q, n: r.hits.length, name: `All ${r.hits.length} on your shelves` },
     !strong.length && !at.length && !asked && !quotes.length && { note: r.filters.length ? 'Nothing on your shelves fits that.' : 'Nothing on your shelves by that name.' },
     quotes.length ? { head: 'In your highlights' } : null, ...quotes.map(h => ({ kind: 'quote', d: h.d, x: h.x, q })),
     ...(guess ? [] : beyond),
-    r.far && !far.length && !asked && (Box.lost && Box.farFor === q ? { note: 'The book catalogue did not answer.' } : sure ? !strong.length && !quotes.length && { note: 'The book catalogue does not know it either.' } : { note: 'Looking further', wait: true }),
-    !asked && there && { head: 'Something else' }, !asked && there && askRow].filter(Boolean);
+    ...(essays.length ? [{ head: 'From what you follow' }, ...essays.slice(0, 2).map(p => ({ kind: 'piece', p }))] : []),
+    r.far && !far.length && !asked && !essays.length && kindOn('book') && (Box.lost && Box.farFor === q ? { note: 'The book catalogue did not answer.' } : sure ? !strong.length && !quotes.length && { note: 'The book catalogue does not know it either.' } : { note: 'Looking further', wait: true }),
+    (wide || (!asked && there)) && { head: 'Further' }, wide && { kind: 'all', q, name: `Everything on “${q}”`, note: wide }, !asked && there && askRow].filter(Boolean);
 }
-const rowKey = r => r.kind === 'doc' ? r.d.id : r.kind === 'new' ? 'n' + r.b.key : r.kind === 'place' ? 'p' + r.name : r.kind === 'quote' ? 'q' + r.x : r.kind + (r.q || '');
+const rowKey = r => r.kind === 'doc' ? r.d.id : r.kind === 'piece' ? r.p.key : r.kind === 'all' ? 'all' + r.name : r.kind === 'new' ? 'n' + r.b.key : r.kind === 'place' ? 'p' + r.name : r.kind === 'quote' ? 'q' + r.x : r.kind + (r.q || '');
 function boxPaint(keep) {
   const q = Box.q, rows = boxRows(q), can = rows.filter(r => r.kind); Box.rows = can;
   const was = keep && Box.moved ? can.findIndex(r => rowKey(r) === Box.key) : -1; Box.sel = was >= 0 ? was : 0; let n = -1;
@@ -143,10 +145,10 @@ function boxPaint(keep) {
       r.kind === 'doc' ? [el('span', { className: 'cover thumbc' }, r.d.img && !BAD.has(r.d.img) && el('img', { src: pic(r.d, 60), alt: '', className: 'in' })), tx(r.d.t, [r.d.a || r.d.site, fmtYear(r.d.y)].filter(Boolean).join(' · '), r.quote && passage(r.quote, r.q)), el('span', { className: 'r' }, r.d.p >= .95 ? 'finished' : r.d.p > .01 ? `${Math.round(r.d.p * 100)}%` : r.d.kind !== 'book' ? r.d.kind : '')]
       : r.kind === 'new' ? [thumb(r.b), tx(r.b.title, [r.b.author, r.b.year !== '' && fmtYear(+r.b.year)].filter(Boolean).join(' · ')), el('span', { className: 'r' }, getBtn(r.b))]
       : r.kind === 'quote' ? el('span', { className: 'tx' }, passage(r.x, r.q.replace(/^.*?(highlights?|quotes?|quotations?|passages?|notes?) \w+ /i, '')), el('span', {}, [r.d.t, r.d.a].filter(Boolean).join(' · ')))
-      : r.kind === 'place' ? [tx(r.name), el('span', { className: 'r' }, r.note)] : r.kind === 'all' ? [tx(`All ${r.n} on your shelves`)] : [tx(Box.q ? `Ask the librarian: “${r.q}”` : r.q)]);
+      : r.kind === 'place' ? [tx(r.name), el('span', { className: 'r' }, r.note)] : r.kind === 'piece' ? [tx(r.p.title, under(r.p), r.p.passage && el('span', { className: 'q' }, marked(r.p.passage))), el('span', { className: 'r' }, 'essay')] : r.kind === 'all' ? [tx(r.name), r.note && el('span', { className: 'r' }, r.note)] : [tx(Box.q ? `Ask the librarian: “${r.q}”` : r.q)]);
     row.onpointermove = () => { if (Box.sel !== i) boxSel(i) }; row.onclick = () => boxGo(r); return row;
   });
-  put($('#found'), list); boxSel(Box.sel, true);
+  put($('#kinds'), Box.q && S.server ? kindLine(() => { boxFar(Box.q); boxPaint(true); $('#say').focus() }) : null); put($('#found'), list); boxSel(Box.sel, true);
 }
 function boxSel(i, still) {
   const n = Box.rows.length; if (!n) return; Box.sel = (i + n) % n; Box.key = rowKey(Box.rows[Box.sel]); if (!still) Box.moved = true;
@@ -155,13 +157,15 @@ function boxSel(i, still) {
 }
 function boxGo(r) {
   if (!r) return; const leave = () => boxClose();
-  if (r.kind === 'doc') { leave(); openPeek(r.d.id) } else if (r.kind === 'quote') { leave(); S.mark = r.x; openPeek(r.d.id) } else if (r.kind === 'new') { leave(); openNew(r.b) }
+  if (r.kind === 'doc') { leave(); openPeek(r.d.id) } else if (r.kind === 'quote') { leave(); S.mark = r.x; openPeek(r.d.id) } else if (r.kind === 'new') { leave(); openNew(r.b) } else if (r.kind === 'piece') { leave(); openPiece(r.p) }
   else if (r.kind === 'place') { leave(); go({ q: '', tagf: null, kind: '', stat: '', peek: null, ...r.go }) } else if (r.kind === 'all') { leave(); go({ q: r.q, tagf: null, kind: '', stat: '', peek: null }) }
   else { leave(); clerkAsk(r.q) }
 }
 /* the catalogue: what is kept here at once; and when that is thin and you have stopped typing, Open Library */
 function boxFar(q) {
-  clearTimeout(Box.timer); const seq = ++Box.seq; if (!S.server || q.length < 2) { Box.busy = false; Box.far = []; Box.farFor = q; return }
+  clearTimeout(Box.timer); clearTimeout(Box.timer2); const seq = ++Box.seq;
+  if (S.server && q.length > 2 && kindOn('essay')) Box.timer2 = setTimeout(() => api('/api/essays?q=' + encodeURIComponent(q)).then(a => { if (seq !== Box.seq) return; Box.said = a; Box.saidFor = q; if (Box.open && a.length) boxPaint(true) }).catch(() => {}), 120);
+  if (!S.server || q.length < 2) { Box.busy = false; Box.far = []; Box.farFor = q; return }
   const r = engine().query(q); if (!r.far) { Box.busy = false; Box.far = []; Box.farFor = q; return } const further = r.thin || !r.filters.length;
   const look = remote => api(`/api/search?limit=12&remote=${remote}&q=${encodeURIComponent(q)}`).then(a => { if (seq !== Box.seq) return; Box.far = a.results; Box.farFor = q; Box.lost = !!remote && /did not answer/.test(a.source); Box.busy = !remote && further && a.results.length < 5 && q.length > 3; if (Box.open) boxPaint(true); if (Box.busy) Box.timer = setTimeout(() => look(1), 650) }).catch(() => { if (seq === Box.seq) { Box.busy = false; Box.farFor = q; if (Box.open) boxPaint(true) } });
   Box.busy = true; Box.timer = setTimeout(() => look(0), 90);
@@ -173,16 +177,16 @@ function boxOpen() {
 }
 function boxClose() {
   if (!Box.open) return; Box.open = false; Address.box(false); clearTimeout(Box.timer); Box.seq++; $('#dock').classList.remove('open'); document.documentElement.classList.remove('boxed');
-  const say = $('#say'); say.setAttribute('aria-expanded', 'false'); say.value = ''; say.blur(); put($('#found'));
+  const say = $('#say'); say.setAttribute('aria-expanded', 'false'); say.value = ''; say.blur(); put($('#found')); put($('#kinds'));
 }
 /* after a button among the answers the next letters are a new search, not shortcuts; a phone would only bring its keyboard up */
 function boxFocus() { if (Box.open && !matchMedia('(pointer:coarse)').matches) { $('#say').focus(); $('#say').select() } }
 function boxStart() {
   (window.requestIdleCallback || setTimeout)(engine);   // the index is ready before the first letter
   const say = $('#say'); say.onfocus = boxOpen; say.oninput = boxInput; $('#findBtn').onclick = boxOpen;
-  say.onpaste = e => {   // a list, one title a line: onto the wanted list as it is
+  say.onpaste = e => {   // a list, one title a line: what it is and where it goes is shown first
     const text = e.clipboardData.getData('text'), n = text.split('\n').filter(l => l.trim()).length; if (n < 2 || !S.server) return;
-    e.preventDefault(); boxClose(); findAsk(text); toast(`${n} titles on the list`);
+    e.preventDefault(); boxClose(); bringText(text);
   };
   $('#dock').onsubmit = e => { e.preventDefault(); boxGo(Box.rows[Box.sel]) };
   say.onkeydown = e => {

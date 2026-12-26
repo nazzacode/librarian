@@ -3,25 +3,25 @@
 (root => {
 const PLAIN = { sec: 'all', view: 'shelves', q: '', tagf: null, kind: '', stat: '', group: 'none' };
 const NAMES = { shelves: 'carousel', stack: 'shelves', grid: 'grid', table: 'table', map: 'graph' }, VIEWS = Object.fromEntries(Object.entries(NAMES).map(([k, v]) => [v, k]));
-const PAGES = { find: 'bookshop', review: 'highlights' };
+const PAGES = { find: 'wanted', review: 'highlights', discover: 'discover', lists: 'lists' }, OLD = { bookshop: 'find' }, own = s => !s.q && (!!PAGES[s.sec] || /^(list|discover):/.test(s.sec));   // pages with nothing to filter or sort
 const enc = s => encodeURIComponent(s).replace(/%20/g, '+'), dec = s => decodeURIComponent(String(s).replace(/\+/g, ' '));
 /* state → '#…'. s.fresh = the open page of a book that is not on the shelves */
 function write(s) {
   const [k, v] = s.sec.split(/:(.*)/), page = s.q ? '' : PAGES[s.sec] || (s.sec === 'all' ? '' : v == null ? k : `${k}/${enc(v)}`), some = [];
   const add = (name, x) => { if (x) some.push(`${name}=${enc(x)}`) };
-  add('q', s.q); if (!PAGES[s.sec] || s.q) { if (s.view !== PLAIN.view) add('view', NAMES[s.view]); add('subject', s.tagf); add('kind', s.kind); add('stat', s.stat); if (s.group !== 'none') add('group', s.group) }
-  if (s.sort && !(s.sort === 'pub' && s.dir === 1) && s.sort !== 'rel') add('sort', (s.dir < 0 ? '-' : '') + s.sort);
-  add('book', s.peek); if (s.fresh) add('new', [s.fresh.title, s.fresh.author || ''].join(' / '));
+  add('q', s.q); if (!own(s)) { if (s.view !== PLAIN.view) add('view', NAMES[s.view]); add('subject', s.tagf); add('kind', s.kind); add('stat', s.stat); if (s.group !== 'none') add('group', s.group) }
+  if (!own(s) && s.sort && !(s.sort === 'pub' && s.dir === 1) && s.sort !== 'rel') add('sort', (s.dir < 0 ? '-' : '') + s.sort);
+  add('book', s.peek); if (s.fresh) s.fresh.kind ? add('piece', s.fresh.key) : add('new', [s.fresh.title, s.fresh.author || ''].join(' / '));
   return page || some.length ? '#' + page + (some.length ? '?' + some.join('&') : '') : '';
 }
 /* '#…' → the whole state it stands for, or null when it is not one of ours */
 function read(hash) {
   try {
     const [page, query = ''] = hash.replace(/^#/, '').split('?'), [k, v] = page.split('/'), got = Object.fromEntries(query.split('&').filter(Boolean).map(p => { const i = p.indexOf('='); return [p.slice(0, i), dec(p.slice(i + 1))] }));
-    const sec = !page ? 'all' : Object.keys(PAGES).find(p => PAGES[p] === page) || (v ? `${k}:${dec(v)}` : k === 'new' || k === 'fetched' ? k : null); if (!sec) return null;
+    const sec = !page ? 'all' : Object.keys(PAGES).find(p => PAGES[p] === page) || OLD[page] || (v ? `${k}:${dec(v)}` : k === 'new' || k === 'fetched' ? k : null); if (!sec) return null;
     const cut = (got.new || '').lastIndexOf(' / '), sort = got.sort || '';
     return { ...PLAIN, sec, view: VIEWS[got.view] || PLAIN.view, q: got.q || '', tagf: got.subject || null, kind: got.kind || '', stat: got.stat || '', group: got.group || 'none', peek: got.book || null,
-      fresh: got.new ? { title: cut < 0 ? got.new : got.new.slice(0, cut), author: cut < 0 ? '' : got.new.slice(cut + 3), year: '' } : null, ...(sort && { sort: sort.replace(/^-/, ''), dir: sort[0] === '-' ? -1 : 1 }) };
+      fresh: got.piece ? { key: got.piece, kind: 'unknown', title: '' } : got.new ? { title: cut < 0 ? got.new : got.new.slice(0, cut), author: cut < 0 ? '' : got.new.slice(cut + 3), year: '' } : null, ...(sort && { sort: sort.replace(/^-/, ''), dir: sort[0] === '-' ? -1 : 1 }) };
   } catch { return null }
 }
 const api = { write, read, PLAIN };

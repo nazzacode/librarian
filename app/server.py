@@ -8,6 +8,7 @@ Writes are DRY RUN unless LIBRARIAN_LIVE=1: every change is kept in data/waiting
 data/outbox.jsonl, and nothing is sent to Readwise. The live path below has not been exercised against the real library yet.
 """
 import base64, getpass, gzip, json, os, pathlib, re, shutil, subprocess, sys, threading, time, urllib.error, urllib.parse, urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 APP = pathlib.Path(__file__).resolve().parent
@@ -21,8 +22,8 @@ def demo():
     data.mkdir(parents=True, exist_ok=True)
     for name in ("library.js", "library.json", "enrich.json"):
         shutil.copyfile(ROOT / "demo" / name, data / name)
-    os.environ.update(LIBRARY_DATA=str(data), LIBRARY_DEMO="1", LIBRARY_SYNC_MIN="0")
-    for k in ("LIBRARIAN_LIVE", "LIBRARIAN_UPLOAD", "LIBRARIAN_FETCH_CMD", "LIBRARIAN_WANTED", "LIBRARIAN_INBOX", "LIBRARIAN_OUTBOX", "LIBRARIAN_CATALOGUE"):
+    os.environ.update(LIBRARY_DATA=str(data), LIBRARY_DEMO="1", LIBRARY_SYNC_MIN="0", LIBRARIAN_FOLLOW_MIN="0")
+    for k in ("LIBRARIAN_LIVE", "LIBRARIAN_UPLOAD", "LIBRARIAN_FETCH_CMD", "LIBRARIAN_WANTED", "LIBRARIAN_INBOX", "LIBRARIAN_OUTBOX", "LIBRARIAN_CATALOGUE", "LIBRARIAN_FOLLOW", "LIBRARIAN_LISTS", "LIBRARIAN_TODAY"):
         os.environ.pop(k, None)
 
 
@@ -30,13 +31,16 @@ DEV = "--dev" in sys.argv
 if __name__ == "__main__" and "--demo" in sys.argv:
     demo()
 if __name__ == "__main__" and DEV:                       # for working on it: reads and sends nothing by itself, starts again when a .py is saved
-    os.environ["LIBRARY_SYNC_MIN"] = "0"
+    os.environ["LIBRARY_SYNC_MIN"] = os.environ["LIBRARIAN_FOLLOW_MIN"] = "0"
     for k in ("LIBRARIAN_LIVE", "LIBRARIAN_UPLOAD"):
         os.environ.pop(k, None)
 
 
+PARTS = lambda: [*APP.glob("*.py"), *APP.glob("sources/*.py")]
+
+
 def again_when_saved():
-    stamp = lambda: max(f.stat().st_mtime for f in APP.glob("*.py"))
+    stamp = lambda: max(f.stat().st_mtime for f in PARTS())
     was = stamp()
     while True:
         time.sleep(.5)
@@ -44,15 +48,20 @@ def again_when_saved():
             continue
         was = stamp()
         try:
-            for f in APP.glob("*.py"):
+            for f in PARTS():
                 compile(f.read_text(), str(f), "exec")
         except SyntaxError as e:
             print(f"{e}: still running what was there", flush=True)
             continue
         os.execv(sys.executable, [sys.executable, *sys.argv])
 import catalogue  # noqa: E402
+import bring  # noqa: E402
 import changes  # noqa: E402
+import discover  # noqa: E402
+import follow  # noqa: E402
 import images  # noqa: E402
+import lists  # noqa: E402
+import look  # noqa: E402
 import paths  # noqa: E402
 import providers  # noqa: E402
 import similar  # noqa: E402
@@ -253,10 +262,57 @@ def get_book(item):
     return result
 
 
+def following(b):
+    """{address, name?} follow it · {all: true} everything suggested · {drop: id} · {refresh: true} → {sources, suggestions, added?, note?}"""
+    out = {}
+    if b.get("address"):
+        out["added"] = follow.add(b["address"], b.get("name") or "")
+    elif b.get("all"):   # each on its own: one that is down must not lose the rest
+        def one(s):
+            try:
+                follow.add(s["address"])
+            except follow.Quiet as e:
+                return f"{s['name']} {e}"
+        with ThreadPoolExecutor(5) as pool:
+            out["note"] = ". ".join(n for n in pool.map(one, follow.suggestions()) if n)
+    elif b.get("drop"):
+        follow.drop(b["drop"])
+    elif b.get("refresh"):
+        out["new"] = follow.refresh(force=True)
+    return {**out, "sources": follow.sources(), "suggestions": follow.suggestions()}
+
+
+def today(q, b):
+    """What Discover shows. POST {pass|unpass|opened: key} · {more} · {ask: true} asks Open Library for books near yours · {picture: true}"""
+    for k, f in (("pass", lambda k: follow.mark(k, "passed")), ("unpass", follow.unpass), ("opened", lambda k: follow.mark(k, "opened"))):
+        if b.get(k):
+            f(b[k])
+            return {"ok": True}
+    return {**discover.today(library()["docs"], lists.load(), more=bool(b.get("more")), ask=bool(b.get("ask")), pic=bool(b.get("picture"))), "sources": follow.sources(), "suggestions": follow.suggestions()}
+
+
+def piece_picture(p, w):
+    """A piece's small picture on this disk: a sample one, a cover, or a copy made of the original. Only of pieces the server itself has met."""
+    url = (p or {}).get("img") or ""
+    if url.startswith("demo:"):
+        name = re.sub(r"[^a-z0-9-]", "", url[5:]) + ".webp"
+        return next((f for d in ("covers", "pictures") if (f := ROOT / "demo" / d / name).is_file()), None)
+    if url.startswith("/api/cover?"):
+        return catalogue.cover_file(urllib.parse.parse_qs(urllib.parse.urlsplit(url).query).get("k", [""])[0])
+    if p.get("doc") and not url:
+        return piece_picture({"img": pictures().get(p["doc"], "")}, w)
+    return look.picture(url, w) if url.startswith("http") else None
+
+
+def item_met(key):
+    """A piece by its key: followed, found, or on a list."""
+    return follow.known(key) or next((i for l in lists.load() for i in l["items"] if i["key"] == key), None)
+
+
 ROUTES = {
     ("GET", "/api/health"): lambda q, b: {"ok": True, "mode": "live" if LIVE else "dry-run", "upload": "live" if upload.live() else "off", "provider": providers.active().name, "inbox": str(wanted.INBOX).replace(str(pathlib.Path.home()), "~", 1),
                                              "demo": paths.DEMO, "dev": DEV, "librarian": librarian(), "library": int(sync.BUILT.stat().st_mtime) if sync.BUILT.exists() else 0, "synced": int(sync.state().get("since", 0)), "version": VERSION,
-                                             "build": round(max((APP / f).stat().st_mtime for f in ("index.html", "app.css", "app.js", "box.js", "search.js", "window.js", "pick.js", "edits.js", "address.js")), 2)},
+                                             "build": round(max((APP / f).stat().st_mtime for f in ("index.html", "app.css", "beyond.css", "app.js", "box.js", "search.js", "window.js", "pick.js", "edits.js", "address.js", "piece.js", "look.js", "discover.js", "lists.js", "bring.js", "keys.js")), 2)},
     ("GET", "/api/catalogue"): lambda q, b: providers.active().search(q.get("q", [""])[0]),
     ("GET", "/api/outbox"): lambda q, b: [json.loads(l) for l in OUTBOX.read_text().splitlines()][-50:] if OUTBOX.exists() else [],
     ("POST", "/api/write"): lambda q, b: write(b),
@@ -276,6 +332,16 @@ ROUTES = {
     ("GET", "/api/upload"): lambda q, b: upload.plan(),
     ("POST", "/api/upload"): lambda q, b: upload.send_rows(b.get("ids")),
     ("POST", "/api/wanted"): lambda q, b: wanted.handle(b),
+    # beyond the shelves (docs/discovery.md)
+    ("GET", "/api/discover"): today,
+    ("POST", "/api/discover"): today,
+    ("POST", "/api/follow"): lambda q, b: following(b),
+    ("GET", "/api/look"): lambda q, b: look.ask(q.get("from", [""])[0], q.get("q", [""])[0], min(int(q.get("n", ["8"])[0]), 24)),
+    ("GET", "/api/essays"): lambda q, b: follow.search(q.get("q", [""])[0], 3, typing=True),   # as you type: only what is here
+    ("GET", "/api/piece"): lambda q, b: follow.known(q.get("k", [""])[0], opening=True) or item_met(q.get("k", [""])[0]) or {},
+    ("GET", "/api/lists"): lambda q, b: lists.load(),
+    ("POST", "/api/lists"): lambda q, b: lists.handle(b),
+    ("POST", "/api/understand"): lambda q, b: bring.understand(b),
 }
 
 
@@ -356,6 +422,8 @@ class Handler(BaseHTTPRequestHandler):
             n = int(self.headers.get("Content-Length") or 0)
             body = json.loads(self.rfile.read(n)) if n else {}
             code, out = 200, route(urllib.parse.parse_qs(url.query), body)
+        except follow.Quiet as e:   # something to say, not a fault
+            code, out = 422, {"error": str(e)}
         except Exception as e:  # report to the UI rather than drop the connection
             code, out = 500, {"error": str(e)[:300] if isinstance(e, RuntimeError) else f"{type(e).__name__}: {e}"[:300]}
         data = json.dumps(out, ensure_ascii=False).encode()
@@ -383,6 +451,36 @@ class Handler(BaseHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(data)
 
+    def piece_file(self):
+        """GET /api/pic?k=<piece key>&w= → its picture, small. Asked for here, so that no museum or newsletter sees your browser."""
+        q = urllib.parse.parse_qs(urllib.parse.urlsplit(self.path).query)
+        p = item_met(q.get("k", [""])[0])
+        try:
+            path = p and piece_picture(p, int(q.get("w", ["320"])[0]))
+        except Exception:
+            path = None
+        if not path:
+            return self.send_error(404)
+        self.body(200, path.read_bytes(), "image/jpeg" if path.suffix == ".jpg" else "image/webp", Cache_Control="max-age=86400")
+
+    def list_file(self):
+        """GET /api/lists/file?id=&as=md|html → a list to take elsewhere."""
+        q = urllib.parse.parse_qs(urllib.parse.urlsplit(self.path).query)
+        one = next((l for l in lists.load() if l["id"] == q.get("id", [""])[0]), None)
+        if not one:
+            return self.send_error(404)
+
+        def small(i):
+            try:
+                return (f := piece_picture(i, 320)) and f.stat().st_size < 400_000 and f
+            except Exception:
+                return None
+        web = q.get("as", [""])[0] == "html"
+        data = lists.page(one, small) if web else lists.markdown(one)
+        name = urllib.parse.quote(lists.filename(one, "html" if web else "md"))
+        self.body(200, data.encode(), "text/html; charset=utf-8" if web else "text/markdown; charset=utf-8", Content_Disposition=f"attachment; filename*=UTF-8''{name}", X_Content_Type_Options="nosniff", Cache_Control="no-store",
+                  Content_Security_Policy="default-src 'none'; style-src 'unsafe-inline'; img-src data:")
+
     def book_file(self):
         """GET /api/file?id=<wanted row> → the fetched book. /api/file/cover?id= → the picture inside it. Only files in the inbox folder."""
         url = urllib.parse.urlparse(self.path)
@@ -403,6 +501,10 @@ class Handler(BaseHTTPRequestHandler):
             return self.book_file()
         if self.path.startswith("/api/cover?"):
             return self.cover()
+        if self.path.startswith("/api/pic?"):
+            return self.piece_file()
+        if self.path.startswith("/api/lists/file?"):
+            return self.list_file()
         if self.path.startswith("/api/img?"):
             return self.picture()
         self.api("GET") or self.static()
@@ -416,7 +518,7 @@ class Handler(BaseHTTPRequestHandler):
 
     def log_message(self, fmt, *args):
         line = str(args[0] if args else "")
-        if "/api/" in line and "/api/img" not in line and "/api/health" not in line:
+        if "/api/" in line and "/api/img" not in line and "/api/pic" not in line and "/api/health" not in line:
             super().log_message(fmt, *args)
 
 
@@ -431,6 +533,11 @@ if __name__ == "__main__":
         changes.start(send)
     threading.Thread(target=catalogue.start, daemon=True).start()
     threading.Thread(target=sync.loop, args=(lambda: images.MAGICK and images.warm(list(pictures().values())),), daemon=True).start()
+    if paths.DEMO:
+        follow.seed()
+        if not wanted.FILE.exists():
+            wanted.add(json.loads((ROOT / "demo/wanted.json").read_text()))
+    threading.Thread(target=follow.loop, daemon=True).start()
     if DEV:
         threading.Thread(target=again_when_saved, daemon=True).start()
     ThreadingHTTPServer(("127.0.0.1", port), Handler).serve_forever()

@@ -36,5 +36,5 @@ function pickBar() {
   const none = el('button', { className: 'quiet' }, 'Clear'); none.onclick = pickNone;
   return el('div', { className: 'ctl picks' }, el('span', {}, `${ds.length} ticked`),
     act('Mark as read', d => d.p < .95 && { p: 1 }, 'marked as read') || act('Mark as unread', d => d.p >= .95 && { p: 0 }, 'marked as unread'), act('Shortlist', d => d.loc !== 'shortlist' && { loc: 'shortlist' }, 'on the shortlist'),
-    act('Archive', d => d.loc !== 'archive' && { loc: 'archive' }, 'archived'), act('Favourite', d => !d.tags.includes('fave') && { tags: [...d.tags, 'fave'] }, 'favourited'), tag, none);
+    act('Archive', d => d.loc !== 'archive' && { loc: 'archive' }, 'archived'), act('Favourite', d => !d.tags.includes('fave') && { tags: [...d.tags, 'fave'] }, 'favourited'), quietBtn('List', e => pickList(ds.map(docPiece), e.currentTarget)), tag, none);
 }

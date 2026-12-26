@@ -8,8 +8,8 @@ host=homeserver
 if [ "${1:-}" = --to ]; then v=$2; else
   [ -z "$(git status --porcelain)" ] || { echo "commit first" >&2; exit 1; }
   v=${1:-$(cat VERSION)}
-  python3 tests/test_app.py & a=$!; python3 tests/test_backend.py & b=$!; wait $a; wait $b
-  for f in app box search sw window pick edits address; do node --check app/$f.js; done; node tests/search.mjs; node --test tests/front.mjs; node tests/browser.mjs
+  python3 tests/test_app.py & a=$!; python3 tests/test_backend.py & b=$!; python3 tests/test_beyond.py & c=$!; wait $a; wait $b; wait $c
+  for f in app box search sw window pick edits address piece look lists discover bring keys; do node --check app/$f.js; done; node tests/search.mjs; node --test tests/front.mjs; node tests/browser.mjs
   if [ "$v" != "$(cat VERSION)" ]; then echo "$v" > VERSION; git commit -qm "release $v" VERSION; fi
   git rev-parse -q --verify "refs/tags/v$v" >/dev/null || git tag -a "v$v" -m "Library $v"
   git push -q origin HEAD "refs/tags/v$v"

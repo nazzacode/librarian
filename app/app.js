@@ -128,11 +128,11 @@ const secTest = sec => {
   if (k === 'tag') return d => d.tags.includes(v) || topics(d).includes(v);
   return d => d.loc !== 'archive';
 };
-const secTitle = sec => { const [k, v] = sec.split(/:(.*)/); return k === 'kind' ? KIND[v] : k === 'status' ? STATUS[v] : k === 'all' ? 'Library' : k === 'new' ? 'New' : k === 'fetched' ? 'Just fetched' : k === 'tag' ? label(v) : SHELFNAME[v] || v };
+const secTitle = sec => { const [k, v] = sec.split(/:(.*)/); return k === 'kind' ? KIND[v] : k === 'status' ? STATUS[v] : k === 'all' ? 'Library' : k === 'new' ? 'New' : k === 'fetched' ? 'Just fetched' : k === 'find' ? 'Wanted' : k === 'discover' ? 'Discover' : k === 'lists' ? 'Lists' : k === 'list' ? (listOf(v) || { name: 'List' }).name : k === 'tag' ? label(v) : SHELFNAME[v] || v };
 /* a search: the books that match, best first (search.js). Asked for several times in one redraw, so kept */
 const found = q => { if (found.q !== q || found.for !== engine.it) { found.list = engine().query(q).hits.map(h => h.d); found.q = q; found.for = engine.it; found.at = new Map(found.list.map((d, i) => [d.id, i])) } return found.list };
 const sorted = list => { const l = list.slice().sort(SORTS[S.sort][1]); return S.dir < 0 ? l.reverse() : l };
-const special = () => !S.q && (S.sec === 'review' || S.sec === 'find');
+const special = () => !S.q && (['review', 'find', 'discover', 'discover:following', 'lists'].includes(S.sec) || S.sec.startsWith('list:'));   // pages of their own, not a set of books
 const scope = () => { const q = S.q.trim(), only = d => (!S.kind || d.kind === S.kind) && (!S.stat || (S.stat === 'unread' ? d.p <= .01 : status(d) === S.stat)); return (q ? found(q) : LIB.docs.filter(secTest(S.sec))).filter(only) };
 const current = () => sorted(scope().filter(d => !S.tagf || topics(d).includes(S.tagf)));
 /* the subjects that divide a set of books: common, but not on everything, and not the shelf's own name */
@@ -272,7 +272,7 @@ function book(d) {
   b.onkeydown = e => { if (e.target !== b) return; if (e.key === 'Enter') openPeek(d.id, c); if (e.key === ' ' && S.view === 'grid') { e.preventDefault(); pickOne(d, e) } };
   b.oncontextmenu = e => { if (S.view === 'grid' && matchMedia('(pointer:coarse)').matches) { e.preventDefault(); pickOne(d, e) } };   // a long press
   b.onpointerenter = () => { late(); quoteHover(d) }; b.onfocus = late; b.onpointerleave = () => quoteHover(null);
-  return b;
+  return holds(b, d);
 }
 const anchor = m => 'm-' + String(m).replace(/\W/g, '');
 function grouped(list) {
@@ -315,7 +315,7 @@ function arrows(e, box, n) {
 function ghost(b) {
   const have = owned(b); if (have) return book(have);
   const n = el('article', { className: 'book', tabIndex: 0, title: b.why || '' }, el('div', { className: 'cover type ghost' }, el('b', {}, b.title), el('span', {}, b.author), getBtn(b)), el('div', { className: 'cap' }, el('span', {}, b.why || 'Not on your shelves')));
-  n.onclick = () => openNew(b); n.onkeydown = e => { if (e.key === 'Enter' && e.target === n) openNew(b) }; return n;
+  n.onclick = () => openNew(b); n.onkeydown = e => { if (e.key === 'Enter' && e.target === n) openNew(b) }; return holds(n, b);
 }
 function pickNav(names, i, pick) {
   const nav = el('nav', { className: 'pick' }, names.map(([name, count], k) => { const b = el('button', { 'aria-pressed': String(k === i) }, name, el('i', {}, String(count))); b.onclick = () => pick(k); return b }));
@@ -384,7 +384,7 @@ function flow(list, o = {}) {
   fit();
   let cur = Math.min((flow.at || {})[key] ?? (o.start === 0 ? 0 : Math.min(reach - 1, Math.floor((n - 1) / 2))), n - 1), target = cur, raf = 0, shown = -1, over = false, swiped = false;
   /* a cover is made when it comes near and taken away when it is far off: the shelf may hold thousands */
-  const items = new Map(), make = i => { const d = list[i], c = cover(d, { w: W }), im = c.querySelector('img'); if (im) im.loading = 'eager'; c.classList.add('fl'); c.onpointerenter = () => lateActs(c, d); c.onclick = () => swiped ? 0 : i === Math.round(target) ? openPeek(d.id, c) : to(i); items.set(i, c); stage.append(c); return c };
+  const items = new Map(), make = i => { const d = list[i], c = cover(d, { w: W }), im = c.querySelector('img'); if (im) im.loading = 'eager'; c.classList.add('fl'); c.onpointerenter = () => lateActs(c, d); c.onclick = () => swiped ? 0 : i === Math.round(target) ? openPeek(d.id, c) : to(i); holds(c, d); items.set(i, c); stage.append(c); return c };
   const x = a => a <= 1 ? a * W * .86 : W * .86 + (a - 1) * W * gap;   // room round the middle, then an even fan
   const lit = lab('light') === 'Lit';
   const place = () => {
@@ -641,7 +641,7 @@ function rail() {
     return [el('div', { className: 'fold' }, arrow, head), open && el('div', { className: 'kids' }, kids)];
   };
   const shelf = s => { const x = LIB.shelves.find(o => o.name === s); return x && sec(SHELFNAME[s] || s, 'shelf:' + s, live(x.ids)) };
-  const here = areaOf(S.sec), imp = item('Import a file', {}, null, false); imp.onclick = () => $('#file').click();
+  const here = areaOf(S.sec), imp = item('Bring something in', {}, null, false); imp.onclick = () => bringOpen();
   const pin = el('button', { className: 'pin', 'aria-pressed': String(S.railPin), title: S.railPin ? 'Let it close when you click away' : 'Keep it open' }, S.railPin ? 'Pinned' : 'Pin'); pin.onclick = () => { S.railPin = !S.railPin; store.set('railPin', S.railPin); render() };
   put($('#railList'), pin,
     AREAS.map(a => fold(a[0], a[1].map(shelf), { sec: 'area:' + a[0], view: toGrid() }, here === a || a[0] === 'Literature')), el('hr'),
@@ -769,6 +769,8 @@ function scrub(list) {
   }
   put($('#scrub'), marks.length > 40 ? [] : marks.map(([label, id]) => { const b = el('button', { title: label }, String(label).length > 11 ? String(label).slice(0, 10) + '…' : label); b.onclick = () => typeof id === 'number' ? VIEW.go(id) : document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' }); return b }));
 }
+/* a message with things to do about it: [[name, do]] */
+function toastDo(text, some) { toast(text); const t = $('#toast'); some.forEach(([name, fn]) => { const b = el('button', {}, name); b.onclick = () => { t.hidden = true; fn() }; t.append(b) }); clearTimeout(toast.t); toast.t = setTimeout(() => t.hidden = true, some.length ? 7000 : 2600) }
 function toast(text, undo) { const t = $('#toast'), b = undo && el('button', {}, 'Undo'); if (b) b.onclick = undo; put(t, text, b); t.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => t.hidden = true, undo ? 8000 : 2600) }
 
 /* ---------- book panel: one page, notebook and all ---------- */
@@ -824,7 +826,9 @@ const peek = () => { drawPeek(); Address.show(S) };
 function drawPeek() {
   const p = $('#peek'), d = byId[S.peek], b = !d && S.fresh;
   $('#veil').hidden = !(b || (d && S.wide));
-  if (b) { if (p.dataset.id !== 'new:' + b.title) { p.className = 'peek wide'; p.dataset.id = 'new:' + b.title; p.setAttribute('aria-label', b.title); newBook(p, b); held(p, true); into(p) } return }
+  if (b && b.kind === 'unknown') { S.fresh = { ...b, kind: 'waiting' }; api('/api/piece?k=' + encodeURIComponent(b.key)).then(got => { if (S.fresh && S.fresh.key === b.key) { S.fresh = null; if (got.key) openPiece(got); else peek() } }).catch(() => {}); return }   // a reload, or a link
+  if (b && b.kind === 'waiting') return;
+  if (b) { const at = 'new:' + (b.key || '') + b.title; if (p.dataset.id !== at) { p.className = 'peek wide' + (b.kind ? ' piece is-' + b.kind : ''); p.dataset.id = at; p.setAttribute('aria-label', b.title); (b.kind ? piecePage : newBook)(p, b); held(p, true); into(p) } return }
   if (!d) { if (!p.hidden) { p.hidden = true; p.dataset.id = ''; kinRow.of = null; out() } return }
   const fresh = p.dataset.id !== d.id, keep = fresh ? 0 : p.scrollTop;
   p.className = 'peek' + (S.wide ? ' wide' : '') + (fresh ? '' : ' still'); p.dataset.id = d.id; p.setAttribute('aria-label', d.t);
@@ -853,7 +857,7 @@ function drawPeek() {
     el('div', { className: 'hero' }, cover(d), el('div', {}, d.kind !== 'book' && el('div', { className: 'kindtag' }, d.kind), editable(el('h2', {}, d.t), d, 't', 'title'), by, stars)),
     el('div', { className: 'do' }, el('a', { className: 'pill', href: d.file || d.url, target: '_blank', rel: 'noopener' }, d.file ? 'Open the file' : 'Open in Reader'), btn(d.p < .95 ? 'Mark as read' : 'Mark as unread', () => markRead(d, d.p < .95)), el('span', { className: 'sp' }),
       d.loc !== 'shortlist' ? link('Shortlist', () => setLoc(d, 'shortlist')) : link('Unshortlist', () => setLoc(d, 'later')),
-      d.loc !== 'archive' ? link('Archive', () => setLoc(d, 'archive')) : link('Unarchive', () => setLoc(d, 'later')),
+      listBtn(docPiece(d)), d.loc !== 'archive' ? link('Archive', () => setLoc(d, 'archive')) : link('Unarchive', () => setLoc(d, 'later')),
       d.a && link(others > 1 ? `All ${others} by ${d.a.split(',')[0]}` : 'Author', () => go({ sec: 'author:' + d.a, q: '', tagf: null, peek: null, view: toGrid() }))),
     chips, d.sum && el('p', { className: 'sum' }, d.sum), facts,
     kinRow(d),
@@ -873,7 +877,7 @@ const wActive = r => ['queued', 'searching', 'fetching', 'sending'].includes(r.s
 const wantSet = rows => {
   rows = Array.isArray(rows) ? rows : [];
   for (const r of rows) { const was = W.rows.find(o => o.id === r.id); if (was && was.status !== r.status && ['inbox', 'sent', 'wish', 'unreached', 'missing', 'failed'].includes(r.status)) toast(r.status === 'inbox' ? `${r.title} is on your shelves` : `${r.title}: ${WSTAT[r.status].toLowerCase()}`) }
-  W.rows = rows; if (shelve(rows) && !special()) { render(); if (Box.open) boxPaint(true) } wantPaint(); liveGets(); wantPoll(); chrome();
+  W.rows = rows; if (shelve(rows) && !special()) { render(); if (Box.open) boxPaint(true) } else if (S.sec === 'lists' && !S.q) render(); wantPaint(); liveGets(); wantPoll(); chrome();
 };
 const wantPost = body => api('/api/wanted', body).then(wantSet).catch(e => toast('The wanted list could not be saved: ' + e.message));
 const wantLoad = () => S.server ? api('/api/wanted').then(wantSet).catch(() => {}) : wantPaint();
@@ -887,7 +891,7 @@ async function findAsk(q) {
   catch (e) { W.busy = ''; W.say = 'I could not put a list together just now. ' + e.message; wantPaint() }
 }
 const FIND_IDEAS = ['The fifty novels every shelf should have', 'Short, readable histories of Japan', 'More like the books I rated five stars', 'The best three books on bureaucracy'];
-const find = () => { setTimeout(wantLoad, 0); return el('section', { className: 'findpage' }, el('div', { id: 'want' })) };
+const find = () => { setTimeout(wantLoad, 0); const crumb = el('button', { className: 'crumb' }, 'Lists', el('i', {}, '/')); crumb.onclick = () => go({ sec: 'lists' }); return el('section', { className: 'findpage' }, el('div', { className: 'bhead' }, el('h1', {}, crumb, 'Wanted')), el('div', { id: 'want' })) };
 function wantPaint() {
   const box = $('#want'); if (!box) return;
   const rows = W.rows.map(r => ({ ...r, have: owned(r) }));
@@ -985,7 +989,8 @@ async function ask(q) {
 
 /* ---------- render + routing ---------- */
 function chrome() {
-  $('#navLib').setAttribute('aria-pressed', String(S.sec !== 'find' || !!S.q)); $('#navFind').setAttribute('aria-pressed', String(S.sec === 'find' && !S.q)); { const going = W.rows.filter(wActive).length; $('#navFind').textContent = going ? `Bookshop · fetching ${going}` : 'Bookshop' }
+  const inLists = !S.q && (listsPage() || S.sec === 'find'), inDiscover = !S.q && discovering(), going = W.rows.filter(wActive).length;
+  $('#navLib').setAttribute('aria-pressed', String(!inLists && !inDiscover)); $('#navDiscover').setAttribute('aria-pressed', String(inDiscover)); $('#navLists').setAttribute('aria-pressed', String(inLists)); $('#navLists').textContent = going ? `Lists · fetching ${going}` : 'Lists';
   const o = $('#outboxBtn'), n = waiting().length; o.hidden = !n; put(o, `${n} ${live() ? 'on the way' : 'saved'}`, !live() && el('span', {}, ' here')); o.title = live() ? 'On the way to Readwise' : 'Changes kept here, not sent to Readwise';
 }
 function render() {
@@ -997,17 +1002,23 @@ function render() {
   rail(); rail.shut(); chrome();
   if (special()) {
     quote([]); put($('#head')); put($('#guide')); put($('#scrub'));
-    if (S.sec === 'find' && $('#want')) wantPaint(); else put($('#content'), S.sec === 'review' ? review() : find());
+    if (S.sec === 'find' && $('#want')) wantPaint(); else put($('#content'), S.sec === 'review' ? review() : S.sec === 'find' ? find() : S.sec === 'lists' ? listsIndex() : discovering() ? discoverPage() : listPage(listOf(S.sec.slice(5))));
     return peek();
   }
   const list = current(), view = S.q && S.view === 'shelves' ? 'grid' : S.view, home = isHome();
   head(list, home); guide(home); quote(list);
   VIEW = null; refresh.ids = list.map(d => d.id).join();
-  put($('#content'), !list.length ? el('p', { className: 'empty' }, S.q ? 'Nothing on your shelves matches.' : 'Nothing here yet.') : view === 'grid' ? grid(list) : view === 'shelves' ? shelves(list) : view === 'map' ? map(list) : view === 'stack' ? stack(list) : table(list));
+  put($('#content'), !list.length ? S.q && S.server ? null : el('p', { className: 'empty' }, S.q ? 'Nothing on your shelves matches.' : 'Nothing here yet.') : view === 'grid' ? grid(list) : view === 'shelves' ? shelves(list) : view === 'map' ? map(list) : view === 'stack' ? stack(list) : table(list));
   if (VIEW) VIEW.ready();
-  const further = elsewhere(); if (further) $('#content').append(further);
+  if (S.q) searchTail(list, view); else { const more = elsewhere(); if (more) $('#content').append(more) }
   scrub(list);
   peek();
+}
+/* under a search: two lines of your own books, then what else there is, by kind (look.js) */
+function searchTail(list, view) {
+  const box = $('#content'), books = kindOn('book') && elsewhere(), more = further(S.q.trim());
+  if (view === 'grid' && S.allof !== S.q && list.length) { const n = colsAt(S.cw, box.clientWidth) * 2; if (list.length > n + 2) { VIEW.set(list.slice(0, n)); box.append(el('p', { className: 'all' }, quietBtn(`All ${list.length} on your shelves`, () => { S.allof = S.q; render() }))) } }
+  if (books) box.append(books); if (more) box.append(more);
 }
 function go(patch) {
   if (['sec', 'view', 'q', 'tagf'].some(k => k in patch && patch[k] !== S[k])) Pick.ids.clear();
@@ -1022,12 +1033,14 @@ function go(patch) {
   else if ('sort' in patch || 'dir' in patch) { if (S.sorts[sortKey()]) { S.sorts[sortKey()] = [S.sort, S.dir]; store.set('sorts', S.sorts) } else { S.gsort = [S.sort, S.dir]; store.set('gsort', S.gsort) } }
   else if (sortKey() !== was) sortFor();
   store.set('view', S.view); if (innerWidth <= 900) S.railOpen = false;   // on a phone the sidebar is a drawer
+  if (moved && S.sec === 'discover' && !S.q) discoverLoad();
   const swap = () => { render(); if (moved) scrollTo(0, 0) };
   swap();
 }
 
 $('#navLib').onclick = $('#home').onclick = e => { e.preventDefault(); go({ sec: 'all', view: 'shelves', q: '', tagf: null, peek: null }) };
-$('#navFind').onclick = () => go({ sec: 'find', q: '', tagf: null, peek: null });
+const toPage = sec => () => go({ sec, q: '', tagf: null, peek: null, fresh: null });
+$('#navDiscover').onclick = toPage('discover'); $('#navLists').onclick = toPage('lists');
 const railToggle = () => { S.railOpen = !S.railOpen; if (innerWidth > 900) store.set('railOpen', S.railOpen); render() };
 $('#railBtn').onclick = railToggle;
 $('#skip').onclick = () => $('#content [tabindex="0"]')?.focus();
@@ -1068,15 +1081,7 @@ const settings = e => {
 $('#typeBtn').onclick = settings;
 const faceMenu = () => menuOf({}, 'Titles in', Object.keys(FACES).map(name => ({ label: name, on: store.get('face', 'Newsreader') === name, keep: true, do: () => { face(name); faceMenu() } })));
 const labMenu = () => menuOf({}, '', Object.entries(LAB).flatMap(([k, [name, opts]]) => [{ head: name }, ...opts.map(o => ({ label: o, on: lab(k) === o, keep: true, do: () => { S.lab[k] = o; store.set('lab', S.lab); applyLab(); render(); labMenu() } }))]));
-$('#file').onchange = async e => {   // files from this computer → the inbox folder → Reader (when uploads are on)
-  const files = [...e.target.files]; e.target.value = ''; if (!files.length) return; if (!S.server) return toast('Start the server to bring files in');
-  for (const f of files) {
-    toast(`Bringing in ${f.name}`);
-    try { const data = await new Promise((ok, no) => { const r = new FileReader(); r.onload = () => ok(r.result.split(',')[1]); r.onerror = no; r.readAsDataURL(f) }); wantSet(await api('/api/import', { name: f.name, data })); toast(`${f.name}: in the inbox folder`) }
-    catch (err) { toast(`${f.name} could not be brought in: ${err.message}`) }
-  }
-  go({ sec: 'find', q: '', tagf: null, peek: null });
-};
+$('#file').onchange = e => { const files = [...e.target.files]; e.target.value = ''; if (files.length) bringFiles(files) };   // files from this computer: what they are is shown first (bring.js)
 /* the changes that are not in Readwise, in words, each with a way back */
 $('#outboxBtn').onclick = e => {
   const m = $('#menu'), at = e.currentTarget, list = waiting().slice().reverse(), off = list.filter(x => x.off).length;
@@ -1100,26 +1105,28 @@ let wheelSum = 0, wheelAt = 0;   // a trackpad pinch sends dozens of small event
 addEventListener('wheel', e => { if (!e.ctrlKey || S.view === 'table' || special()) return; e.preventDefault(); wheelSum = Math.sign(wheelSum) === Math.sign(e.deltaY) ? wheelSum + e.deltaY : e.deltaY; if (Math.abs(wheelSum) < 30 || e.timeStamp - wheelAt < 70) return; wheelAt = e.timeStamp; wheelSum = 0; zoomStep(-Math.sign(e.deltaY), { x: e.clientX, y: e.clientY }) }, { passive: false });
 addEventListener('click', e => {
   if (!document.contains(e.target)) return;
-  const m = $('#menu'); if (!m.hidden && !m.contains(e.target) && !e.target.closest('.quiet,th,#outboxBtn,.tog')) m.hidden = true;
+  const m = $('#menu'); if (!m.hidden && !m.contains(e.target) && !e.target.closest('.quiet,th,#outboxBtn,.tog,#toast')) m.hidden = true;
   if (S.railOpen && !S.railPin && !e.target.closest('#rail,#railBtn,#menu')) { S.railOpen = false; store.set('railOpen', false); document.documentElement.classList.add('norail'); rail.shut() }
   if (S.desk && document.contains(e.target) && !e.target.closest('#desk,.prompt,#dock,#peek,#menu')) { S.desk = false; desk() }
 });
 addEventListener('keydown', e => {
   const typing = /INPUT|TEXTAREA/.test(document.activeElement.tagName) || document.activeElement.isContentEditable;
   if (e.key === 'Escape') {
+    if (!$('#help').hidden) return helpShow(false); if (!$('#bring').hidden) return bringShut();
     if (!$('#menu').hidden) $('#menu').hidden = true; else if (S.peek || S.fresh) return closePeek(); else if (Pick.ids.size) pickNone(); else if (S.desk) { S.desk = false; desk() } else if (S.q) go({ q: '' }); else if (S.tagf) go({ tagf: null }); else if (S.stat || S.kind) go({ stat: '', kind: '' });
     document.activeElement.blur(); return;
   }
   if (e.key === 'k' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); return boxOpen() }
   if (Box.open && !typing && e.key.length === 1 && !e.ctrlKey && !e.metaKey && !e.altKey && e.key !== ' ') return $('#say').focus();   // letters go to the open search box, never to the shortcuts below
   if (typing || Box.open || e.metaKey || e.ctrlKey || e.altKey) return;
+  if (moreKeys(e)) return e.preventDefault();
   if ((e.key === 'Enter' || e.key === ' ') && document.activeElement === document.body && !S.peek && !S.fresh && !special() && $('#content .stage') && flow.open) { e.preventDefault(); return flow.open() }
   if (e.key === '/') { e.preventDefault(); boxOpen() }
   const view = Object.keys(VKEY).find(v => VKEY[v] === e.key); if (view && (view !== 'map' || S.exp)) go({ view });
   if (e.key === 'f') { e.preventDefault(); go({ sec: 'find', q: '', tagf: null, peek: null }) }
   if (e.key === '[') railToggle();
   if (e.key === '=' || e.key === '+') zoomStep(1); if (e.key === '-') zoomStep(-1);
-  if (e.key === 'l' && clerk()) { S.desk = !S.desk; desk() }
+  if (e.key === 'a' && clerk()) { S.desk = !S.desk; desk() }
   if (S.sec === 'review') { if (e.key === 'ArrowRight') review.step(1); if (e.key === 'ArrowLeft') review.step(-1); if (e.key === 'c') { S.cloze = !S.cloze; store.set('cloze', S.cloze); render() } if (e.key === ' ') { e.preventDefault(); review.reveal() } }
   else if (['shelves', 'stack'].includes(S.view) && !special() && !S.peek && flow.step) { if (e.key === 'ArrowRight') flow.step(1); if (e.key === 'ArrowLeft') flow.step(-1); if (S.view === 'shelves' && !S.q && flow.shelf && (e.key === 'ArrowDown' || e.key === 'ArrowUp')) { e.preventDefault(); flow.shelf(e.key === 'ArrowDown' ? 1 : -1) } }
   else if ($('#quote .quote')) { if (e.key === 'ArrowRight') { Q.held = null; Q.i++; quoteShow() } if (e.key === 'ArrowLeft') { Q.held = null; Q.i--; quoteShow() } }
@@ -1141,12 +1148,12 @@ const wake = () => { document.documentElement.classList.remove('idle'); clearTim
 ['pointermove', 'keydown', 'wheel', 'pointerdown'].forEach(ev => addEventListener(ev, wake, { passive: true })); wake();
 let wide0 = innerWidth;   // a phone changes its height as you scroll; only a change of width redraws there
 addEventListener('resize', () => { if (matchMedia('(pointer:coarse)').matches && innerWidth === wide0) return; wide0 = innerWidth; clearTimeout(render.t); render.t = setTimeout(render, 150) });
-api('/api/health').then(h => { S.server = h; chrome(); rail(); sampleLine(); wantLoad(); hand(); if (S.peek) { kinRow.of = null; peek() } if (S.fresh) { $('#peek').dataset.id = ''; peek() } if (elsewhere.about() && $('#content') && !special()) render() }).catch(() => { S.server = null });
+api('/api/health').then(h => { S.server = h; chrome(); rail(); sampleLine(); wantLoad(); hand(); listsLoad(); discoverLoad(); if (special()) render(); if (S.peek) { kinRow.of = null; peek() } if (S.fresh) { $('#peek').dataset.id = ''; peek() } if (elsewhere.about() && $('#content') && !special()) render() }).catch(() => { S.server = null });
 /* new app files or new books: reload, holding your place. Only when you are not in the middle of something: new files must have stopped
    changing (two checks running); new books wait until you have been still for a minute, or have just come back to the page */
 let pending = 0, stirred = Date.now(), checking = false;
 ['pointermove', 'keydown', 'wheel', 'pointerdown', 'scroll'].forEach(ev => addEventListener(ev, () => { stirred = Date.now() }, { passive: true }));
-const busyNow = () => /INPUT|TEXTAREA/.test(document.activeElement.tagName) || document.activeElement.isContentEditable || S.chat.some(c => c.wait) || S.made.some(m => m.wait) || S.peek || S.desk || S.sec === 'review' || !$('#menu').hidden;
+const busyNow = () => /INPUT|TEXTAREA/.test(document.activeElement.tagName) || document.activeElement.isContentEditable || S.chat.some(c => c.wait) || S.made.some(m => m.wait) || S.peek || S.desk || S.sec === 'review' || !$('#menu').hidden || !$('#bring').hidden || !$('#help').hidden;
 const again = () => { try { sessionStorage.setItem('lib.place', JSON.stringify({ at: flow.at, y: scrollY })) } catch {} location.reload() };   // the rest is in the address
 async function check(back) {
   if (document.hidden || checking) return; checking = true;
@@ -1178,6 +1185,6 @@ function arrive(to, y) {
 }
 let top0 = (history.state || {}).y || 0; try { const p = JSON.parse(sessionStorage.getItem('lib.place')); sessionStorage.removeItem('lib.place'); if (p) { flow.at = p.at; top0 = p.y } } catch {}
 const first = Address.read(location.hash); if (first && location.hash) { Object.assign(S, first); if (!byId[S.peek]) S.peek = null }
-boxStart(); theme(); face(store.get('face', 'Newsreader')); applyLab(); paper(store.get('paper', 'warm')); black(!!store.get('black', false)); if (!(first && first.sort)) sortFor();
+boxStart(); bringStart(); theme(); face(store.get('face', 'Newsreader')); applyLab(); paper(store.get('paper', 'warm')); black(!!store.get('black', false)); if (!(first && first.sort)) sortFor();
 Address.start(S, arrive); render(); if (top0) requestAnimationFrame(() => scrollTo({ top: top0, behavior: 'instant' }));
 addEventListener('pagehide', () => { if (history.state) history.replaceState({ ...history.state, y: scrollY }, '') });

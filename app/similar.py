@@ -63,19 +63,24 @@ def look(title, author):
     return out[:16]
 
 
+def shipped(title, author):
+    """Did the answer for this book come with the sample library?"""
+    return SHIPPED.exists() and wanted.key(title, author) in json.loads(SHIPPED.read_text())
+
+
 def similar(title, author, limit=6, ask=True):
     """The kept answer if there is one, else ask Open Library; with ask=False, None instead. Books you do not have, as the catalogue gives
     them (mark, file, pick)."""
     db, k = catalogue.connect(), wanted.key(title, author)
     db.execute("create table if not exists similar(key text primary key, at real, books text)")
     row = db.execute("select * from similar where key = ?", (k,)).fetchone()
-    shipped = json.loads(SHIPPED.read_text()) if ask and not row and paths.DEMO and SHIPPED.exists() else {}
+    came = json.loads(SHIPPED.read_text()) if ask and not row and paths.DEMO and SHIPPED.exists() else {}
     if row:
         books = json.loads(row["books"])
     elif not ask:
         return None
     else:
-        books = shipped[k] if k in shipped else look(title, author)
+        books = came[k] if k in came else look(title, author)
         db.execute("insert or replace into similar values (?,?,?)", (k, time.time(), json.dumps(books, ensure_ascii=False)))
     out = []
     for b in books:

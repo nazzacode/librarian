@@ -18,6 +18,7 @@ The sample library is 73 books out of copyright and twelve short pieces, with an
 | | |
 |---|---|
 | ![Search](docs/screenshots/search.webp) | ![A book you do not have](docs/screenshots/get.webp) |
+| ![Discover: a few a day, each with its reason](docs/screenshots/discover.webp) | ![Lists hold anything](docs/screenshots/lists.webp) |
 | ![An author's page](docs/screenshots/author.webp) | ![In the dark](docs/screenshots/dark.webp) |
 
 ## Finding things

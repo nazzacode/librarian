@@ -26,7 +26,7 @@ const pass = p => row => { const b = p.kind === 'book' && asBook(p), gone = d =>
   if (b) { PASSED.add(bookKey(b)); wantPost({ reject: [{ title: b.title, author: b.author }] }) } else api('/api/discover', { pass: p.key }).catch(() => {});
   toastDo('You will not be shown that again', b ? [] : [['Undo', () => { api('/api/discover', { unpass: p.key }).then(discoverLoad) }]]) };
 function todayPage(d) {
-  if (!d.sources.length) return [el('p', { className: 'lead' }, 'Follow a few places and each day brings a handful of what is new, with a reason for each. Then it stops.'), followBox(), suggestedRows(d)];
+  if (!d.sources.length) return [el('p', { className: 'lead' }, 'Follow a few places and each day brings a handful of what is new. Then it stops.'), followBox(), suggestedRows(d)];
   const near = d.near.map(x => x.book ? { p: bookPiece(x.book), why: x.why } : { p: x, why: x.why }), group = (name, rows) => rows.length ? el('section', {}, el('h3', {}, name), rows) : null;
   const ask = !d.books && LIB.docs.some(b => b.kind === 'book') && quietBtn('Look for books near yours', e => { e.currentTarget.textContent = 'Asking Open Library'; discoverDo({ ask: true }) }), all = [...d.new, ...near];
   const pic = d.picture, plate = pic && el('figure', { className: 'plate day', tabIndex: 0 }, el('img', { src: picOf(pic, 800), alt: pic.title, className: 'in' }), el('figcaption', {}, el('b', {}, pic.title), el('span', {}, [pic.by, pic.date].filter(Boolean).join(', ')), listBtn(pic)));

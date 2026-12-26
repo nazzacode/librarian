@@ -35,9 +35,9 @@
 /* pictures: each in its own shape, at one height */
 .plates{display:flex;flex-wrap:wrap;gap:22px 18px;margin-top:8px}
 .plate{margin:0;cursor:pointer;outline-offset:5px}
-.plates .plate{flex:0 1 auto;width:calc(var(--shape,1)*168px)}
+.plates .plate{flex:var(--shape,1) 1 calc(var(--shape,1)*168px);min-width:0}.plates::after{content:"";flex:99 1 0}  /* rows of one height, filled from edge to edge; the last as it falls */
 .plate img{display:block;width:100%;background:var(--fill)}
-.plates .plate img{height:168px;object-fit:cover;opacity:0;transition:opacity .25s}.plates .plate img.in{opacity:1}
+.plates .plate img{aspect-ratio:var(--shape,1);object-fit:cover;opacity:0;transition:opacity .25s}.plates .plate img.in{opacity:1}
 .plate figcaption{margin-top:8px;font:400 12.500px/17px var(--ui);color:var(--fg3);position:relative}
 .plate figcaption b{display:block;font:400 14.500px/19px var(--serif);color:var(--fg)}
 .plates .plate figcaption :is(b,span){overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block}
@@ -57,10 +57,9 @@
 /* faces: a picture of it, or a small page with its name */
 .face{display:block;overflow:hidden;background:var(--fill);position:relative;flex:none}
 .face img{width:100%;height:100%;object-fit:cover;display:block;opacity:0;transition:opacity .2s}.face.in img,.face img.in{opacity:1}
-.face.bare{background:var(--paper1);padding:10px;color:var(--fg)}
+.face.bare{background:color-mix(in srgb,var(--fg) 7%,var(--bg));padding:10px;color:var(--fg)}
 .face.bare b{display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden;font:400 13px/16px var(--serif)!important}
 .face.bare i{display:block;font:400 9.500px/13px var(--ui);color:var(--fg2);margin-top:5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.face.is-picture.bare{background:var(--paper3)}.face.is-paper.bare{background:var(--paper2)}.face.is-link.bare{background:var(--paper4)}
 :is(.prow,.lrow,.brow) .face{width:40px;height:56px;border-radius:2px}
 :is(.prow,.lrow,.brow) .face.bare{padding:5px 4px}:is(.prow,.lrow,.brow) .face.bare b{font-size:5.500px!important;line-height:6.500px!important}:is(.prow,.lrow,.brow) .face.bare i{display:none}.lrow .pdo .quiet{font-size:15px;line-height:20px}
 
@@ -118,7 +117,7 @@
   .bhead h1{font-size:26px;line-height:32px}.bhead{flex-wrap:wrap;gap:6px 18px;margin-bottom:16px}
   .today .two{display:block}.today aside{position:static;margin-top:44px;max-width:420px}
   .lgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 18px}.lcover{height:110px}.lcover .face{height:102px;width:68px}.lcover .face.is-picture{height:92px;width:76px}.lcover .face:is(.is-essay,.is-paper,.is-link){height:86px;width:62px}.lcover .face+.face{margin-left:-36px}.lcard>b{font-size:17px;line-height:22px}
-  .plates .plate{width:calc(var(--shape,1)*124px)}.plates .plate img{height:124px}
+  .plates{gap:18px 12px}.plates .plate{flex-basis:calc(var(--shape,1)*118px)}
   .prow{flex-wrap:wrap;gap:0 14px;padding-bottom:4px}.prow .pdo{flex:0 0 100%;gap:22px;padding:0}
   .lrow{gap:12px}.lrow .pdo{padding:0;flex-direction:column;align-items:flex-end;gap:0;margin:-10px -12px 0 0}.lrow .pdo .step{display:none}.lrow .num{width:20px;min-width:20px}
   .sheet{left:0;right:0;top:auto;bottom:0;transform:none;width:100%;max-height:88dvh;border-radius:16px 16px 0 0;padding:22px 20px 28px}.kcols{grid-template-columns:1fr}
@@ -132,3 +131,4 @@
   .prow .pdo .quiet,.lrow .pdo .quiet{text-align:left}.lrow .num{line-height:24px;padding:0 0 30px}.pickto::after{top:18px}.sheet .x{right:12px;top:16px}
   .bdo input,.menu>input,.follow input{min-height:44px}
 }
+.lists .hint{margin-top:44px}

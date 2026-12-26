@@ -6,7 +6,8 @@ How Librarian finds things you do not have yet, and where you put them. Written 
 3. **The thing I half remember.** One word of it, a wrong spelling, a passage
 4. **Keep a list.** For a trip, a friend, an argument. In an order, with a line on why
 
-## What others do (seen 2026-12-26; the fuller survey is `../design/market.md`)
+## What others do
+From their own pages and help, and the survey in `../design/market.md`; none was used for long.
 | | Worth taking | Not for us |
 |---|---|---|
 | Are.na | A channel holds anything: text, picture, link, another channel | Everything looks equally important |

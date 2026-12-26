@@ -1,0 +1,33 @@
+{
+ "channels": [
+  {
+   "title": "Slow reading",
+   "slug": "slow-reading-x1",
+   "length": 42,
+   "status": "closed",
+   "updated_at": "2026-05-13T10:00:00.000Z",
+   "user": {
+    "slug": "a-reader",
+    "full_name": "A Reader"
+   }
+  },
+  {
+   "title": "Only two",
+   "slug": "only-two",
+   "length": 2,
+   "status": "public",
+   "user": {
+    "slug": "b"
+   }
+  },
+  {
+   "title": "Mine",
+   "slug": "mine",
+   "length": 90,
+   "status": "private",
+   "user": {
+    "slug": "c"
+   }
+  }
+ ]
+}

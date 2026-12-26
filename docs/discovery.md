@@ -33,7 +33,7 @@ From their own pages and help, and the survey in `../design/market.md`; none was
 **Getting in**: paste or drop anything anywhere. It says what it understood and where each thing would go. Nothing moves until you say so.
 
 ## Why this for you
-Every suggestion carries its reason, worked out here from words you could check: *mentions George Eliot*, *near Walden: solitude, woods*. Likes are what you starred, made a favourite or put on a list. No profile leaves the machine. An essay is never suggested because others read it.
+Every suggestion carries its reason, worked out here from words you could check: *mentions George Eliot*, *near Walden: solitude, nature*. Likes are what you starred, made a favourite or put on a list; where there is none of that, what you finished. No profile leaves the machine. An essay is never suggested because others read it.
 
 ## Sources
 Each is one small file in `app/sources/` with the same shape: `NAME`, `KIND`, `search(words, n) → [piece]`, and a `parse` that is tested on a saved answer. A source gets eight seconds; one that is down says so in one quiet line and holds nobody up.

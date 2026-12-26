@@ -1,4 +1,4 @@
-What is open in Librarian. Updated 2026-12-25. What shipped: `LOG.md`.
+What is open in Librarian. Updated 2026-12-26. What shipped: `LOG.md`.
 
 ## Faults
 - Search does not know a theme that no title, subject, summary or highlight mentions ("vampires" does not find Dracula): that needs the librarian
@@ -8,6 +8,13 @@ What is open in Librarian. Updated 2026-12-25. What shipped: `LOG.md`.
 - Internet Archive scans are read by machine and have misread words
 - Two books side by side: not built
 - Settings and shelves you made are kept per device
+
+## Discover and Lists
+- An essay to Reader with one press (now: open it, save it there)
+- Other people's lists to look at: Are.na channels open on their site only
+- Reasons for recent non-fiction are thin: they come from names, titles and subjects
+- Lists on a phone are ordered by dragging the number, which nothing says
+- Not asked, and why: Marginalia, OpenAlex, Rijksmuseum (`docs/discovery.md`)
 
 ## Getting books
 - Which shops and libraries are linked: a setting, not a line in `app/box.js`

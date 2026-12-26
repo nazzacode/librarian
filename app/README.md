@@ -21,6 +21,9 @@ python3 tools/fetch_library.py   # re-read Readwise (read-only) → data/library
 - `server.py`: static files + `/api/` → `health` · `write` · `ask` (librarian) · `suggest` (book list for a request) · `wanted` · `search` · `author` · `similar` · `stats` · `cover` · `upload` · `catalogue` · `get` · `sync` · `outbox`. Librarian calls = `claude -p` on the CLI login, model `LIBRARIAN_MODEL`
 - `catalogue.py`: the local store of books to search (`data/catalogue.sqlite`), an author's whole list, owned / wanted marks. Detail: `../docs/backend.md`
 - `similar.py`: books near one book, by the subjects Open Library gives them; kept in the catalogue
+- `sources/`: where essays, pictures, papers and links come from. One small file each, one shape: `NAME`, `KIND`, `search(words, n) → [piece]`, `parse(answer)`. `common.py` = the one way out to the network (whole-answer time limit, never an address on this machine's own network) and the shape of a piece; `feed.py` = RSS, Atom, and finding a site's feed
+- `follow.py`: who is followed and what they published, searched here (`data/follow.sqlite`); asks each once an hour, `LIBRARIAN_FOLLOW_MIN=0` stops it. `look.py`: asks one source, eight seconds at most, answer kept for an hour. `discover.py`: the few of the day (`data/today.json`). `lists.py`: `data/lists.json`, and a list as Markdown or a page. `bring.py`: what a pasted or dropped thing is
+- In the page: `piece.js` a piece as a line and as a page · `look.js` results by kind · `discover.js` · `lists.js` · `bring.js` · `keys.js` the keys and `?` · `beyond.css` all of their drawing
 - `upload.py`: inbox → Reader, then the auto-tagger. On with `LIBRARIAN_UPLOAD=1` (separate from `LIBRARIAN_LIVE`)
 - `fetch.py`: the fetcher contract spoken by the free sources
 - `wanted.py`: the wanted list + fetch queue, one file `data/wanted.json`. Row status: listed → queued → searching → fetching → inbox | wish | missing | failed. `interested: false` = passed on
@@ -28,7 +31,7 @@ python3 tools/fetch_library.py   # re-read Readwise (read-only) → data/library
 - `data/` (gitignored): `library.js` (built), `data/outbox.jsonl` (every change the UI asked for), `data/wanted.json`, `data/inbox/` (fetched files; `LIBRARIAN_INBOX` to move it, e.g. to a watcher's folder)
 
 ## Find books
-Top bar → Bookshop (`F`). The search box takes a title, a request in plain words (the librarian drafts a list), or a pasted list, one `Title - Author` per line. Rows land on the wanted list; tick → Fetch. Click a row for the editions found and `Fetch this one`.
+Lists → Wanted (`F`, or `g` `w`). The search box takes a title, a request in plain words (the librarian drafts a list), or a pasted list, one `Title - Author` per line, shown before it is added. Rows land on the wanted list; tick → Fetch. Click a row for the editions found and `Fetch this one`.
 ```bash
 python3 app/wanted.py list
 python3 app/wanted.py add "Scoop" "Evelyn Waugh"
@@ -36,6 +39,8 @@ python3 app/wanted.py add - < list.txt      # one per line
 python3 app/wanted.py run                   # fetch everything not fetched yet
 python3 app/catalogue.py search "weber"     # the local catalogue; also: author "<name>", stats, build --se --authors
 python3 app/upload.py plan                  # what would be sent to Reader for each inbox file
+python3 app/follow.py add https://…            # follow; also: refresh, search "<words>", nothing = who is followed
+python3 tests/test_beyond.py                # sources, feeds, lists, bringing in; saved answers, nothing leaves the machine
 python3 tests/test_backend.py               # back-end tests, nothing leaves the machine
 python3 tests/big.py 3000 data/big3000      # a library of any size, to measure with tests/speed.js
 node tests/search.mjs                       # the search, scored on 46 queries typed the way people type
@@ -45,7 +50,7 @@ node tests/browser.mjs                      # the app in headless Chrome, by key
 Fetcher: `LIBRARIAN_FETCH_CMD="<cmd>"` → free sources first, then `<cmd> search "<q>"` → JSON list of books and `<cmd> get '<the book, as JSON>' --out <dir>` → `{"path": ...}` (full contract: `../docs/backend.md`). `tools/fake_fetcher.py` = stand-in with invented results. Without it: the four free sources (public domain only; the rest → `wish`, with links to buy or borrow).
 
 ## Keys
-`/` or `Ctrl K` the box: your shelves as you type, then books you do not have, then the librarian; `↑` `↓` `Enter`, `Ctrl Enter` asks the librarian · `1` carousel · `2` shelves · `3` grid · `4` table · `5` graph (when Experiments is on) · `F` find books · `[` sidebar · `L` librarian · `+` `−` or Ctrl+scroll cover size · `←` `→` turn the flow (Shelves, Flow), else the quote · `↑` `↓` switch shelf on Home · `Esc` close. In Highlights: `←` `→` · `C` cloze · `Space` reveal.
+`/` or `Ctrl K` the box: your shelves as you type, then books you do not have, then the librarian; `↑` `↓` `Enter`, `Ctrl Enter` asks the librarian · `1` carousel · `2` shelves · `3` grid · `4` table · `5` graph (when Experiments is on) · `F` wanted books · `[` sidebar · `A` librarian · `g` then `d` `l` `s` `w` Discover, Lists, Shelves, Wanted · `j` `k` next, previous · `l` onto the last list, `Shift L` choose · on a list `J` `K` move, `n` why, `x` off · `?` all keys · `+` `−` or Ctrl+scroll cover size · `←` `→` turn the flow (Shelves, Flow), else the quote · `↑` `↓` switch shelf on Home · `Esc` close. In Highlights: `←` `→` · `C` cloze · `Space` reveal.
 
 ## Data
 - `tools/enrich.py` → `data/enrich.json` (first-publication year, author birth year; from Claude's memory, 13 hand-corrected 2026-12-23)

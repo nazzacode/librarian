@@ -42,7 +42,7 @@ def liked(docs, lists):
         if d["id"] in listed:
             out[d["id"]] = (out.get(d["id"], (0, d))[0] + 2, d)
     best = [d for _, d in sorted(out.values(), key=lambda x: (-x[0], x[1].get("last") or "", x[1]["t"]))][:60]
-    return [{"title": d["t"], "by": d["a"], "id": d["id"], "kind": d["kind"], "about": " ".join([d["t"], *[t.replace("-", " ") for t in d["tags"] if not STAR.match(t)], d.get("sum") or ""])} for d in best]
+    return [{"title": d["t"], "by": d["a"], "id": d["id"], "kind": d["kind"], "about": " ".join([d["t"], *[t.replace("-", " ") for t in d["tags"] if not STAR.match(t)]])} for d in best]   # its title and subjects; the words of a blurb are chance
 
 
 tokens = lambda s: [w for w in plain(s).split() if len(w) > 3 and w not in STOP and not w.isdigit()]
@@ -61,10 +61,10 @@ def near(likes, pieces, n=FEW):
             if plain(p["title"]) == title or (name and plain(p["by"]) == name):
                 continue
             said = f"mentions {like['by']}" if " " in name and f" {name} " in text else f"mentions {like['title']}" if (title.count(" ") >= 1 and len(title) > 9 and f" {title} " in text) else ""
-            shared = sorted((w for w in words if w in c), key=lambda w: -rare[w] * min(c[w], 4))
+            shared = sorted((w for w in words if c[w] > 1), key=lambda w: -rare[w] * min(c[w], 4))
             score = sum(rare[w] * (1 + math.log(min(c[w], 6))) for w in shared) / math.sqrt(1 + len(words) / 12) + (9 if said else 0)
-            if said or (len(shared) >= 2 and score > 4):
-                found.append((score, p["key"], p["source"], like["title"], said or f"near {like['title']}: {', '.join(as_written(w, p) for w in shared[:2])}"))
+            if said or (len(shared) >= 2 and score > 6):   # one word in common is chance
+                found.append((score, p["key"], p["source"], like["title"], said or f"near {like['title']}: {', '.join(as_written(w, p) for w in shared[:3])}"))
     out, used, by = [], set(), collections.Counter()
     for score, key, source, title, why in sorted(found, key=lambda x: -x[0]):
         if key in {k for k, _ in out} or title in used or by[source] >= 2:

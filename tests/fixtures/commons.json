@@ -1,0 +1,68 @@
+{
+ "query": {
+  "pages": {
+   "2": {
+    "index": 2,
+    "title": "File:Second one.jpg",
+    "imageinfo": [
+     {
+      "thumburl": "https://upload.wikimedia.org/2.jpg",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Second_one.jpg",
+      "width": 1600,
+      "height": 1000,
+      "extmetadata": {
+       "LicenseShortName": {
+        "value": "CC BY-SA 4.0"
+       },
+       "Artist": {
+        "value": "<a href='#'>A Photographer</a>"
+       },
+       "DateTimeOriginal": {
+        "value": "Taken on 2 October 2020"
+       }
+      }
+     }
+    ]
+   },
+   "1": {
+    "index": 1,
+    "title": "File:Girl_with_a_Pearl_Earring.jpg",
+    "imageinfo": [
+     {
+      "thumburl": "https://upload.wikimedia.org/1.jpg",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Girl_with_a_Pearl_Earring.jpg",
+      "width": 4000,
+      "height": 4700,
+      "extmetadata": {
+       "LicenseShortName": {
+        "value": "Public domain"
+       },
+       "Artist": {
+        "value": "Johannes Vermeer"
+       },
+       "DateTimeOriginal": {
+        "value": "circa 1665<div style=\"display: none;\">date QS:P571,+1665-00-00T00:00:00Z/9</div>"
+       }
+      }
+     }
+    ]
+   },
+   "3": {
+    "index": 3,
+    "title": "File:Not free.jpg",
+    "imageinfo": [
+     {
+      "thumburl": "https://upload.wikimedia.org/3.jpg",
+      "width": 900,
+      "height": 900,
+      "extmetadata": {
+       "LicenseShortName": {
+        "value": "Fair use"
+       }
+      }
+     }
+    ]
+   }
+  }
+ }
+}

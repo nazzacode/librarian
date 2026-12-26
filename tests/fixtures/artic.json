@@ -1,0 +1,29 @@
+{
+ "data": [
+  {
+   "id": 24645,
+   "title": "Under the Wave off Kanagawa (Kanagawa oki nami ura), also known as The Great Wave, from the series \"Thirty-Six Views of Mount Fuji\"",
+   "artist_title": "Katsushika Hokusai",
+   "date_display": "1830/33",
+   "image_id": "b3974542-b9b4-7568-fc4b-966738f61d78",
+   "medium_display": "Color woodblock print; oban",
+   "is_public_domain": true,
+   "thumbnail": {
+    "width": 3000,
+    "height": 2057
+   }
+  },
+  {
+   "id": 2,
+   "title": "Not free",
+   "image_id": "x",
+   "is_public_domain": false
+  },
+  {
+   "id": 3,
+   "title": "No picture",
+   "image_id": null,
+   "is_public_domain": true
+  }
+ ]
+}

@@ -199,6 +199,43 @@ const tests = {
     const p = await open(site.url, { w: 1440, h: 900 }); assert.equal(await p.js('document.title'), 'Librarian'); await p.has('#sample', 'Sample library · use your own');
     return p;
   },
+  async '16 l puts anything on a list; order, reasons and undo; it is there after a reload'() {
+    const sv = await serve('lists'), p = await open(sv.url), items = () => p.js("L.all[0].items.map(i => i.title).join('|')");
+    await p.key('g'); await p.key('d'); await until(() => p.js("S.sec === 'discover' && document.querySelectorAll('.prow').length > 4"), 'the few of today'); assert.match(await p.js('location.hash'), /^#discover$/);
+    await p.key('j'); const first = await p.js("document.activeElement.querySelector('b').innerText"); await p.key('l'); await until(() => p.js("document.activeElement.matches('.menu input')"), 'which list');
+    await p.type('Rainy days'); await p.key('Enter'); await p.has('#toast', '1 thing on Rainy days'); await p.key('j'); await p.key('l'); await p.has('#toast', 'on Rainy days'); assert.equal((await items()).split('|')[0], first); assert.equal((await items()).split('|').length, 2);
+    await p.click('#toast button', 0, 'Undo'); await until(async () => await items() === first, 'undone');
+    await p.key('g'); await p.key('s'); await sleep(900); const faces = await p.js("meant()[0].title"); await p.key('l'); await until(async () => (await items()).includes(faces), 'the book that faces you');
+    await p.key('g'); await p.key('l'); await p.has('.lgrid', 'Rainy days'); await p.click('.lcard:nth-child(2)'); await until(() => p.js("document.querySelectorAll('.lrow').length === 2"), 'the list');
+    await p.js("document.querySelector('.lrow').focus()"); await p.key('J'); await until(async () => await items() === `${faces}|${first}`, 'moved down');
+    await p.js("document.querySelector('.lrow').focus()"); await p.key('n'); await p.type('For Sunday'); await p.key('Enter'); await until(() => p.js("L.all[0].items[0].note === 'For Sunday'"), 'the reason');
+    await p.reload(); await until(async () => await items() === `${faces}|${first}`, 'kept'); await p.has('.lrows', 'For Sunday');
+    const id = await p.js('L.all[0].id'), md = await (await fetch(`${sv.url}api/lists/file?id=${id}&as=md`)).text(), page = await (await fetch(`${sv.url}api/lists/file?id=${id}&as=html`)).text(); assert.match(md, /^# Rainy days\n\n1\. /); assert.ok(page.includes('For Sunday') && !/src="http/.test(page));
+    await p.click('.bfoot button', 0, 'Remove the list'); await p.has('#toast', 'Rainy days is gone'); await p.click('#toast button', 0, 'Undo'); await p.has('.lgrid', 'Rainy days'); await sv.stop(); return p;
+  },
+  async '17 what is pasted or dropped is shown first, and goes only where you say'() {
+    const sv = await serve('bring'), p = await open(sv.url + '#discover'), give = (kind, f) => p.js(`(() => { const d = new DataTransfer(); (${f})(d); const e = '${kind}' === 'paste' ? new ClipboardEvent('paste', { clipboardData: d, bubbles: true }) : new DragEvent('drop', { dataTransfer: d, bubbles: true, cancelable: true }); document.body.dispatchEvent(e) })()`);
+    const wanted = async () => (await sv.get('api/wanted')).map(r => r.title), had = (await wanted()).length;
+    await give('paste', "d => d.setData('text/plain', 'Emma - Jane Austen\\nNorthanger Abbey - Jane Austen')"); await p.has('#bring', 'on your shelves already'); assert.equal(await p.text('#bring .pill'), 'Put it there'); assert.equal((await wanted()).length, had);
+    await p.key('Escape'); assert.equal(await p.js("document.querySelector('#bring').hidden"), true); assert.equal((await wanted()).length, had);
+    await give('drop', "d => d.items.add(new File(['Title,Author\\nNorthanger Abbey,Jane Austen\\n'], 'books.csv', { type: 'text/csv' }))"); await p.has('#bring', 'Northanger Abbey'); await p.click('#bring .pill'); await p.has('#toast', '1 on the wanted list'); assert.ok((await wanted()).includes('Northanger Abbey'));
+    await give('paste', "d => d.setData('text/plain', 'the moonstone')"); await until(() => p.js("Box.open && document.querySelector('#say').value === 'the moonstone'"), 'a word is a search'); await sv.stop(); return p;
+  },
+  async '18 further afield: what is down is one quiet line; a kind that is off is not asked'() {
+    const sv = await serve('far', { proxy: 'http://127.0.0.1:9' }), p = await open(sv.url); await p.find('chalk'); await p.has('#found', 'A Piece of Chalk'); await p.has('#found', 'Everything on “chalk”');
+    for (const k of ['Papers', 'Links']) await p.click('#kinds button', 0, k); await p.click('#found .hit', 0, 'Everything on “chalk”\nessays, pictures'); await p.has('.further', 'A Piece of Chalk', 15000);
+    await until(async () => /did not answer|could not|cannot be found|too busy/i.test(await p.text('.further .hint')), 'a note', 15000); const t = await p.text('#content'); assert.ok(!/Error|undefined|arXiv|Hacker News/.test(t), t.slice(-400));
+    await p.reload(); assert.equal(await p.js("kindOn('paper') || kindOn('link')"), false); await sv.stop(); return p;
+  },
+  async '19 the new pages on a phone: 44 px, nothing too wide; the old address still opens'() {
+    const p = await open(site.url, { w: 390, h: 844, phone: true });
+    for (const at of ['#discover', '#discover/following', '#lists', '#list/thesea', '#wanted']) {
+      await p.to(site.url + at); await until(() => p.js("document.querySelector('#content').innerText.length > 40"), at); await sleep(300);
+      assert.ok(await p.js('document.documentElement.scrollWidth <= innerWidth'), `${at} is too wide`);
+      const small = await p.js("[...document.querySelectorAll('.beyond button, .beyond a')].filter(b => b.offsetParent && !b.matches('.lcard') && (b.offsetHeight < 43 || b.offsetWidth < 43)).map(b => b.innerText + ' ' + b.offsetWidth + '×' + b.offsetHeight).join(', ')"); assert.equal(small, '', at);
+    }
+    await p.to(site.url + '#bookshop'); assert.equal(await p.js('S.sec'), 'find'); await p.to(site.url + '#list/gone'); await p.has('#content', 'That list is gone'); return p;
+  },
   async 'opening a book asks nobody; a click does'() {
     const sv = await serve('quiet'), p = await open(sv.url), at = await id(p, 'Emma'); p.asked.length = 0; await p.js(`openPeek('${at}')`); await p.has('#peek .lookup', 'Near this, not on your shelves'); await sleep(300);
     assert.deepEqual(p.asked.filter(u => !u.startsWith(sv.url)), []); assert.ok(p.asked.filter(u => /similar|author/.test(u)).every(u => /kept=1/.test(u)));

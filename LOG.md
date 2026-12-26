@@ -1,5 +1,14 @@
 What shipped, newest first.
 
+## 2026-12-26
+- Three places: Shelves, Discover, Lists. The Bookshop is now Wanted, the first of the lists; its old address still opens it
+- Discover: a few new pieces a day from what you follow, a few near what you liked with the reason, one picture, and an end. Follow any address
+- Lists hold books, essays, pictures, papers and links: `l`, an order, a line on why, a cover made of what is on them, out as Markdown or a page
+- Search goes on beyond books, by kind: Art Institute of Chicago, The Met, Wikimedia Commons, arXiv, Hacker News, Are.na, the Substacks and feeds you follow. Each kind can be off
+- Paste or drop anything: it says what it is and where it would go first. A pasted list used to go straight onto the wanted list
+- `?` shows the keys. `j` `k`, `g` then a letter. `l` was the librarian; that is `a` now
+- `tests/test_beyond.py`, four more browser tests
+
 ## 2026-12-25
 - The views stand in the toolbar by name, also with the other controls hidden; keys `1` to `4` follow their order. In the table, Show is called Columns
 - The dark page is a softer dark; pure black is under Aa

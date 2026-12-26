@@ -1,4 +1,4 @@
-The back end behind the Bookshop: a local catalogue, the wanted list, the fetcher contract, and the step that sends a fetched file to Reader and tags it.
+The back end behind the wanted list and Get: a local catalogue, the wanted list, the fetcher contract, and the step that sends a fetched file to Reader and tags it.
 
 ## The catalogue (`app/catalogue.py`, `data/catalogue.sqlite`)
 One SQLite file, full-text index (FTS5) over title and author. One row per work: title, author, first-publication year, cover, Open Library work, Standard Ebooks path, Project Gutenberg number, edition count (ranks results), sources.
@@ -32,6 +32,13 @@ Known weak points:
 | `GET /api/cover?k=` | A cover kept in `data/covers/` (Standard Ebooks will not serve covers into another site's page) |
 | `GET /api/wanted` | The list without rejected rows; `?all=1` for everything |
 | `POST /api/wanted` | `{add:[…], fetch?:true}` · `{author:"Name"}` (everything by them not owned) · `{reject:[ids or {title, author}]}` · `{restore:[ids]}` · `{fetch:[ids]}` · `{remove:[ids]}` · `{stop:[ids]}` · `{text}` |
+| `GET /api/look?from=&q=&n=` | One source, `followed` or a file in `app/sources/`: `{name, kind, results: [piece], note}`. Down or slow = a note, never an error |
+| `GET /api/essays?q=` | As you type: three from what is followed, asked of nobody |
+| `GET /api/discover` | `{day, new, near, picture, books, sources, suggestions}`. `POST {pass}` · `{unpass}` · `{opened}` a key · `{more: true}` · `{ask: true}` books from Open Library · `{picture: true}` |
+| `POST /api/follow` | `{address, name?}` · `{all: true}` · `{drop: id}` · `{refresh: true}` |
+| `GET /api/piece?k=` | A piece by its key, with its first paragraphs when they are here. `GET /api/pic?k=&w=` its picture, small |
+| `GET /api/lists` | All of them. `POST` one change: `app/lists.py`, `handle()`. `GET /api/lists/file?id=&as=md` or `html` |
+| `POST /api/understand` | `{text}` or `{name, data: base64}` → `{things, search?, say?}`; changes nothing |
 | `POST /api/import` | `{name, data: base64}`: an epub or pdf from this computer → the inbox, and on to Reader when uploads are on |
 | `GET /api/upload` | What would be sent to Reader for each inbox file |
 | `POST /api/upload` | `{ids?}` send what is waiting in the inbox (dry run unless `LIBRARIAN_UPLOAD=1`) |

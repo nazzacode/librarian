@@ -1,0 +1,26 @@
+{
+ "hits": [
+  {
+   "objectID": "101",
+   "title": "On <em>calm</em> machines",
+   "url": "https://example.org/calm?utm_source=hn",
+   "author": "someone",
+   "points": 463,
+   "num_comments": 155,
+   "created_at": "2019-12-15T23:37:42Z"
+  },
+  {
+   "objectID": "102",
+   "title": "Ask: what do you reread?",
+   "url": null,
+   "points": 12,
+   "num_comments": 0,
+   "created_at": "2024-02-01T08:00:00Z"
+  },
+  {
+   "objectID": "103",
+   "title": null,
+   "points": 3
+  }
+ ]
+}

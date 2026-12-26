@@ -20,7 +20,7 @@ def outside(url):
     try:
         found = {a[4][0] for a in socket.getaddrinfo(u.hostname, u.port or 443, type=socket.SOCK_STREAM)}
     except (OSError, UnicodeError):
-        raise Quiet("there is no such site") from None
+        raise Quiet("cannot be found") from None
     if not all(ipaddress.ip_address(a.split("%")[0]).is_global for a in found):
         raise Quiet("that address is not on the open web")
     return url

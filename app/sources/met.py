@@ -1,5 +1,6 @@
 """The Metropolitan Museum of Art, open access (https://metmuseum.github.io): no key. The search gives numbers; each work is one more
 question, so only a few are asked for, all at once."""
+import re
 from concurrent.futures import ThreadPoolExecutor
 from .common import Quiet, ask, piece
 
@@ -16,7 +17,13 @@ def search(q, n=6):
         except Quiet:
             return {}
     with ThreadPoolExecutor(5) as pool:
-        return parse(pool.map(one, ids[:n + 4]))[:n]
+        return parse(w for w in pool.map(one, ids[:n + 4]) if about(w, q))[:n]
+
+
+def about(w, q):
+    """Its search also finds a word in the notes on the frame: the work itself, its maker or its subject has to have one of them."""
+    said = " ".join(str(w.get(k) or "") for k in ("title", "artistDisplayName", "culture", "period", "objectName", "classification", "medium")) + " ".join(t.get("term", "") for t in w.get("tags") or [])
+    return any(x[:max(4, len(x) - 2)] in said.lower() for x in re.findall(r"\w{3,}", q.lower()))
 
 
 def parse(works):

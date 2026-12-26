@@ -1,0 +1,28 @@
+[
+ {
+  "title": "A free post",
+  "canonical_url": "https://letters.example.org/p/a-free-post",
+  "post_date": "2026-09-17T15:06:01.757Z",
+  "audience": "everyone",
+  "subtitle": "What it is about.",
+  "wordcount": 2100,
+  "publishedBylines": [
+   {
+    "name": "Ann Author"
+   }
+  ]
+ },
+ {
+  "title": "For those who pay",
+  "canonical_url": "https://letters.example.org/p/paid",
+  "post_date": "2026-09-10T15:06:01.757Z",
+  "audience": "only_paid",
+  "truncated_body_text": "The first lines",
+  "wordcount": 900,
+  "publishedBylines": [
+   {
+    "name": "The Letters"
+   }
+  ]
+ }
+]

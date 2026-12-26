@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <title>arXiv Query</title>
+  <entry>
+    <id>http://arxiv.org/abs/0706.1062v2</id>
+    <title>Power-law distributions in
+  empirical data</title>
+    <published>2007-06-07T15:13:50Z</published>
+    <link href="https://arxiv.org/abs/0706.1062v2" rel="alternate" type="text/html"/>
+    <summary>  Power-law distributions occur in many situations of scientific interest.
+</summary>
+    <author><name>Aaron Clauset</name></author>
+    <author><name>Cosma Rohilla Shalizi</name></author>
+    <author><name>M. E. J. Newman</name></author>
+  </entry>
+</feed>

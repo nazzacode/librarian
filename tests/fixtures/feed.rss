@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel><title>The Letters</title><link>https://letters.example.org</link><description>Letters & notes</description>
+<item><title><![CDATA[On keeping a <em>commonplace</em> book]]></title><link>https://letters.example.org/commonplace?utm_source=rss</link><dc:creator>Ann Author</dc:creator><pubDate>Mon, 14 Dec 2026 09:00:00 +0100</pubDate>
+<description>Why copying a sentence out by hand is a way of reading it twice.</description>
+<content:encoded><![CDATA[<p>Copy it out by hand, slowly, and Jane Austen reads differently.</p><script>alert(1)</script><p>That is the whole of the method.</p><img src="https://letters.example.org/page.jpg">]]></content:encoded></item>
+<item><title>Marginalia</title><link>https://letters.example.org/marginalia</link><author>ann@example.org (Ann Author)</author><pubDate>2026-12-01</pubDate><description>Notes in the margin, and who they were for&mdash;mostly herself.</description></item>
+<item><title>Nowhere to go</title><link>javascript:alert(1)</link></item>
+</channel></rss>
